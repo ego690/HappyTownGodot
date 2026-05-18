@@ -1,15 +1,27 @@
 # Godot editor cache
 .godot/
 .godot-user/
+*.tmp
+*.bak
+*.backup
 
 # Exported builds are generated artifacts; attach release builds outside Git.
 exports/
 builds/
 export/
+*.pck
+*.zip
+*.apk
+*.aab
+*.exe
+*.dmg
+*.app/
 
 # Local captures, runtime probes, and generated verification reports
 screenshots/
+recordings/
 data/manifests/*.log
+data/manifests/*.tmp
 data/manifests/cli_probe.json
 data/manifests/export_audit.json
 data/manifests/export_smoke*.json
@@ -23,6 +35,8 @@ godot-rule-tests.json
 
 # Local tooling and package manager output
 node_modules/
+coverage/
+.cache/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
@@ -30,3 +44,12 @@ pnpm-debug.log*
 .env
 .env.*
 !.env.example
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.idea/
+.vscode/
