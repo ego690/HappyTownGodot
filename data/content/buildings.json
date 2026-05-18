@@ -1,0 +1,2990 @@
+[
+  {
+    "id": "BBQ",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "FOOD"
+    ],
+    "name": "烧烤摊",
+    "icon": "🍖",
+    "cost": 28,
+    "income": 8,
+    "tick_rate": 2,
+    "desc": "稳定回本的前期主力。每 2 小时吸引 1 人。",
+    "blueprint_cost": 16,
+    "not_in_packs": true,
+    "supplement_only": true
+  },
+  {
+    "id": "PARK",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "LEISURE",
+      "DECOR"
+    ],
+    "name": "街心公园",
+    "icon": "⛲",
+    "cost": 24,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "自身无客流。使十字相邻【经济型】收益 +7。",
+    "is_buff": true,
+    "blueprint_cost": 12,
+    "not_in_packs": true,
+    "supplement_only": true
+  },
+  {
+    "id": "POPUP",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "RETAIL"
+    ],
+    "name": "网红快闪店",
+    "icon": "📸",
+    "cost": 45,
+    "income": 24,
+    "tick_rate": 2,
+    "desc": "单格爆发收益，每次接待后逐步降温。",
+    "blueprint_cost": 28,
+    "not_in_packs": true,
+    "supplement_only": true,
+    "income_formula": {
+      "type": "decline_per_use_min",
+      "base": 24,
+      "amount": 2,
+      "min": 4
+    }
+  },
+  {
+    "id": "CHAIN",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "RETAIL"
+    ],
+    "name": "连锁便利店",
+    "icon": "🏪",
+    "cost": 52,
+    "income": 6,
+    "tick_rate": 2,
+    "desc": "十字相邻同名建筑互相抬升收益。",
+    "blueprint_cost": 34,
+    "not_in_packs": true,
+    "supplement_only": true,
+    "income_formula": {
+      "type": "base_plus_cross_identical",
+      "base": 6,
+      "per_cross_identical": 5
+    }
+  },
+  {
+    "id": "TAVERN",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "FOOD",
+      "NIGHTLIFE"
+    ],
+    "name": "小酒馆",
+    "icon": "🍺",
+    "cost": 66,
+    "income": 11,
+    "tick_rate": 1,
+    "desc": "高频夜生活建筑，结算后有概率连逛。",
+    "extra_consume_chance": 0.35,
+    "blueprint_cost": 42,
+    "not_in_packs": true,
+    "supplement_only": true
+  },
+  {
+    "id": "CAFE",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "FOOD",
+      "LEISURE"
+    ],
+    "name": "主题咖啡厅",
+    "icon": "☕",
+    "cost": 68,
+    "income": 10,
+    "tick_rate": 2,
+    "desc": "周围中产型越多，单店收益越高。",
+    "blueprint_cost": 46,
+    "not_in_packs": true,
+    "supplement_only": true,
+    "income_formula": {
+      "type": "base_plus_neighbor_tag",
+      "base": 10,
+      "tag": "MIDDLE",
+      "per_neighbor": 6
+    }
+  },
+  {
+    "id": "BOUTIQUE",
+    "rarity": "EPIC",
+    "tag": "LUXURY",
+    "tags": [
+      "RETAIL"
+    ],
+    "name": "高定店",
+    "icon": "👗",
+    "cost": 155,
+    "income": 52,
+    "tick_rate": 2,
+    "desc": "单格高客单价，但周围经济型会压低收益。",
+    "blueprint_cost": 92,
+    "not_in_packs": true,
+    "supplement_only": true,
+    "income_formula": {
+      "type": "base_minus_neighbor_tag_min",
+      "base": 52,
+      "tag": "ECONOMY",
+      "per_neighbor": 14,
+      "min": 0
+    }
+  },
+  {
+    "id": "STATUE",
+    "rarity": "EPIC",
+    "tag": "LUXURY",
+    "tags": [
+      "DECOR",
+      "LANDMARK"
+    ],
+    "name": "招财猫",
+    "icon": "🐱",
+    "cost": 185,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "使周围一圈(8格)建筑最终收益 x1.75。",
+    "is_buff": true,
+    "income_multiplier_bonus": 0.75,
+    "blueprint_cost": 110,
+    "not_in_packs": true,
+    "supplement_only": true
+  },
+  {
+    "id": "CASINO",
+    "rarity": "LEGENDARY",
+    "tag": "LUXURY",
+    "tags": [
+      "NIGHTLIFE",
+      "LANDMARK"
+    ],
+    "name": "不夜城",
+    "icon": "🎰",
+    "cost": 300,
+    "income": 64,
+    "tick_rate": 3,
+    "desc": "单次收益很高，45% 概率带来连逛。",
+    "extra_consume_chance": 0.45,
+    "blueprint_cost": 165,
+    "not_in_packs": true,
+    "supplement_only": true
+  },
+  {
+    "id": "MARKET",
+    "rarity": "LEGENDARY",
+    "tag": "LUXURY",
+    "tags": [
+      "HIGHRISE",
+      "RETAIL"
+    ],
+    "name": "商业中心",
+    "icon": "🏢",
+    "cost": 360,
+    "income": 42,
+    "tick_rate": 1,
+    "desc": "单格全局商业核心，经济型越多收益越高。",
+    "blueprint_cost": 195,
+    "not_in_packs": true,
+    "supplement_only": true,
+    "income_formula": {
+      "type": "base_plus_global_tag_count",
+      "base": 42,
+      "tag": "ECONOMY",
+      "per_global": 3
+    }
+  },
+  {
+    "id": "PLAZA",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "DECOR",
+      "LEISURE"
+    ],
+    "name": "街角广场",
+    "icon": "🧱",
+    "cost": 32,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "低价铺场核心。周围 8 格建筑收益 +2。",
+    "is_buff": true,
+    "blueprint_cost": 18,
+    "income_aura": [
+      {
+        "mode": "AROUND",
+        "flat": 2
+      }
+    ],
+    "not_in_packs": true,
+    "supplement_only": true
+  },
+  {
+    "id": "WAREHOUSE",
+    "rarity": "RARE",
+    "tag": "ECONOMY",
+    "tags": [
+      "RETAIL"
+    ],
+    "name": "后街仓库",
+    "icon": "📦",
+    "cost": 54,
+    "income": 4,
+    "tick_rate": 3,
+    "desc": "自身收益低，但能强化十字零售和食品建筑。",
+    "blueprint_cost": 36,
+    "income_aura": [
+      {
+        "mode": "CROSS",
+        "target_tags": [
+          "RETAIL"
+        ],
+        "flat": 8
+      },
+      {
+        "mode": "CROSS",
+        "target_tags": [
+          "FOOD"
+        ],
+        "flat": 4
+      }
+    ],
+    "not_in_packs": true,
+    "supplement_only": true
+  },
+  {
+    "id": "QUIET_LIBRARY",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "CULTURE",
+      "LEISURE"
+    ],
+    "name": "安静图书馆",
+    "icon": "📚",
+    "cost": 74,
+    "income": 9,
+    "tick_rate": 2,
+    "desc": "相邻文化越多越强；相邻夜生活会降低收益。",
+    "blueprint_cost": 48,
+    "income_aura": [
+      {
+        "mode": "CROSS",
+        "target_tags": [
+          "CULTURE"
+        ],
+        "flat": 3
+      }
+    ],
+    "not_in_packs": true,
+    "supplement_only": true,
+    "income_formula": {
+      "type": "neighbor_tag_expression",
+      "base": 9,
+      "terms": [
+        {
+          "tag": "CULTURE",
+          "scope": "neighbor",
+          "amount": 5
+        },
+        {
+          "tag": "NIGHTLIFE",
+          "scope": "neighbor",
+          "amount": -7
+        }
+      ]
+    }
+  },
+  {
+    "id": "NIGHT_MARKET",
+    "rarity": "EPIC",
+    "tag": "ECONOMY",
+    "tags": [
+      "FOOD",
+      "NIGHTLIFE"
+    ],
+    "name": "夜市长街",
+    "icon": "🏮",
+    "cost": 112,
+    "income": 13,
+    "tick_rate": 1,
+    "desc": "高频经营。强化十字经济型，但会压低周围奢侈型。",
+    "blueprint_cost": 76,
+    "income_aura": [
+      {
+        "mode": "CROSS",
+        "target_tags": [
+          "ECONOMY"
+        ],
+        "flat": 4
+      },
+      {
+        "mode": "AROUND",
+        "target_tags": [
+          "LUXURY"
+        ],
+        "flat": -5
+      }
+    ],
+    "not_in_packs": true,
+    "supplement_only": true
+  },
+  {
+    "id": "SUBSTATION",
+    "rarity": "EPIC",
+    "tag": "MIDDLE",
+    "tags": [
+      "HIGHRISE"
+    ],
+    "name": "街区电站",
+    "icon": "⚡",
+    "cost": 125,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "周围 8 格建筑经营速度 +25%，但自身不招客。",
+    "is_buff": true,
+    "blueprint_cost": 82,
+    "speed_aura": [
+      {
+        "mode": "AROUND",
+        "multiplier": 1.25
+      }
+    ],
+    "not_in_packs": true,
+    "supplement_only": true
+  },
+  {
+    "id": "METRO_EXIT",
+    "rarity": "EPIC",
+    "tag": "MIDDLE",
+    "tags": [
+      "LANDMARK",
+      "RETAIL"
+    ],
+    "name": "地铁出口",
+    "icon": "🚇",
+    "cost": 130,
+    "income": 15,
+    "tick_rate": 2,
+    "desc": "指向东方。同一行右侧每个建筑使自身收益 +5。",
+    "blueprint_cost": 88,
+    "direction_mark": "→",
+    "not_in_packs": true,
+    "supplement_only": true,
+    "income_formula": {
+      "type": "base_plus_direction_buildings",
+      "base": 15,
+      "direction": "EAST",
+      "per_building": 5
+    }
+  },
+  {
+    "id": "ART_GALLERY",
+    "rarity": "EPIC",
+    "tag": "LUXURY",
+    "tags": [
+      "CULTURE",
+      "LEISURE"
+    ],
+    "name": "艺廊街区",
+    "icon": "🖼️",
+    "cost": 140,
+    "income": 17,
+    "tick_rate": 2,
+    "desc": "周围装饰和文化建筑越多越贵；夜生活会破坏氛围。",
+    "blueprint_cost": 94,
+    "not_in_packs": true,
+    "supplement_only": true,
+    "income_formula": {
+      "type": "neighbor_tag_expression",
+      "base": 17,
+      "terms": [
+        {
+          "tag": "DECOR",
+          "scope": "neighbor",
+          "amount": 8
+        },
+        {
+          "tag": "CULTURE",
+          "scope": "neighbor",
+          "amount": 8
+        },
+        {
+          "tag": "NIGHTLIFE",
+          "scope": "neighbor",
+          "amount": -8
+        }
+      ]
+    }
+  },
+  {
+    "id": "LOAN_OFFICE",
+    "rarity": "EPIC",
+    "tag": "LUXURY",
+    "tags": [
+      "RETAIL"
+    ],
+    "name": "高利贷金库",
+    "icon": "🏦",
+    "cost": 105,
+    "income": 24,
+    "tick_rate": 2,
+    "desc": "建造立刻获得 90G；之后每次接待收益 -4，且周围经济/中产收益 -4。不能拆除。",
+    "blueprint_cost": 90,
+    "no_demolish": true,
+    "decline_per_use": 4,
+    "on_build_effects": [
+      {
+        "type": "GAIN_GOLD",
+        "amount": 90
+      }
+    ],
+    "income_aura": [
+      {
+        "mode": "AROUND",
+        "target_tags": [
+          "ECONOMY",
+          "MIDDLE"
+        ],
+        "flat": -4
+      }
+    ],
+    "not_in_packs": true,
+    "supplement_only": true,
+    "income_formula": {
+      "type": "decline_per_use",
+      "base": 24,
+      "amount": 4
+    }
+  },
+  {
+    "id": "WASTE_PLANT",
+    "rarity": "RARE",
+    "tag": "ECONOMY",
+    "tags": [
+      "HIGHRISE"
+    ],
+    "name": "临时处理厂",
+    "icon": "🏭",
+    "cost": 64,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "建造立刻获得 60G；十字经济收益 +3，但周围奢侈收益 -12。不能拆除。",
+    "is_buff": true,
+    "blueprint_cost": 54,
+    "no_demolish": true,
+    "on_build_effects": [
+      {
+        "type": "GAIN_GOLD",
+        "amount": 60
+      }
+    ],
+    "income_aura": [
+      {
+        "mode": "CROSS",
+        "target_tags": [
+          "ECONOMY"
+        ],
+        "flat": 3
+      },
+      {
+        "mode": "AROUND",
+        "target_tags": [
+          "LUXURY"
+        ],
+        "flat": -12
+      }
+    ],
+    "not_in_packs": true,
+    "supplement_only": true
+  },
+  {
+    "id": "CLOCK_TOWER",
+    "rarity": "LEGENDARY",
+    "tag": "LUXURY",
+    "tags": [
+      "CULTURE",
+      "LANDMARK"
+    ],
+    "name": "钟楼中枢",
+    "icon": "🕰️",
+    "cost": 220,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "周围 8 格建筑经营速度 +40%，并使周围文化建筑收益 +6。",
+    "is_buff": true,
+    "blueprint_cost": 145,
+    "speed_aura": [
+      {
+        "mode": "AROUND",
+        "multiplier": 1.4
+      }
+    ],
+    "income_aura": [
+      {
+        "mode": "AROUND",
+        "target_tags": [
+          "CULTURE"
+        ],
+        "flat": 6
+      }
+    ],
+    "not_in_packs": true,
+    "supplement_only": true
+  },
+  {
+    "id": "LOGISTICS_HUB",
+    "rarity": "LEGENDARY",
+    "tag": "LUXURY",
+    "tags": [
+      "HIGHRISE",
+      "RETAIL"
+    ],
+    "name": "物流塔楼",
+    "icon": "🏗️",
+    "cost": 250,
+    "income": 18,
+    "tick_rate": 2,
+    "desc": "全局每个零售建筑使自身收益 +4，并让十字食品/零售经营速度 +18%。",
+    "blueprint_cost": 160,
+    "speed_aura": [
+      {
+        "mode": "CROSS",
+        "target_tags": [
+          "FOOD",
+          "RETAIL"
+        ],
+        "multiplier": 1.18
+      }
+    ],
+    "not_in_packs": true,
+    "supplement_only": true,
+    "income_formula": {
+      "type": "base_plus_global_tag_count",
+      "base": 18,
+      "tag": "RETAIL",
+      "per_global": 4
+    }
+  },
+  {
+    "id": "GREENHOUSE_ROW",
+    "rarity": "RARE",
+    "tag": "ECONOMY",
+    "tags": [
+      "FOOD",
+      "LEISURE"
+    ],
+    "name": "连栋温室",
+    "icon": "🌿",
+    "cost": 58,
+    "income": 10,
+    "tick_rate": 2,
+    "desc": "单格食品链支点。周围 8 格食品建筑收益 +3。",
+    "blueprint_cost": 44,
+    "income_aura": [
+      {
+        "mode": "AROUND",
+        "target_tags": [
+          "FOOD"
+        ],
+        "flat": 3
+      }
+    ],
+    "not_in_packs": true,
+    "supplement_only": true
+  },
+  {
+    "id": "STRIP_MALL",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "RETAIL",
+      "FOOD"
+    ],
+    "name": "横街商铺",
+    "icon": "🏬",
+    "cost": 78,
+    "income": 12,
+    "tick_rate": 2,
+    "desc": "单格混合商铺。十字零售越多收益越高，并给零售 +4。",
+    "blueprint_cost": 54,
+    "income_aura": [
+      {
+        "mode": "CROSS",
+        "target_tags": [
+          "RETAIL"
+        ],
+        "flat": 4
+      }
+    ],
+    "not_in_packs": true,
+    "supplement_only": true,
+    "income_formula": {
+      "type": "base_plus_cross_tag_count",
+      "base": 12,
+      "tag": "RETAIL",
+      "per_cross": 5
+    }
+  },
+  {
+    "id": "PROMENADE",
+    "rarity": "EPIC",
+    "tag": "MIDDLE",
+    "tags": [
+      "LEISURE",
+      "RETAIL",
+      "CULTURE"
+    ],
+    "name": "步行商业街",
+    "icon": "🚶",
+    "cost": 125,
+    "income": 16,
+    "tick_rate": 2,
+    "desc": "单格指向建筑。右侧每个建筑 +3 收益；同排零售额外提速。",
+    "blueprint_cost": 86,
+    "direction_mark": "→",
+    "speed_aura": [
+      {
+        "mode": "EAST",
+        "target_tags": [
+          "RETAIL"
+        ],
+        "multiplier": 1.12
+      }
+    ],
+    "not_in_packs": true,
+    "supplement_only": true,
+    "income_formula": {
+      "type": "base_plus_direction_buildings",
+      "base": 16,
+      "direction": "EAST",
+      "per_building": 3
+    }
+  },
+  {
+    "id": "CORNER_COMPLEX",
+    "rarity": "EPIC",
+    "tag": "MIDDLE",
+    "tags": [
+      "RETAIL",
+      "FOOD",
+      "LEISURE"
+    ],
+    "name": "转角综合体",
+    "icon": "🔶",
+    "cost": 135,
+    "income": 18,
+    "tick_rate": 2,
+    "desc": "单格综合体。周围食品和零售越多收益越高，并让十字食品/零售 +5。",
+    "blueprint_cost": 96,
+    "income_aura": [
+      {
+        "mode": "CROSS",
+        "target_tags": [
+          "FOOD",
+          "RETAIL"
+        ],
+        "flat": 5
+      }
+    ],
+    "not_in_packs": true,
+    "supplement_only": true,
+    "income_formula": {
+      "type": "neighbor_tag_expression",
+      "base": 18,
+      "terms": [
+        {
+          "tag": "FOOD",
+          "scope": "neighbor",
+          "amount": 3
+        },
+        {
+          "tag": "RETAIL",
+          "scope": "neighbor",
+          "amount": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "GRAND_RESORT",
+    "rarity": "LEGENDARY",
+    "tag": "LUXURY",
+    "tags": [
+      "LANDMARK",
+      "LEISURE",
+      "NIGHTLIFE"
+    ],
+    "name": "豪华度假村",
+    "icon": "🏨",
+    "cost": 220,
+    "income": 32,
+    "tick_rate": 3,
+    "desc": "单格度假核心。周围奢侈/休闲越多收益越高，但周围经济型收益 -5。",
+    "blueprint_cost": 150,
+    "income_aura": [
+      {
+        "mode": "AROUND",
+        "target_tags": [
+          "ECONOMY"
+        ],
+        "flat": -5
+      }
+    ],
+    "extra_consume_chance": 0.2,
+    "not_in_packs": true,
+    "supplement_only": true,
+    "income_formula": {
+      "type": "neighbor_tag_expression",
+      "base": 32,
+      "terms": [
+        {
+          "tag": "LUXURY",
+          "scope": "neighbor",
+          "amount": 6
+        },
+        {
+          "tag": "LEISURE",
+          "scope": "neighbor",
+          "amount": 6
+        }
+      ]
+    }
+  },
+  {
+    "id": "DRAFT_STALL",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "FOOD"
+    ],
+    "name": "路边摊",
+    "icon": "🍜",
+    "cost": 10,
+    "income": 5,
+    "tick_rate": 2,
+    "desc": "无",
+    "blueprint_cost": 6,
+    "is_buff": false,
+    "draft_pack_name": "基础店铺",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": []
+  },
+  {
+    "id": "DRAFT_KFC",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "FOOD"
+    ],
+    "name": "啃得起炸鸡",
+    "icon": "🍜",
+    "cost": 28,
+    "income": 14,
+    "tick_rate": 3,
+    "desc": "无",
+    "blueprint_cost": 17,
+    "is_buff": false,
+    "draft_pack_name": "基础店铺",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": []
+  },
+  {
+    "id": "DRAFT_HERBAL_TEA",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "FOOD",
+      "LEISURE"
+    ],
+    "name": "中药奶茶",
+    "icon": "🥤",
+    "cost": 16,
+    "income": 6,
+    "tick_rate": 2,
+    "desc": "无",
+    "blueprint_cost": 10,
+    "is_buff": false,
+    "draft_pack_name": "基础店铺",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": []
+  },
+  {
+    "id": "DRAFT_MOTONG_DRINK",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "FOOD",
+      "LEISURE",
+      "NIGHTLIFE"
+    ],
+    "name": "魔童先饮",
+    "icon": "🥤",
+    "cost": 24,
+    "income": 5,
+    "tick_rate": 2,
+    "desc": "20% 概率触发连逛。",
+    "blueprint_cost": 14,
+    "is_buff": false,
+    "draft_pack_name": "连逛娱乐",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "CHAIN_CHANCE",
+        "chance": 0.2
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_HAIMIANLAO",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "FOOD"
+    ],
+    "name": "海面捞",
+    "icon": "🍜",
+    "cost": 110,
+    "income": 70,
+    "tick_rate": 5,
+    "desc": "无",
+    "blueprint_cost": 66,
+    "is_buff": false,
+    "draft_pack_name": "基础店铺",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": []
+  },
+  {
+    "id": "DRAFT_CLASSIC_SHOP",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "FOOD"
+    ],
+    "name": "百年老店",
+    "icon": "🏠",
+    "cost": 35,
+    "income": 8,
+    "tick_rate": 3,
+    "desc": "每接待一次，自身收入 +1。",
+    "blueprint_cost": 21,
+    "is_buff": false,
+    "draft_pack_name": "成长经营",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "SELF_INCOME_PER_USE",
+        "amount": 1
+      }
+    ],
+    "income_formula": {
+      "type": "draft_effects",
+      "base": 8,
+      "effects": [
+        {
+          "type": "SELF_INCOME_PER_USE",
+          "amount": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "DRAFT_BANK",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "RETAIL",
+      "HIGHRISE"
+    ],
+    "name": "银行",
+    "icon": "🏦",
+    "cost": 0,
+    "income": -16,
+    "tick_rate": 3,
+    "desc": "建造时获得 100G。",
+    "blueprint_cost": 6,
+    "is_buff": false,
+    "draft_pack_name": "金融负债",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "ON_BUILD_GAIN_GOLD",
+        "amount": 100
+      }
+    ],
+    "on_build_effects": [
+      {
+        "type": "GAIN_GOLD",
+        "amount": 100
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_NORTH_PARK",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "RETAIL",
+      "HIGHRISE"
+    ],
+    "name": "北部园区",
+    "icon": "🏦",
+    "cost": 0,
+    "income": -42,
+    "tick_rate": 4,
+    "desc": "建造时获得 220G。",
+    "blueprint_cost": 6,
+    "is_buff": false,
+    "draft_pack_name": "金融负债",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "ON_BUILD_GAIN_GOLD",
+        "amount": 220
+      }
+    ],
+    "on_build_effects": [
+      {
+        "type": "GAIN_GOLD",
+        "amount": 220
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_EAST_BILLBOARD",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "DECOR",
+      "RETAIL",
+      "FOOD"
+    ],
+    "name": "东向广告牌",
+    "icon": "📣",
+    "cost": 30,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "同一行右侧食品建筑收入 +5。",
+    "blueprint_cost": 18,
+    "is_buff": true,
+    "draft_pack_name": "方向摆位",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "AURA_INCOME_FLAT",
+        "range": "EAST",
+        "amount": 5,
+        "target_tags": [
+          "FOOD"
+        ]
+      }
+    ],
+    "income_aura": [
+      {
+        "mode": "EAST",
+        "target_tags": [
+          "FOOD"
+        ],
+        "flat": 5
+      }
+    ],
+    "direction_mark": "→"
+  },
+  {
+    "id": "DRAFT_WEST_BILLBOARD",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "DECOR",
+      "RETAIL",
+      "FOOD"
+    ],
+    "name": "西向广告牌",
+    "icon": "📣",
+    "cost": 30,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "同一行左侧饮品建筑收入 +5。",
+    "blueprint_cost": 18,
+    "is_buff": true,
+    "draft_pack_name": "方向摆位",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "AURA_INCOME_FLAT",
+        "range": "WEST",
+        "amount": 5,
+        "target_tags": [
+          "DRINK"
+        ]
+      }
+    ],
+    "income_aura": [
+      {
+        "mode": "WEST",
+        "target_tags": [
+          "FOOD",
+          "LEISURE"
+        ],
+        "flat": 5
+      }
+    ],
+    "direction_mark": "←"
+  },
+  {
+    "id": "DRAFT_AUCTION_HOUSE",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "RETAIL",
+      "HIGHRISE"
+    ],
+    "name": "拍卖行",
+    "icon": "🏦",
+    "cost": 45,
+    "income": 14,
+    "tick_rate": 4,
+    "desc": "停留在手牌中时，每 10 秒收入 +4。",
+    "blueprint_cost": 27,
+    "is_buff": false,
+    "draft_pack_name": "手牌经营",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "HAND_HELD_INCOME_GROWTH",
+        "interval": 10,
+        "amount": 4
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_WINERY",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "FOOD",
+      "LEISURE",
+      "HIGHRISE"
+    ],
+    "name": "酒厂",
+    "icon": "🥤",
+    "cost": 70,
+    "income": 10,
+    "tick_rate": 3,
+    "desc": "每经过一局，自身收入永久 +6。",
+    "blueprint_cost": 42,
+    "is_buff": false,
+    "draft_pack_name": "成长经营",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "ROUND_END_INCOME_GROWTH",
+        "amount": 6,
+        "permanent": true
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_CHECK_IN_SPOT",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "LEISURE",
+      "DECOR"
+    ],
+    "name": "网红打卡点",
+    "icon": "🌳",
+    "cost": 40,
+    "income": 32,
+    "tick_rate": 2,
+    "desc": "每接待一次，自身收入 -3。",
+    "blueprint_cost": 24,
+    "is_buff": false,
+    "draft_pack_name": "成长经营",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "DECAY_PER_USE",
+        "amount": 3
+      }
+    ],
+    "income_formula": {
+      "type": "draft_effects",
+      "base": 32,
+      "effects": [
+        {
+          "type": "DECAY_PER_USE",
+          "amount": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "DRAFT_NATURE_HABITAT",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "LEISURE",
+      "DECOR"
+    ],
+    "name": "自然栖息地",
+    "icon": "🌳",
+    "cost": 75,
+    "income": 90,
+    "tick_rate": 4,
+    "desc": "每经过一局，自身收入 -10。",
+    "blueprint_cost": 45,
+    "is_buff": false,
+    "draft_pack_name": "成长经营",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "ROUND_END_INCOME_DECAY",
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_BAR",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "NIGHTLIFE",
+      "LEISURE"
+    ],
+    "name": "酒吧",
+    "icon": "🎮",
+    "cost": 55,
+    "income": 18,
+    "tick_rate": 3,
+    "desc": "若接待连逛游客，接待后必定连逛。",
+    "blueprint_cost": 33,
+    "is_buff": false,
+    "draft_pack_name": "连逛娱乐",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "FORCE_CHAIN_IF_CHAINED"
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_ARCADE",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "NIGHTLIFE",
+      "LEISURE"
+    ],
+    "name": "游戏厅",
+    "icon": "🎮",
+    "cost": 40,
+    "income": 10,
+    "tick_rate": 2,
+    "desc": "35% 概率触发连逛。",
+    "blueprint_cost": 24,
+    "is_buff": false,
+    "draft_pack_name": "连逛娱乐",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "CHAIN_CHANCE",
+        "chance": 0.35
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_NET_CAFE",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "NIGHTLIFE",
+      "LEISURE"
+    ],
+    "name": "网吧",
+    "icon": "🎮",
+    "cost": 30,
+    "income": 6,
+    "tick_rate": 1.5,
+    "desc": "25% 概率触发连逛。",
+    "blueprint_cost": 18,
+    "is_buff": false,
+    "draft_pack_name": "连逛娱乐",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "CHAIN_CHANCE",
+        "chance": 0.25
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_HOTEL",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "NIGHTLIFE",
+      "LEISURE"
+    ],
+    "name": "宾馆",
+    "icon": "🎮",
+    "cost": 65,
+    "income": 18,
+    "tick_rate": 3,
+    "desc": "接待连逛游客时，额外获得 25G。",
+    "blueprint_cost": 39,
+    "is_buff": false,
+    "draft_pack_name": "连逛娱乐",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "CHAIN_SETTLE_BONUS",
+        "amount": 25
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_RESORT",
+    "rarity": "EPIC",
+    "tag": "LUXURY",
+    "tags": [
+      "NIGHTLIFE",
+      "LEISURE"
+    ],
+    "name": "度假村",
+    "icon": "🎮",
+    "cost": 120,
+    "income": 360,
+    "tick_rate": 100,
+    "desc": "若接待连逛游客，额外获得 70G。",
+    "blueprint_cost": 72,
+    "is_buff": false,
+    "draft_pack_name": "连逛娱乐",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "CHAIN_SETTLE_BONUS",
+        "amount": 70
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_ART_EXHIBITION",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "CULTURE",
+      "LEISURE",
+      "DECOR"
+    ],
+    "name": "艺术展",
+    "icon": "🎨",
+    "cost": 40,
+    "income": 24,
+    "tick_rate": 3,
+    "desc": "停留在手牌中时，每 8 秒收入 +5；建造后每接待一次收入 -6。",
+    "blueprint_cost": 24,
+    "is_buff": false,
+    "draft_pack_name": "手牌经营",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "HAND_HELD_INCOME_GROWTH",
+        "interval": 8,
+        "amount": 5
+      },
+      {
+        "type": "DECAY_PER_USE",
+        "amount": 6
+      }
+    ],
+    "income_formula": {
+      "type": "draft_effects",
+      "base": 24,
+      "effects": [
+        {
+          "type": "HAND_HELD_INCOME_GROWTH",
+          "interval": 8,
+          "amount": 5
+        },
+        {
+          "type": "DECAY_PER_USE",
+          "amount": 6
+        }
+      ]
+    }
+  },
+  {
+    "id": "DRAFT_SLUM",
+    "rarity": "EPIC",
+    "tag": "LUXURY",
+    "tags": [
+      "LEISURE",
+      "RETAIL",
+      "HIGHRISE"
+    ],
+    "name": "贫民窟",
+    "icon": "🏘️",
+    "cost": 35,
+    "income": -12,
+    "tick_rate": 2,
+    "desc": "可贷款建造；金币为负时，自身收入取反。",
+    "blueprint_cost": 21,
+    "is_buff": false,
+    "draft_pack_name": "金融负债",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": true,
+    "draft_effects": [
+      {
+        "type": "SELF_INCOME_WHEN_NEGATIVE_GOLD_REVERSED"
+      }
+    ],
+    "income_formula": {
+      "type": "draft_effects",
+      "base": -12,
+      "effects": [
+        {
+          "type": "SELF_INCOME_WHEN_NEGATIVE_GOLD_REVERSED"
+        }
+      ]
+    }
+  },
+  {
+    "id": "DRAFT_INVESTMENT_BANK",
+    "rarity": "EPIC",
+    "tag": "LUXURY",
+    "tags": [
+      "RETAIL",
+      "HIGHRISE"
+    ],
+    "name": "投行",
+    "icon": "🏦",
+    "cost": 160,
+    "income": 0,
+    "tick_rate": 5,
+    "desc": "建造后可以无限负债；每次负债时，此建筑收入降低负债数/25；不可拆除。",
+    "blueprint_cost": 96,
+    "is_buff": false,
+    "draft_pack_name": "金融负债",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": true,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "ENABLE_UNLIMITED_DEBT"
+      },
+      {
+        "type": "ON_DEBT_DECREASE_SELF_INCOME",
+        "divisor": 25
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_APPRAISER",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "RETAIL",
+      "HIGHRISE"
+    ],
+    "name": "鉴定行",
+    "icon": "🏦",
+    "cost": 70,
+    "income": 12,
+    "tick_rate": 4,
+    "desc": "手牌中收入高于 50 的建筑每有 1 个，自身收入 +10。",
+    "blueprint_cost": 42,
+    "is_buff": false,
+    "draft_pack_name": "手牌经营",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "SELF_INCOME_PER_HIGH_INCOME_HAND",
+        "threshold": 50,
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_LAPUPU_SHOP",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "RETAIL"
+    ],
+    "name": "拉铺铺小店",
+    "icon": "🏪",
+    "cost": 85,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "手牌中收入高于 50 的建筑收入 +8。",
+    "blueprint_cost": 51,
+    "is_buff": true,
+    "draft_pack_name": "手牌经营",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "AURA_INCOME_FLAT",
+        "range": "HAND",
+        "amount": 8,
+        "threshold_income": 50
+      }
+    ],
+    "income_aura": [
+      {
+        "mode": "AROUND",
+        "target_tags": [],
+        "flat": 8
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_CASINO",
+    "rarity": "EPIC",
+    "tag": "LUXURY",
+    "tags": [
+      "NIGHTLIFE",
+      "LEISURE"
+    ],
+    "name": "赌场",
+    "icon": "🎮",
+    "cost": 75,
+    "income": 18,
+    "tick_rate": 3,
+    "desc": "接待连逛游客时，每段连逛额外 +12G。",
+    "blueprint_cost": 45,
+    "is_buff": false,
+    "draft_pack_name": "连逛娱乐",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "CHAIN_SEGMENT_BONUS",
+        "amount": 12
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_CONSTRUCTION_SITE",
+    "rarity": "EPIC",
+    "tag": "LUXURY",
+    "tags": [
+      "HIGHRISE"
+    ],
+    "name": "工地",
+    "icon": "🏭",
+    "cost": 80,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "周围建筑收入取反。",
+    "blueprint_cost": 48,
+    "is_buff": true,
+    "draft_pack_name": "工业废弃",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "REVERSE_AROUND_INCOME",
+        "range": "AROUND"
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_STOCK_EXCHANGE",
+    "rarity": "EPIC",
+    "tag": "LUXURY",
+    "tags": [
+      "RETAIL",
+      "HIGHRISE",
+      "LANDMARK"
+    ],
+    "name": "证券交易所",
+    "icon": "🏦",
+    "cost": 120,
+    "income": 15,
+    "tick_rate": 4,
+    "desc": "接待时，当前每有 100G，额外获得 5G。",
+    "blueprint_cost": 72,
+    "is_buff": false,
+    "draft_pack_name": "金融负债",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "SELF_INCOME_PER_GOLD",
+        "per_gold": 100,
+        "amount": 5
+      }
+    ],
+    "income_formula": {
+      "type": "draft_effects",
+      "base": 15,
+      "effects": [
+        {
+          "type": "SELF_INCOME_PER_GOLD",
+          "per_gold": 100,
+          "amount": 5
+        }
+      ]
+    }
+  },
+  {
+    "id": "DRAFT_PHOTO_FACTORY",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "RETAIL"
+    ],
+    "name": "照相厂",
+    "icon": "🏪",
+    "cost": 70,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "手牌每有 1 张蓝图，周围建筑收入 +2。",
+    "blueprint_cost": 42,
+    "is_buff": true,
+    "draft_pack_name": "手牌经营",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "AURA_INCOME_FLAT",
+        "range": "AROUND",
+        "amount": 2,
+        "per_hand_blueprint": true
+      }
+    ],
+    "income_aura": [
+      {
+        "mode": "AROUND",
+        "target_tags": [],
+        "flat": 2
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_URBAN_VILLAGE",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "LEISURE"
+    ],
+    "name": "城中村",
+    "icon": "🏘️",
+    "cost": 25,
+    "income": 14,
+    "tick_rate": 3,
+    "desc": "拆除时扣 80G，并原地生成写字楼。",
+    "blueprint_cost": 15,
+    "is_buff": false,
+    "draft_pack_name": "工业废弃",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "ON_DEMOLISH_PAY_AND_REPLACE",
+        "gold_cost": 80,
+        "replace_with": "DRAFT_OFFICE_TOWER"
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_CHEMICAL_PLANT",
+    "rarity": "EPIC",
+    "tag": "LUXURY",
+    "tags": [
+      "HIGHRISE"
+    ],
+    "name": "化工厂",
+    "icon": "🏭",
+    "cost": 90,
+    "income": 30,
+    "tick_rate": 4,
+    "desc": "拆除时，周围建筑收入 +25。",
+    "blueprint_cost": 54,
+    "is_buff": false,
+    "draft_pack_name": "工业废弃",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "ON_DEMOLISH_BUFF_RANGE",
+        "range": "AROUND",
+        "amount": 25
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_SCRAP_YARD",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "HIGHRISE",
+      "RETAIL"
+    ],
+    "name": "废品厂",
+    "icon": "🏭",
+    "cost": 55,
+    "income": 5,
+    "tick_rate": 3,
+    "desc": "周围每有 1 栋建筑被拆除，自身收入 +18。",
+    "blueprint_cost": 33,
+    "is_buff": false,
+    "draft_pack_name": "工业废弃",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "LISTEN_NEARBY_DEMOLISH_SELF_INCOME",
+        "range": "AROUND",
+        "amount": 18
+      },
+      {
+        "type": "SELF_INCOME_BY_NEARBY_DEMOLITIONS",
+        "amount": 18
+      }
+    ],
+    "income_formula": {
+      "type": "draft_effects",
+      "base": 5,
+      "effects": [
+        {
+          "type": "LISTEN_NEARBY_DEMOLISH_SELF_INCOME",
+          "range": "AROUND",
+          "amount": 18
+        },
+        {
+          "type": "SELF_INCOME_BY_NEARBY_DEMOLITIONS",
+          "amount": 18
+        }
+      ]
+    }
+  },
+  {
+    "id": "DRAFT_THIEF_CAMP",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "HIGHRISE"
+    ],
+    "name": "窃贼营地",
+    "icon": "🏭",
+    "cost": 50,
+    "income": 0,
+    "tick_rate": 2,
+    "desc": "周围建筑收入 -5；每减少 1 点，自身收入 +1。",
+    "blueprint_cost": 30,
+    "is_buff": false,
+    "draft_pack_name": "工业废弃",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "AURA_INCOME_FLAT",
+        "range": "AROUND",
+        "amount": -5
+      },
+      {
+        "type": "NEGATIVE_AURA_TO_SELF_INCOME",
+        "amount": 5
+      }
+    ],
+    "income_aura": [
+      {
+        "mode": "AROUND",
+        "target_tags": [],
+        "flat": -5
+      }
+    ],
+    "income_formula": {
+      "type": "draft_effects",
+      "base": 0,
+      "effects": [
+        {
+          "type": "AURA_INCOME_FLAT",
+          "range": "AROUND",
+          "amount": -5
+        },
+        {
+          "type": "NEGATIVE_AURA_TO_SELF_INCOME",
+          "amount": 5
+        }
+      ]
+    }
+  },
+  {
+    "id": "DRAFT_GYM",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "HIGHRISE"
+    ],
+    "name": "健身房",
+    "icon": "⚡",
+    "cost": 55,
+    "income": 8,
+    "tick_rate": 3,
+    "desc": "每次接待使周围建筑当前等待 -0.5 秒。",
+    "blueprint_cost": 33,
+    "is_buff": false,
+    "draft_pack_name": "市政配套",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "PERIODIC_WAIT_REDUCTION",
+        "trigger": "ON_SETTLE",
+        "range": "AROUND",
+        "amount": 0.5
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_PARK",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "DECOR",
+      "LEISURE"
+    ],
+    "name": "公园",
+    "icon": "🏛️",
+    "cost": 35,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "四周建筑收入 +4。",
+    "blueprint_cost": 21,
+    "is_buff": true,
+    "draft_pack_name": "市政配套",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "AURA_INCOME_FLAT",
+        "range": "CROSS",
+        "amount": 4
+      }
+    ],
+    "income_aura": [
+      {
+        "mode": "CROSS",
+        "target_tags": [],
+        "flat": 4
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_FOOD_COURT",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "FOOD",
+      "RETAIL"
+    ],
+    "name": "美食广场",
+    "icon": "🍜",
+    "cost": 60,
+    "income": 12,
+    "tick_rate": 3,
+    "desc": "周围每有 1 个食品建筑，自身收入 +4。",
+    "blueprint_cost": 36,
+    "is_buff": false,
+    "draft_pack_name": "食品体系",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "SELF_INCOME_PER_TAG_NEIGHBOR",
+        "range": "AROUND",
+        "tag": "FOOD",
+        "amount": 4
+      }
+    ],
+    "income_formula": {
+      "type": "draft_effects",
+      "base": 12,
+      "effects": [
+        {
+          "type": "SELF_INCOME_PER_TAG_NEIGHBOR",
+          "range": "AROUND",
+          "tag": "FOOD",
+          "amount": 4
+        }
+      ]
+    }
+  },
+  {
+    "id": "DRAFT_QIANDA_PLAZA",
+    "rarity": "EPIC",
+    "tag": "LUXURY",
+    "tags": [
+      "RETAIL",
+      "LANDMARK"
+    ],
+    "name": "千达广场",
+    "icon": "🏪",
+    "cost": 120,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "上方一格建筑收入 x2。",
+    "blueprint_cost": 72,
+    "is_buff": true,
+    "draft_pack_name": "市政配套",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "AURA_INCOME_MULTIPLIER",
+        "range": "NORTH_ADJACENT",
+        "multiplier": 2
+      }
+    ],
+    "income_aura": [
+      {
+        "mode": "NORTH",
+        "target_tags": [],
+        "flat": 0,
+        "multiplier": 2
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_METRO_EXIT",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "LANDMARK",
+      "RETAIL"
+    ],
+    "name": "地铁口",
+    "icon": "🚇",
+    "cost": 80,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "周围建筑收入 +8。",
+    "blueprint_cost": 48,
+    "is_buff": true,
+    "draft_pack_name": "市政配套",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "AURA_INCOME_FLAT",
+        "range": "AROUND",
+        "amount": 8
+      }
+    ],
+    "income_aura": [
+      {
+        "mode": "AROUND",
+        "target_tags": [],
+        "flat": 8
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_MUSEUM",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "RETAIL"
+    ],
+    "name": "博物馆",
+    "icon": "🏪",
+    "cost": 75,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "手牌中的建筑收入 +3。",
+    "blueprint_cost": 45,
+    "is_buff": true,
+    "draft_pack_name": "手牌经营",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "AURA_INCOME_FLAT",
+        "range": "HAND",
+        "amount": 3
+      }
+    ],
+    "income_aura": [
+      {
+        "mode": "AROUND",
+        "target_tags": [],
+        "flat": 3
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_WIND_POWER",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "HIGHRISE"
+    ],
+    "name": "风电站",
+    "icon": "⚡",
+    "cost": 80,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "每 8 秒使周围建筑当前等待 -1 秒。",
+    "blueprint_cost": 48,
+    "is_buff": true,
+    "draft_pack_name": "能源时间",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "PERIODIC_WAIT_REDUCTION",
+        "interval": 8,
+        "range": "AROUND",
+        "amount": 1
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_THERMAL_POWER",
+    "rarity": "EPIC",
+    "tag": "LUXURY",
+    "tags": [
+      "HIGHRISE"
+    ],
+    "name": "火电厂",
+    "icon": "⚡",
+    "cost": 120,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "周围建筑接待时间 -1，最低 1.5。",
+    "blueprint_cost": 72,
+    "is_buff": true,
+    "draft_pack_name": "能源时间",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "AURA_TIME_FLAT",
+        "range": "AROUND",
+        "amount": -1,
+        "min_tick_rate": 1.5
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_NUCLEAR_POWER",
+    "rarity": "LEGENDARY",
+    "tag": "LUXURY",
+    "tags": [
+      "HIGHRISE"
+    ],
+    "name": "核电厂",
+    "icon": "⚡",
+    "cost": 220,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "局内光环：周围建筑接待时间 x0.5。",
+    "blueprint_cost": 132,
+    "is_buff": true,
+    "draft_pack_name": "能源时间",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "AURA_TIME_MULTIPLIER",
+        "range": "AROUND",
+        "multiplier": 0.5
+      }
+    ],
+    "speed_aura": [
+      {
+        "mode": "AROUND",
+        "multiplier": 2
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_AIRPORT",
+    "rarity": "LEGENDARY",
+    "tag": "LUXURY",
+    "tags": [
+      "LANDMARK",
+      "RETAIL",
+      "HIGHRISE"
+    ],
+    "name": "机场",
+    "icon": "🚇",
+    "cost": 260,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "可贷款建造；建造后若金币为负，金币变为 0；不可拆除。",
+    "blueprint_cost": 156,
+    "is_buff": true,
+    "draft_pack_name": "金融负债",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": true,
+    "can_build_with_debt": true,
+    "draft_effects": [
+      {
+        "type": "ON_BUILD_CLEAR_NEGATIVE_GOLD"
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_BISHOP_STATUE",
+    "rarity": "EPIC",
+    "tag": "LUXURY",
+    "tags": [
+      "DECOR",
+      "LEISURE",
+      "LANDMARK"
+    ],
+    "name": "主教雕像",
+    "icon": "🏛️",
+    "cost": 95,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "对角线建筑收入 +12。",
+    "blueprint_cost": 57,
+    "is_buff": true,
+    "draft_pack_name": "市政配套",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "AURA_INCOME_FLAT",
+        "range": "DIAGONALS",
+        "amount": 12
+      }
+    ],
+    "income_aura": [
+      {
+        "mode": "AROUND",
+        "target_tags": [],
+        "flat": 12
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_MAYOR_STATUE",
+    "rarity": "EPIC",
+    "tag": "LUXURY",
+    "tags": [
+      "DECOR",
+      "LEISURE",
+      "LANDMARK"
+    ],
+    "name": "市长雕像",
+    "icon": "🏛️",
+    "cost": 100,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "建造时，每有 1 个指向建筑，繁荣度 +2。",
+    "blueprint_cost": 60,
+    "is_buff": true,
+    "draft_pack_name": "市政配套",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "ON_BUILD_PROSPERITY_FROM_DIRECTION",
+        "directions": [
+          "NORTH",
+          "SOUTH",
+          "EAST",
+          "WEST"
+        ],
+        "amount": 2
+      }
+    ],
+    "direction_mark": "↑"
+  },
+  {
+    "id": "DRAFT_VIEW_DECK",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "LEISURE",
+      "DECOR",
+      "LANDMARK"
+    ],
+    "name": "观景台",
+    "icon": "🌳",
+    "cost": 45,
+    "income": 4,
+    "tick_rate": 3,
+    "desc": "周围每有 1 个空地，自身收入 +3。",
+    "blueprint_cost": 27,
+    "is_buff": false,
+    "draft_pack_name": "景观成长",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "SELF_INCOME_PER_EMPTY_NEIGHBOR",
+        "range": "AROUND",
+        "amount": 3
+      }
+    ],
+    "income_formula": {
+      "type": "draft_effects",
+      "base": 4,
+      "effects": [
+        {
+          "type": "SELF_INCOME_PER_EMPTY_NEIGHBOR",
+          "range": "AROUND",
+          "amount": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "DRAFT_BOOKSTORE",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "CULTURE",
+      "RETAIL"
+    ],
+    "name": "书店",
+    "icon": "🎨",
+    "cost": 60,
+    "income": 30,
+    "tick_rate": 3,
+    "desc": "周围每有 1 个娱乐建筑，自身收入 -8。",
+    "blueprint_cost": 36,
+    "is_buff": false,
+    "draft_pack_name": "文化经营",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "SELF_INCOME_PER_TAG_NEIGHBOR",
+        "range": "AROUND",
+        "tag": "ENTERTAINMENT",
+        "amount": -8
+      }
+    ],
+    "income_formula": {
+      "type": "draft_effects",
+      "base": 30,
+      "effects": [
+        {
+          "type": "SELF_INCOME_PER_TAG_NEIGHBOR",
+          "range": "AROUND",
+          "tag": "ENTERTAINMENT",
+          "amount": -8
+        }
+      ]
+    }
+  },
+  {
+    "id": "DRAFT_SPICE_SHOP",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "FOOD",
+      "RETAIL"
+    ],
+    "name": "调料店",
+    "icon": "🍜",
+    "cost": 35,
+    "income": 8,
+    "tick_rate": 3,
+    "desc": "四周每有 1 个食品建筑，自身收入 +7。",
+    "blueprint_cost": 21,
+    "is_buff": false,
+    "draft_pack_name": "食品体系",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "SELF_INCOME_PER_CROSS_TAG",
+        "tag": "FOOD",
+        "amount": 7
+      }
+    ],
+    "income_formula": {
+      "type": "draft_effects",
+      "base": 8,
+      "effects": [
+        {
+          "type": "SELF_INCOME_PER_CROSS_TAG",
+          "tag": "FOOD",
+          "amount": 7
+        }
+      ]
+    }
+  },
+  {
+    "id": "DRAFT_PRINT_SHOP",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "RETAIL",
+      "HIGHRISE"
+    ],
+    "name": "打印店",
+    "icon": "🏦",
+    "cost": 55,
+    "income": 10,
+    "tick_rate": 3,
+    "desc": "建造时，手牌每有 1 张蓝图，自身收入 +3。",
+    "blueprint_cost": 33,
+    "is_buff": false,
+    "draft_pack_name": "手牌经营",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "ON_BUILD_HAND_BLUEPRINT_SELF_INCOME",
+        "amount": 3
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_712_STORE",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "RETAIL"
+    ],
+    "name": "712便利店",
+    "icon": "🏪",
+    "cost": 45,
+    "income": 4,
+    "tick_rate": 2,
+    "desc": "周围每有 1 栋建筑，自身收入 +3。",
+    "blueprint_cost": 27,
+    "is_buff": false,
+    "draft_pack_name": "商超体系",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "SELF_INCOME_PER_NEIGHBOR_BUILDING",
+        "range": "AROUND",
+        "amount": 3
+      }
+    ],
+    "income_formula": {
+      "type": "draft_effects",
+      "base": 4,
+      "effects": [
+        {
+          "type": "SELF_INCOME_PER_NEIGHBOR_BUILDING",
+          "range": "AROUND",
+          "amount": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "DRAFT_ALL_TRADES",
+    "rarity": "EPIC",
+    "tag": "LUXURY",
+    "tags": [
+      "RETAIL"
+    ],
+    "name": "万事屋",
+    "icon": "🏪",
+    "cost": 120,
+    "income": 14,
+    "tick_rate": 3,
+    "desc": "拥有所有非奇观建筑类型标签。",
+    "blueprint_cost": 72,
+    "is_buff": false,
+    "draft_pack_name": "类型体系",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "HAS_ALL_NON_WONDER_TAGS"
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_ANTIQUE_SHOP",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "CULTURE",
+      "RETAIL"
+    ],
+    "name": "古董店",
+    "icon": "🎨",
+    "cost": 30,
+    "income": 24,
+    "tick_rate": 2,
+    "desc": "每建造 1 栋建筑，自身收入 -2。",
+    "blueprint_cost": 18,
+    "is_buff": false,
+    "draft_pack_name": "文化经营",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "LISTEN_ANY_BUILD_SELF_DECAY",
+        "amount": 2
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_SLIM_WEST_SUPERMARKET",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "RETAIL"
+    ],
+    "name": "瘦西去超市",
+    "icon": "🏪",
+    "cost": 65,
+    "income": 8,
+    "tick_rate": 3,
+    "desc": "每建造 1 栋建筑，自身收入 +2。",
+    "blueprint_cost": 39,
+    "is_buff": false,
+    "draft_pack_name": "商超体系",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "LISTEN_ANY_BUILD_SELF_INCOME",
+        "amount": 2
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_MCDONALD_LIE",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "RETAIL"
+    ],
+    "name": "麦当躺快餐",
+    "icon": "🏪",
+    "cost": 28,
+    "income": 6,
+    "tick_rate": 3,
+    "desc": "场上每有 1 个麦当躺快餐，自身收入 +4。",
+    "blueprint_cost": 17,
+    "is_buff": false,
+    "draft_pack_name": "商超体系",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "SELF_INCOME_PER_SAME_BUILDING",
+        "amount": 4,
+        "include_self": true
+      }
+    ],
+    "income_formula": {
+      "type": "draft_effects",
+      "base": 6,
+      "effects": [
+        {
+          "type": "SELF_INCOME_PER_SAME_BUILDING",
+          "amount": 4,
+          "include_self": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "DRAFT_LIGHTHOUSE",
+    "rarity": "EPIC",
+    "tag": "LUXURY",
+    "tags": [
+      "LANDMARK"
+    ],
+    "name": "灯塔",
+    "icon": "🗼",
+    "cost": 95,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "建造时选择 1 个对角方向；该方向每有 1 栋建筑，繁荣度 +3。",
+    "blueprint_cost": 57,
+    "is_buff": true,
+    "draft_pack_name": "方向摆位",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "ON_BUILD_PROSPERITY_FROM_DIRECTION",
+        "directions": [
+          "NORTHEAST",
+          "NORTHWEST",
+          "SOUTHEAST",
+          "SOUTHWEST"
+        ],
+        "amount": 3,
+        "choose_one": true
+      }
+    ],
+    "direction_mark": "↗"
+  },
+  {
+    "id": "DRAFT_BEN_SHOP",
+    "rarity": "COMMON",
+    "tag": "ECONOMY",
+    "tags": [
+      "RETAIL"
+    ],
+    "name": "本是家小店",
+    "icon": "🏪",
+    "cost": 25,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "周围建筑收入 -8。",
+    "blueprint_cost": 15,
+    "is_buff": true,
+    "draft_pack_name": "扣钱体系",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "AURA_INCOME_FLAT",
+        "range": "AROUND",
+        "amount": -8
+      }
+    ],
+    "income_aura": [
+      {
+        "mode": "AROUND",
+        "target_tags": [],
+        "flat": -8
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_BROADCAST_TOWER",
+    "rarity": "EPIC",
+    "tag": "LUXURY",
+    "tags": [
+      "DECOR",
+      "LEISURE",
+      "LANDMARK"
+    ],
+    "name": "广播塔",
+    "icon": "🏛️",
+    "cost": 140,
+    "income": -30,
+    "tick_rate": 3,
+    "desc": "周围建筑收入 x1.5。",
+    "blueprint_cost": 84,
+    "is_buff": false,
+    "draft_pack_name": "市政配套",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "AURA_INCOME_MULTIPLIER",
+        "range": "AROUND",
+        "multiplier": 1.5
+      }
+    ],
+    "income_aura": [
+      {
+        "mode": "AROUND",
+        "target_tags": [],
+        "flat": 0,
+        "multiplier": 1.5
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_COSTCO_WAREHOUSE",
+    "rarity": "EPIC",
+    "tag": "LUXURY",
+    "tags": [
+      "RETAIL",
+      "FOOD",
+      "HIGHRISE"
+    ],
+    "name": "开市客大仓",
+    "icon": "🏠",
+    "cost": 120,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "周围建筑收入先 -10，再 x2。",
+    "blueprint_cost": 72,
+    "is_buff": true,
+    "draft_pack_name": "商超体系",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "AURA_INCOME_FLAT_THEN_MULTIPLIER",
+        "range": "AROUND",
+        "amount": -10,
+        "multiplier": 2
+      }
+    ],
+    "income_aura": [
+      {
+        "mode": "AROUND",
+        "target_tags": [],
+        "flat": -10,
+        "multiplier": 2
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_GREAT_WALL",
+    "rarity": "LEGENDARY",
+    "tag": "LUXURY",
+    "tags": [
+      "LANDMARK",
+      "CULTURE"
+    ],
+    "name": "长城",
+    "icon": "✨",
+    "cost": 60,
+    "income": 8,
+    "tick_rate": 3,
+    "desc": "建造后，将 4 张长城蓝图加入手牌。",
+    "blueprint_cost": 36,
+    "is_buff": false,
+    "draft_pack_name": "奇观",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "ON_BUILD_ADD_BLUEPRINTS",
+        "building_id": "DRAFT_GREAT_WALL",
+        "amount": 4
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_PYRAMID",
+    "rarity": "LEGENDARY",
+    "tag": "LUXURY",
+    "tags": [
+      "LANDMARK",
+      "CULTURE"
+    ],
+    "name": "金字塔",
+    "icon": "✨",
+    "cost": 280,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "占地 2x2；附近建筑收入 x1.5。",
+    "blueprint_cost": 168,
+    "is_buff": true,
+    "draft_pack_name": "奇观",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "footprint": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "draft_effects": [
+      {
+        "type": "AURA_INCOME_MULTIPLIER",
+        "range": "AROUND",
+        "multiplier": 1.5
+      }
+    ],
+    "income_aura": [
+      {
+        "mode": "AROUND",
+        "target_tags": [],
+        "flat": 0,
+        "multiplier": 1.5
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_COLOSSEUM",
+    "rarity": "LEGENDARY",
+    "tag": "LUXURY",
+    "tags": [
+      "LANDMARK",
+      "CULTURE",
+      "NIGHTLIFE"
+    ],
+    "name": "罗马斗兽场",
+    "icon": "✨",
+    "cost": 240,
+    "income": 40,
+    "tick_rate": 6,
+    "desc": "当游客结束连逛时，额外连逛到达斗兽场；本次收入按连逛次数乘算。",
+    "blueprint_cost": 144,
+    "is_buff": false,
+    "draft_pack_name": "奇观",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "CHAIN_END_ROUTE_TO_SELF_MULTIPLY"
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_STATUE_OF_LIBERTY",
+    "rarity": "LEGENDARY",
+    "tag": "LUXURY",
+    "tags": [
+      "LANDMARK",
+      "CULTURE"
+    ],
+    "name": "自由女神像",
+    "icon": "✨",
+    "cost": 260,
+    "income": 220,
+    "tick_rate": 8,
+    "desc": "无",
+    "blueprint_cost": 156,
+    "is_buff": false,
+    "draft_pack_name": "奇观",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": []
+  },
+  {
+    "id": "DRAFT_BIG_BEN",
+    "rarity": "LEGENDARY",
+    "tag": "LUXURY",
+    "tags": [
+      "LANDMARK",
+      "CULTURE"
+    ],
+    "name": "大本钟",
+    "icon": "✨",
+    "cost": 300,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "建造时，本关剩余时间 +15 秒。",
+    "blueprint_cost": 180,
+    "is_buff": true,
+    "draft_pack_name": "奇观",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "ON_BUILD_ADD_TIME",
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_EIFFEL_TOWER",
+    "rarity": "LEGENDARY",
+    "tag": "LUXURY",
+    "tags": [
+      "LANDMARK",
+      "CULTURE"
+    ],
+    "name": "埃菲尔铁塔",
+    "icon": "✨",
+    "cost": 360,
+    "income": 0,
+    "tick_rate": null,
+    "desc": "全图建筑接待时间 x0.8。",
+    "blueprint_cost": 216,
+    "is_buff": true,
+    "draft_pack_name": "奇观",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": [
+      {
+        "type": "AURA_TIME_MULTIPLIER",
+        "range": "GLOBAL",
+        "multiplier": 0.8
+      }
+    ],
+    "speed_aura": [
+      {
+        "mode": "AROUND",
+        "multiplier": 1.25
+      }
+    ]
+  },
+  {
+    "id": "DRAFT_STONEHENGE",
+    "rarity": "LEGENDARY",
+    "tag": "LUXURY",
+    "tags": [
+      "LANDMARK",
+      "CULTURE"
+    ],
+    "name": "巨石阵",
+    "icon": "✨",
+    "cost": 450,
+    "income": 2000,
+    "tick_rate": 500,
+    "desc": "无",
+    "blueprint_cost": 270,
+    "is_buff": false,
+    "draft_pack_name": "奇观",
+    "not_in_packs": false,
+    "supplement_only": false,
+    "not_in_supplement_pack": false,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": []
+  },
+  {
+    "id": "DRAFT_OFFICE_TOWER",
+    "rarity": "RARE",
+    "tag": "MIDDLE",
+    "tags": [
+      "HIGHRISE",
+      "RETAIL"
+    ],
+    "name": "写字楼",
+    "icon": "🏪",
+    "cost": 0,
+    "income": 60,
+    "tick_rate": 4,
+    "desc": "无",
+    "blueprint_cost": 6,
+    "is_buff": false,
+    "draft_pack_name": "衍生建筑",
+    "not_in_packs": true,
+    "supplement_only": false,
+    "not_in_supplement_pack": true,
+    "no_demolish": false,
+    "can_build_with_debt": false,
+    "draft_effects": []
+  }
+]

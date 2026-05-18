@@ -1,0 +1,35 @@
+{
+  "first_run_key": "first_run_completed",
+  "steps": [
+    {
+      "id": "hero_select",
+      "target_id": "HeroCards",
+      "copy": "选择一位角色。每位角色都有被动遗物、主动技能和一组起始蓝图。"
+    },
+    {
+      "id": "starting_inventory",
+      "target_id": "BlueprintBar",
+      "copy": "从蓝图栏选择一个建筑。按钮上会显示剩余数量和建造费用。"
+    },
+    {
+      "id": "place_building",
+      "target_id": "TownBoard",
+      "copy": "把建筑放在已开放的地块上。增益建筑不会接待游客，但能强化附近店铺。"
+    },
+    {
+      "id": "start_service",
+      "target_id": "ServiceButton",
+      "copy": "小镇布置好后开始营业。游客会前往可运营建筑并带来收入。"
+    },
+    {
+      "id": "settlement",
+      "target_id": "ConfirmButton",
+      "copy": "营业结束后确认结算，领取繁荣奖励并前往下一次补给。"
+    },
+    {
+      "id": "meta_progression",
+      "target_id": "MetaUnlocks",
+      "copy": "在每局之间使用繁荣奖励，解锁更多建筑和遗物。"
+    }
+  ]
+}

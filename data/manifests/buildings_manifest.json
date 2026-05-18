@@ -1,0 +1,477 @@
+{
+  "STALL": {
+    "tile": "res://assets/buildings/stall-tile.png",
+    "thumb": "res://assets/buildings/stall-thumb.png",
+    "preview": "res://assets/buildings/stall-preview.png"
+  },
+  "BBQ": {
+    "tile": "res://assets/buildings/bbq-tile.png",
+    "thumb": "res://assets/buildings/bbq-thumb.png",
+    "preview": "res://assets/buildings/bbq-preview.png"
+  },
+  "PARK": {
+    "tile": "res://assets/buildings/park-tile.png",
+    "thumb": "res://assets/buildings/park-thumb.png",
+    "preview": "res://assets/buildings/park-preview.png"
+  },
+  "POPUP": {
+    "tile": "res://assets/buildings/popup-tile.png",
+    "thumb": "res://assets/buildings/popup-thumb.png",
+    "preview": "res://assets/buildings/popup-preview.png"
+  },
+  "CHAIN": {
+    "tile": "res://assets/buildings/chain-tile.png",
+    "thumb": "res://assets/buildings/chain-thumb.png",
+    "preview": "res://assets/buildings/chain-preview.png"
+  },
+  "TAVERN": {
+    "tile": "res://assets/buildings/tavern-tile.png",
+    "thumb": "res://assets/buildings/tavern-thumb.png",
+    "preview": "res://assets/buildings/tavern-preview.png"
+  },
+  "CAFE": {
+    "tile": "res://assets/buildings/cafe-tile.png",
+    "thumb": "res://assets/buildings/cafe-thumb.png",
+    "preview": "res://assets/buildings/cafe-preview.png"
+  },
+  "PLAZA": {
+    "tile": "res://assets/buildings/plaza-tile.png",
+    "thumb": "res://assets/buildings/plaza-thumb.png",
+    "preview": "res://assets/buildings/plaza-preview.png"
+  },
+  "FOOD_COURT": {
+    "tile": "res://assets/buildings/food-court-tile.png",
+    "thumb": "res://assets/buildings/food-court-thumb.png",
+    "preview": "res://assets/buildings/food-court-preview.png"
+  },
+  "CLASSIC": {
+    "tile": "res://assets/buildings/classic-tile.png",
+    "thumb": "res://assets/buildings/classic-thumb.png",
+    "preview": "res://assets/buildings/classic-preview.png"
+  },
+  "BOUTIQUE": {
+    "tile": "res://assets/buildings/boutique-tile.png",
+    "thumb": "res://assets/buildings/boutique-thumb.png",
+    "preview": "res://assets/buildings/boutique-preview.png"
+  },
+  "STATUE": {
+    "tile": "res://assets/buildings/statue-tile.png",
+    "thumb": "res://assets/buildings/statue-thumb.png",
+    "preview": "res://assets/buildings/statue-preview.png"
+  },
+  "CASINO": {
+    "tile": "res://assets/buildings/casino-tile.png",
+    "thumb": "res://assets/buildings/casino-thumb.png",
+    "preview": "res://assets/buildings/casino-preview.png"
+  },
+  "MARKET": {
+    "tile": "res://assets/buildings/market-tile.png",
+    "thumb": "res://assets/buildings/market-thumb.png",
+    "preview": "res://assets/buildings/market-preview.png"
+  },
+  "WAREHOUSE": {
+    "tile": "res://assets/buildings/warehouse-tile.png",
+    "thumb": "res://assets/buildings/warehouse-thumb.png",
+    "preview": "res://assets/buildings/warehouse-preview.png"
+  },
+  "BILLBOARD": {
+    "tile": "res://assets/buildings/billboard-tile.png",
+    "thumb": "res://assets/buildings/billboard-thumb.png",
+    "preview": "res://assets/buildings/billboard-preview.png"
+  },
+  "QUIET_LIBRARY": {
+    "tile": "res://assets/buildings/quiet-library-tile.png",
+    "thumb": "res://assets/buildings/quiet-library-thumb.png",
+    "preview": "res://assets/buildings/quiet-library-preview.png"
+  },
+  "NIGHT_MARKET": {
+    "tile": "res://assets/buildings/night-market-tile.png",
+    "thumb": "res://assets/buildings/night-market-thumb.png",
+    "preview": "res://assets/buildings/night-market-preview.png"
+  },
+  "SUBSTATION": {
+    "tile": "res://assets/buildings/substation-tile.png",
+    "thumb": "res://assets/buildings/substation-thumb.png",
+    "preview": "res://assets/buildings/substation-preview.png"
+  },
+  "METRO_EXIT": {
+    "tile": "res://assets/buildings/metro-exit-tile.png",
+    "thumb": "res://assets/buildings/metro-exit-thumb.png",
+    "preview": "res://assets/buildings/metro-exit-preview.png"
+  },
+  "ART_GALLERY": {
+    "tile": "res://assets/buildings/art-gallery-tile.png",
+    "thumb": "res://assets/buildings/art-gallery-thumb.png",
+    "preview": "res://assets/buildings/art-gallery-preview.png"
+  },
+  "LOAN_OFFICE": {
+    "tile": "res://assets/buildings/loan-office-tile.png",
+    "thumb": "res://assets/buildings/loan-office-thumb.png",
+    "preview": "res://assets/buildings/loan-office-preview.png"
+  },
+  "WASTE_PLANT": {
+    "tile": "res://assets/buildings/waste-plant-tile.png",
+    "thumb": "res://assets/buildings/waste-plant-thumb.png",
+    "preview": "res://assets/buildings/waste-plant-preview.png"
+  },
+  "CLOCK_TOWER": {
+    "tile": "res://assets/buildings/clock-tower-tile.png",
+    "thumb": "res://assets/buildings/clock-tower-thumb.png",
+    "preview": "res://assets/buildings/clock-tower-preview.png"
+  },
+  "LOGISTICS_HUB": {
+    "tile": "res://assets/buildings/logistics-hub-tile.png",
+    "thumb": "res://assets/buildings/logistics-hub-thumb.png",
+    "preview": "res://assets/buildings/logistics-hub-preview.png"
+  },
+  "GREENHOUSE_ROW": {
+    "tile": "res://assets/buildings/greenhouse-row-tile.png",
+    "thumb": "res://assets/buildings/greenhouse-row-thumb.png",
+    "preview": "res://assets/buildings/greenhouse-row-preview.png"
+  },
+  "STRIP_MALL": {
+    "tile": "res://assets/buildings/strip-mall-tile.png",
+    "thumb": "res://assets/buildings/strip-mall-thumb.png",
+    "preview": "res://assets/buildings/strip-mall-preview.png"
+  },
+  "PROMENADE": {
+    "tile": "res://assets/buildings/promenade-tile.png",
+    "thumb": "res://assets/buildings/promenade-thumb.png",
+    "preview": "res://assets/buildings/promenade-preview.png"
+  },
+  "CORNER_COMPLEX": {
+    "tile": "res://assets/buildings/corner-complex-tile.png",
+    "thumb": "res://assets/buildings/corner-complex-thumb.png",
+    "preview": "res://assets/buildings/corner-complex-preview.png"
+  },
+  "GRAND_RESORT": {
+    "tile": "res://assets/buildings/grand-resort-tile.png",
+    "thumb": "res://assets/buildings/grand-resort-thumb.png",
+    "preview": "res://assets/buildings/grand-resort-preview.png"
+  },
+  "DRAFT_712_STORE": {
+    "tile": "res://assets/buildings/draft-712-store-tile.png",
+    "thumb": "res://assets/buildings/draft-712-store-thumb.png",
+    "preview": "res://assets/buildings/draft-712-store-preview.png"
+  },
+  "DRAFT_AIRPORT": {
+    "tile": "res://assets/buildings/draft-airport-tile.png",
+    "thumb": "res://assets/buildings/draft-airport-thumb.png",
+    "preview": "res://assets/buildings/draft-airport-preview.png"
+  },
+  "DRAFT_ALL_TRADES": {
+    "tile": "res://assets/buildings/draft-all-trades-tile.png",
+    "thumb": "res://assets/buildings/draft-all-trades-thumb.png",
+    "preview": "res://assets/buildings/draft-all-trades-preview.png"
+  },
+  "DRAFT_ANTIQUE_SHOP": {
+    "tile": "res://assets/buildings/draft-antique-shop-tile.png",
+    "thumb": "res://assets/buildings/draft-antique-shop-thumb.png",
+    "preview": "res://assets/buildings/draft-antique-shop-preview.png"
+  },
+  "DRAFT_APPRAISER": {
+    "tile": "res://assets/buildings/draft-appraiser-tile.png",
+    "thumb": "res://assets/buildings/draft-appraiser-thumb.png",
+    "preview": "res://assets/buildings/draft-appraiser-preview.png"
+  },
+  "DRAFT_ARCADE": {
+    "tile": "res://assets/buildings/draft-arcade-tile.png",
+    "thumb": "res://assets/buildings/draft-arcade-thumb.png",
+    "preview": "res://assets/buildings/draft-arcade-preview.png"
+  },
+  "DRAFT_ART_EXHIBITION": {
+    "tile": "res://assets/buildings/draft-art-exhibition-tile.png",
+    "thumb": "res://assets/buildings/draft-art-exhibition-thumb.png",
+    "preview": "res://assets/buildings/draft-art-exhibition-preview.png"
+  },
+  "DRAFT_AUCTION_HOUSE": {
+    "tile": "res://assets/buildings/draft-auction-house-tile.png",
+    "thumb": "res://assets/buildings/draft-auction-house-thumb.png",
+    "preview": "res://assets/buildings/draft-auction-house-preview.png"
+  },
+  "DRAFT_BANK": {
+    "tile": "res://assets/buildings/draft-bank-tile.png",
+    "thumb": "res://assets/buildings/draft-bank-thumb.png",
+    "preview": "res://assets/buildings/draft-bank-preview.png"
+  },
+  "DRAFT_BAR": {
+    "tile": "res://assets/buildings/draft-bar-tile.png",
+    "thumb": "res://assets/buildings/draft-bar-thumb.png",
+    "preview": "res://assets/buildings/draft-bar-preview.png"
+  },
+  "DRAFT_BEN_SHOP": {
+    "tile": "res://assets/buildings/draft-ben-shop-tile.png",
+    "thumb": "res://assets/buildings/draft-ben-shop-thumb.png",
+    "preview": "res://assets/buildings/draft-ben-shop-preview.png"
+  },
+  "DRAFT_BIG_BEN": {
+    "tile": "res://assets/buildings/draft-big-ben-tile.png",
+    "thumb": "res://assets/buildings/draft-big-ben-thumb.png",
+    "preview": "res://assets/buildings/draft-big-ben-preview.png"
+  },
+  "DRAFT_BISHOP_STATUE": {
+    "tile": "res://assets/buildings/draft-bishop-statue-tile.png",
+    "thumb": "res://assets/buildings/draft-bishop-statue-thumb.png",
+    "preview": "res://assets/buildings/draft-bishop-statue-preview.png"
+  },
+  "DRAFT_BOOKSTORE": {
+    "tile": "res://assets/buildings/draft-bookstore-tile.png",
+    "thumb": "res://assets/buildings/draft-bookstore-thumb.png",
+    "preview": "res://assets/buildings/draft-bookstore-preview.png"
+  },
+  "DRAFT_BROADCAST_TOWER": {
+    "tile": "res://assets/buildings/draft-broadcast-tower-tile.png",
+    "thumb": "res://assets/buildings/draft-broadcast-tower-thumb.png",
+    "preview": "res://assets/buildings/draft-broadcast-tower-preview.png"
+  },
+  "DRAFT_CASINO": {
+    "tile": "res://assets/buildings/draft-casino-tile.png",
+    "thumb": "res://assets/buildings/draft-casino-thumb.png",
+    "preview": "res://assets/buildings/draft-casino-preview.png"
+  },
+  "DRAFT_CHECK_IN_SPOT": {
+    "tile": "res://assets/buildings/draft-check-in-spot-tile.png",
+    "thumb": "res://assets/buildings/draft-check-in-spot-thumb.png",
+    "preview": "res://assets/buildings/draft-check-in-spot-preview.png"
+  },
+  "DRAFT_CHEMICAL_PLANT": {
+    "tile": "res://assets/buildings/draft-chemical-plant-tile.png",
+    "thumb": "res://assets/buildings/draft-chemical-plant-thumb.png",
+    "preview": "res://assets/buildings/draft-chemical-plant-preview.png"
+  },
+  "DRAFT_CLASSIC_SHOP": {
+    "tile": "res://assets/buildings/draft-classic-shop-tile.png",
+    "thumb": "res://assets/buildings/draft-classic-shop-thumb.png",
+    "preview": "res://assets/buildings/draft-classic-shop-preview.png"
+  },
+  "DRAFT_COLOSSEUM": {
+    "tile": "res://assets/buildings/draft-colosseum-tile.png",
+    "thumb": "res://assets/buildings/draft-colosseum-thumb.png",
+    "preview": "res://assets/buildings/draft-colosseum-preview.png"
+  },
+  "DRAFT_CONSTRUCTION_SITE": {
+    "tile": "res://assets/buildings/draft-construction-site-tile.png",
+    "thumb": "res://assets/buildings/draft-construction-site-thumb.png",
+    "preview": "res://assets/buildings/draft-construction-site-preview.png"
+  },
+  "DRAFT_COSTCO_WAREHOUSE": {
+    "tile": "res://assets/buildings/draft-costco-warehouse-tile.png",
+    "thumb": "res://assets/buildings/draft-costco-warehouse-thumb.png",
+    "preview": "res://assets/buildings/draft-costco-warehouse-preview.png"
+  },
+  "DRAFT_EAST_BILLBOARD": {
+    "tile": "res://assets/buildings/draft-east-billboard-tile.png",
+    "thumb": "res://assets/buildings/draft-east-billboard-thumb.png",
+    "preview": "res://assets/buildings/draft-east-billboard-preview.png"
+  },
+  "DRAFT_EIFFEL_TOWER": {
+    "tile": "res://assets/buildings/draft-eiffel-tower-tile.png",
+    "thumb": "res://assets/buildings/draft-eiffel-tower-thumb.png",
+    "preview": "res://assets/buildings/draft-eiffel-tower-preview.png"
+  },
+  "DRAFT_FOOD_COURT": {
+    "tile": "res://assets/buildings/draft-food-court-tile.png",
+    "thumb": "res://assets/buildings/draft-food-court-thumb.png",
+    "preview": "res://assets/buildings/draft-food-court-preview.png"
+  },
+  "DRAFT_GREAT_WALL": {
+    "tile": "res://assets/buildings/draft-great-wall-tile.png",
+    "thumb": "res://assets/buildings/draft-great-wall-thumb.png",
+    "preview": "res://assets/buildings/draft-great-wall-preview.png"
+  },
+  "DRAFT_GYM": {
+    "tile": "res://assets/buildings/draft-gym-tile.png",
+    "thumb": "res://assets/buildings/draft-gym-thumb.png",
+    "preview": "res://assets/buildings/draft-gym-preview.png"
+  },
+  "DRAFT_HAIMIANLAO": {
+    "tile": "res://assets/buildings/draft-haimianlao-tile.png",
+    "thumb": "res://assets/buildings/draft-haimianlao-thumb.png",
+    "preview": "res://assets/buildings/draft-haimianlao-preview.png"
+  },
+  "DRAFT_HERBAL_TEA": {
+    "tile": "res://assets/buildings/draft-herbal-tea-tile.png",
+    "thumb": "res://assets/buildings/draft-herbal-tea-thumb.png",
+    "preview": "res://assets/buildings/draft-herbal-tea-preview.png"
+  },
+  "DRAFT_HOTEL": {
+    "tile": "res://assets/buildings/draft-hotel-tile.png",
+    "thumb": "res://assets/buildings/draft-hotel-thumb.png",
+    "preview": "res://assets/buildings/draft-hotel-preview.png"
+  },
+  "DRAFT_INVESTMENT_BANK": {
+    "tile": "res://assets/buildings/draft-investment-bank-tile.png",
+    "thumb": "res://assets/buildings/draft-investment-bank-thumb.png",
+    "preview": "res://assets/buildings/draft-investment-bank-preview.png"
+  },
+  "DRAFT_KFC": {
+    "tile": "res://assets/buildings/draft-kfc-tile.png",
+    "thumb": "res://assets/buildings/draft-kfc-thumb.png",
+    "preview": "res://assets/buildings/draft-kfc-preview.png"
+  },
+  "DRAFT_LAPUPU_SHOP": {
+    "tile": "res://assets/buildings/draft-lapupu-shop-tile.png",
+    "thumb": "res://assets/buildings/draft-lapupu-shop-thumb.png",
+    "preview": "res://assets/buildings/draft-lapupu-shop-preview.png"
+  },
+  "DRAFT_LIGHTHOUSE": {
+    "tile": "res://assets/buildings/draft-lighthouse-tile.png",
+    "thumb": "res://assets/buildings/draft-lighthouse-thumb.png",
+    "preview": "res://assets/buildings/draft-lighthouse-preview.png"
+  },
+  "DRAFT_MAYOR_STATUE": {
+    "tile": "res://assets/buildings/draft-mayor-statue-tile.png",
+    "thumb": "res://assets/buildings/draft-mayor-statue-thumb.png",
+    "preview": "res://assets/buildings/draft-mayor-statue-preview.png"
+  },
+  "DRAFT_MCDONALD_LIE": {
+    "tile": "res://assets/buildings/draft-mcdonald-lie-tile.png",
+    "thumb": "res://assets/buildings/draft-mcdonald-lie-thumb.png",
+    "preview": "res://assets/buildings/draft-mcdonald-lie-preview.png"
+  },
+  "DRAFT_METRO_EXIT": {
+    "tile": "res://assets/buildings/draft-metro-exit-tile.png",
+    "thumb": "res://assets/buildings/draft-metro-exit-thumb.png",
+    "preview": "res://assets/buildings/draft-metro-exit-preview.png"
+  },
+  "DRAFT_MOTONG_DRINK": {
+    "tile": "res://assets/buildings/draft-motong-drink-tile.png",
+    "thumb": "res://assets/buildings/draft-motong-drink-thumb.png",
+    "preview": "res://assets/buildings/draft-motong-drink-preview.png"
+  },
+  "DRAFT_MUSEUM": {
+    "tile": "res://assets/buildings/draft-museum-tile.png",
+    "thumb": "res://assets/buildings/draft-museum-thumb.png",
+    "preview": "res://assets/buildings/draft-museum-preview.png"
+  },
+  "DRAFT_NATURE_HABITAT": {
+    "tile": "res://assets/buildings/draft-nature-habitat-tile.png",
+    "thumb": "res://assets/buildings/draft-nature-habitat-thumb.png",
+    "preview": "res://assets/buildings/draft-nature-habitat-preview.png"
+  },
+  "DRAFT_NET_CAFE": {
+    "tile": "res://assets/buildings/draft-net-cafe-tile.png",
+    "thumb": "res://assets/buildings/draft-net-cafe-thumb.png",
+    "preview": "res://assets/buildings/draft-net-cafe-preview.png"
+  },
+  "DRAFT_NORTH_PARK": {
+    "tile": "res://assets/buildings/draft-north-park-tile.png",
+    "thumb": "res://assets/buildings/draft-north-park-thumb.png",
+    "preview": "res://assets/buildings/draft-north-park-preview.png"
+  },
+  "DRAFT_NUCLEAR_POWER": {
+    "tile": "res://assets/buildings/draft-nuclear-power-tile.png",
+    "thumb": "res://assets/buildings/draft-nuclear-power-thumb.png",
+    "preview": "res://assets/buildings/draft-nuclear-power-preview.png"
+  },
+  "DRAFT_OFFICE_TOWER": {
+    "tile": "res://assets/buildings/draft-office-tower-tile.png",
+    "thumb": "res://assets/buildings/draft-office-tower-thumb.png",
+    "preview": "res://assets/buildings/draft-office-tower-preview.png"
+  },
+  "DRAFT_PARK": {
+    "tile": "res://assets/buildings/draft-park-tile.png",
+    "thumb": "res://assets/buildings/draft-park-thumb.png",
+    "preview": "res://assets/buildings/draft-park-preview.png"
+  },
+  "DRAFT_PHOTO_FACTORY": {
+    "tile": "res://assets/buildings/draft-photo-factory-tile.png",
+    "thumb": "res://assets/buildings/draft-photo-factory-thumb.png",
+    "preview": "res://assets/buildings/draft-photo-factory-preview.png"
+  },
+  "DRAFT_PRINT_SHOP": {
+    "tile": "res://assets/buildings/draft-print-shop-tile.png",
+    "thumb": "res://assets/buildings/draft-print-shop-thumb.png",
+    "preview": "res://assets/buildings/draft-print-shop-preview.png"
+  },
+  "DRAFT_PYRAMID": {
+    "tile": "res://assets/buildings/draft-pyramid-tile.png",
+    "thumb": "res://assets/buildings/draft-pyramid-thumb.png",
+    "preview": "res://assets/buildings/draft-pyramid-preview.png"
+  },
+  "DRAFT_QIANDA_PLAZA": {
+    "tile": "res://assets/buildings/draft-qianda-plaza-tile.png",
+    "thumb": "res://assets/buildings/draft-qianda-plaza-thumb.png",
+    "preview": "res://assets/buildings/draft-qianda-plaza-preview.png"
+  },
+  "DRAFT_RESORT": {
+    "tile": "res://assets/buildings/draft-resort-tile.png",
+    "thumb": "res://assets/buildings/draft-resort-thumb.png",
+    "preview": "res://assets/buildings/draft-resort-preview.png"
+  },
+  "DRAFT_SCRAP_YARD": {
+    "tile": "res://assets/buildings/draft-scrap-yard-tile.png",
+    "thumb": "res://assets/buildings/draft-scrap-yard-thumb.png",
+    "preview": "res://assets/buildings/draft-scrap-yard-preview.png"
+  },
+  "DRAFT_SLIM_WEST_SUPERMARKET": {
+    "tile": "res://assets/buildings/draft-slim-west-supermarket-tile.png",
+    "thumb": "res://assets/buildings/draft-slim-west-supermarket-thumb.png",
+    "preview": "res://assets/buildings/draft-slim-west-supermarket-preview.png"
+  },
+  "DRAFT_SLUM": {
+    "tile": "res://assets/buildings/draft-slum-tile.png",
+    "thumb": "res://assets/buildings/draft-slum-thumb.png",
+    "preview": "res://assets/buildings/draft-slum-preview.png"
+  },
+  "DRAFT_SPICE_SHOP": {
+    "tile": "res://assets/buildings/draft-spice-shop-tile.png",
+    "thumb": "res://assets/buildings/draft-spice-shop-thumb.png",
+    "preview": "res://assets/buildings/draft-spice-shop-preview.png"
+  },
+  "DRAFT_STALL": {
+    "tile": "res://assets/buildings/draft-stall-tile.png",
+    "thumb": "res://assets/buildings/draft-stall-thumb.png",
+    "preview": "res://assets/buildings/draft-stall-preview.png"
+  },
+  "DRAFT_STATUE_OF_LIBERTY": {
+    "tile": "res://assets/buildings/draft-statue-of-liberty-tile.png",
+    "thumb": "res://assets/buildings/draft-statue-of-liberty-thumb.png",
+    "preview": "res://assets/buildings/draft-statue-of-liberty-preview.png"
+  },
+  "DRAFT_STOCK_EXCHANGE": {
+    "tile": "res://assets/buildings/draft-stock-exchange-tile.png",
+    "thumb": "res://assets/buildings/draft-stock-exchange-thumb.png",
+    "preview": "res://assets/buildings/draft-stock-exchange-preview.png"
+  },
+  "DRAFT_STONEHENGE": {
+    "tile": "res://assets/buildings/draft-stonehenge-tile.png",
+    "thumb": "res://assets/buildings/draft-stonehenge-thumb.png",
+    "preview": "res://assets/buildings/draft-stonehenge-preview.png"
+  },
+  "DRAFT_THERMAL_POWER": {
+    "tile": "res://assets/buildings/draft-thermal-power-tile.png",
+    "thumb": "res://assets/buildings/draft-thermal-power-thumb.png",
+    "preview": "res://assets/buildings/draft-thermal-power-preview.png"
+  },
+  "DRAFT_THIEF_CAMP": {
+    "tile": "res://assets/buildings/draft-thief-camp-tile.png",
+    "thumb": "res://assets/buildings/draft-thief-camp-thumb.png",
+    "preview": "res://assets/buildings/draft-thief-camp-preview.png"
+  },
+  "DRAFT_URBAN_VILLAGE": {
+    "tile": "res://assets/buildings/draft-urban-village-tile.png",
+    "thumb": "res://assets/buildings/draft-urban-village-thumb.png",
+    "preview": "res://assets/buildings/draft-urban-village-preview.png"
+  },
+  "DRAFT_VIEW_DECK": {
+    "tile": "res://assets/buildings/draft-view-deck-tile.png",
+    "thumb": "res://assets/buildings/draft-view-deck-thumb.png",
+    "preview": "res://assets/buildings/draft-view-deck-preview.png"
+  },
+  "DRAFT_WEST_BILLBOARD": {
+    "tile": "res://assets/buildings/draft-west-billboard-tile.png",
+    "thumb": "res://assets/buildings/draft-west-billboard-thumb.png",
+    "preview": "res://assets/buildings/draft-west-billboard-preview.png"
+  },
+  "DRAFT_WIND_POWER": {
+    "tile": "res://assets/buildings/draft-wind-power-tile.png",
+    "thumb": "res://assets/buildings/draft-wind-power-thumb.png",
+    "preview": "res://assets/buildings/draft-wind-power-preview.png"
+  },
+  "DRAFT_WINERY": {
+    "tile": "res://assets/buildings/draft-winery-tile.png",
+    "thumb": "res://assets/buildings/draft-winery-thumb.png",
+    "preview": "res://assets/buildings/draft-winery-preview.png"
+  }
+}

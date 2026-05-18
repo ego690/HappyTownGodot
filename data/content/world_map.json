@@ -1,0 +1,710 @@
+{
+  "constants": {
+    "size": 9,
+    "chapters": 3,
+    "reveal_radius": 3,
+    "lookout_radius": 5
+  },
+  "currency": {
+    "label": "远征物资",
+    "shortLabel": "物资",
+    "icon": "✦"
+  },
+  "tile_types": {
+    "START": "START",
+    "EMPTY": "EMPTY",
+    "NORMAL": "NORMAL",
+    "ELITE": "ELITE",
+    "EVENT": "EVENT",
+    "REST": "REST",
+    "SHOP": "SHOP",
+    "CHEST": "CHEST",
+    "LOOKOUT": "LOOKOUT",
+    "OBSTACLE": "OBSTACLE",
+    "BOSS": "BOSS"
+  },
+  "tile_type_info": {
+    "START": {
+      "label": "出发点",
+      "icon": "旗",
+      "tone": "start"
+    },
+    "EMPTY": {
+      "label": "空地",
+      "icon": "路",
+      "tone": "empty"
+    },
+    "NORMAL": {
+      "label": "普通关卡",
+      "icon": "战",
+      "tone": "normal"
+    },
+    "ELITE": {
+      "label": "精英关卡",
+      "icon": "强",
+      "tone": "elite"
+    },
+    "EVENT": {
+      "label": "事件",
+      "icon": "事",
+      "tone": "event"
+    },
+    "REST": {
+      "label": "休息点",
+      "icon": "休",
+      "tone": "rest"
+    },
+    "SHOP": {
+      "label": "商店",
+      "icon": "店",
+      "tone": "shop"
+    },
+    "CHEST": {
+      "label": "宝箱",
+      "icon": "箱",
+      "tone": "chest"
+    },
+    "LOOKOUT": {
+      "label": "瞭望台",
+      "icon": "望",
+      "tone": "lookout"
+    },
+    "OBSTACLE": {
+      "label": "障碍",
+      "icon": "阻",
+      "tone": "obstacle"
+    },
+    "BOSS": {
+      "label": "Boss关卡",
+      "icon": "首",
+      "tone": "boss"
+    }
+  },
+  "regions": {
+    "VOLCANO": {
+      "id": "VOLCANO",
+      "name": "火山区",
+      "shortName": "火山",
+      "desc": "区块内关卡会周期性起火，火势可能扩散。",
+      "tone": "volcano",
+      "effects": [
+        {
+          "type": "FIRE",
+          "label": "熔裂火险",
+          "desc": "每 16 小时随机建筑起火，起火建筑暂停营业并可能向邻近建筑蔓延。",
+          "intervalTicks": 16,
+          "fireHp": 3,
+          "maxActive": 2,
+          "spreadAfterTicks": 8,
+          "spreadCooldownTicks": 8,
+          "spreadMaxActive": 4
+        },
+        {
+          "type": "MODIFIERS",
+          "label": "炽热施工",
+          "desc": "食品建筑收益提高，但扩地更难。",
+          "tagIncomeModifiers": {
+            "FOOD": 1.12
+          },
+          "expansionDiscount": 1.08
+        }
+      ]
+    },
+    "GHOST": {
+      "id": "GHOST",
+      "name": "幽灵区",
+      "shortName": "幽灵",
+      "desc": "区块内关卡会随机让建筑失灵。",
+      "tone": "ghost",
+      "effects": [
+        {
+          "type": "BLACKOUT",
+          "label": "幽影干扰",
+          "desc": "每 17 小时随机 2 座建筑失灵 4 小时，失灵期间不接待客人。",
+          "intervalTicks": 17,
+          "durationTicks": 4,
+          "count": 2
+        },
+        {
+          "type": "MODIFIERS",
+          "label": "夜路客流",
+          "desc": "夜生活和文化建筑更吃香。",
+          "tagIncomeModifiers": {
+            "NIGHTLIFE": 1.15,
+            "CULTURE": 1.08
+          }
+        }
+      ]
+    },
+    "FINANCE": {
+      "id": "FINANCE",
+      "name": "金融区",
+      "shortName": "金融",
+      "desc": "区块内建造更贵，但中后期收益更高。",
+      "tone": "finance",
+      "effects": [
+        {
+          "type": "MODIFIERS",
+          "label": "资本热浪",
+          "desc": "中产与奢侈建筑收益提升，但建造成本也提高。",
+          "tagIncomeModifiers": {
+            "MIDDLE": 1.2,
+            "LUXURY": 1.25
+          },
+          "tagCostModifiers": {
+            "MIDDLE": 1.1,
+            "LUXURY": 1.15
+          }
+        },
+        {
+          "type": "DOOM_LINE",
+          "label": "审计阴影",
+          "desc": "第 4 列建筑最终收益略降。",
+          "orientation": "col",
+          "index": 3,
+          "incomeMultiplier": 0.82
+        }
+      ]
+    },
+    "OLD_TOWN": {
+      "id": "OLD_TOWN",
+      "name": "老城区",
+      "shortName": "老城",
+      "desc": "区块内经济型和文化建筑更容易形成收益基础。",
+      "tone": "oldtown",
+      "effects": [
+        {
+          "type": "MODIFIERS",
+          "label": "老街口碑",
+          "desc": "经济型与文化建筑获得固定收益加成，扩地成本略低。",
+          "tagIncomeBonus": {
+            "ECONOMY": 3,
+            "CULTURE": 4
+          },
+          "expansionDiscount": 0.9
+        }
+      ]
+    }
+  },
+  "elite_effects": {
+    "FIRE_DRILL": {
+      "id": "FIRE_DRILL",
+      "name": "高压消防演练",
+      "desc": "额外加入更频繁的起火压力。",
+      "effects": [
+        {
+          "type": "FIRE",
+          "label": "精英火险",
+          "desc": "每 12 小时随机建筑起火，起火需要连续点击扑灭。",
+          "intervalTicks": 12,
+          "fireHp": 4,
+          "maxActive": 2,
+          "spreadAfterTicks": 6,
+          "spreadCooldownTicks": 8,
+          "spreadMaxActive": 5
+        },
+        {
+          "type": "MODIFIERS",
+          "label": "消防腾挪",
+          "desc": "休闲建筑客流略升，但扩地成本稍高。",
+          "tagIncomeModifiers": {
+            "LEISURE": 1.08
+          },
+          "expansionDiscount": 1.04
+        }
+      ]
+    },
+    "BLACKOUT": {
+      "id": "BLACKOUT",
+      "name": "临时封控",
+      "desc": "额外加入停摆失灵。",
+      "effects": [
+        {
+          "type": "BLACKOUT",
+          "label": "精英停摆",
+          "desc": "每 14 小时随机 3 座建筑失灵 3 小时。",
+          "intervalTicks": 14,
+          "durationTicks": 3,
+          "count": 3
+        },
+        {
+          "type": "MODIFIERS",
+          "label": "封控溢价",
+          "desc": "零售建筑建造略贵，但中产客群收益更高。",
+          "tagIncomeModifiers": {
+            "MIDDLE": 1.08
+          },
+          "tagCostModifiers": {
+            "RETAIL": 1.06
+          }
+        }
+      ]
+    },
+    "DOOM_LINE": {
+      "id": "DOOM_LINE",
+      "name": "审计横街",
+      "desc": "指定整行收益降低。",
+      "effects": [
+        {
+          "type": "DOOM_LINE",
+          "label": "精英审计",
+          "desc": "第 3 行建筑最终收益减半。",
+          "orientation": "row",
+          "index": 2,
+          "incomeMultiplier": 0.5
+        },
+        {
+          "type": "MODIFIERS",
+          "label": "审计准备金",
+          "desc": "经济型建筑收益略升，奢侈建筑成本略升。",
+          "tagIncomeBonus": {
+            "ECONOMY": 2
+          },
+          "tagCostModifiers": {
+            "LUXURY": 1.08
+          }
+        }
+      ]
+    }
+  },
+  "bosses": {
+    "1": {
+      "id": "SURVEY_CREW",
+      "name": "财阀测绘队",
+      "desc": "他们试图用审计线压低整片街区的估值。",
+      "effects": [
+        {
+          "type": "DOOM_LINE",
+          "label": "测绘封线",
+          "desc": "第 2 行建筑最终收益减半。",
+          "orientation": "row",
+          "index": 1,
+          "incomeMultiplier": 0.5
+        }
+      ],
+      "regionSynergy": {
+        "FINANCE": [
+          {
+            "type": "MODIFIERS",
+            "label": "财务围猎",
+            "desc": "金融区 Boss 会额外抬高中产建筑成本。",
+            "tagCostModifiers": {
+              "MIDDLE": 1.22
+            }
+          }
+        ]
+      }
+    },
+    "2": {
+      "id": "ROLLER_VANGUARD",
+      "name": "压路机先锋",
+      "desc": "施工队干扰电力，让高价值建筑难以稳定运营。",
+      "effects": [
+        {
+          "type": "BLACKOUT",
+          "label": "先锋断电",
+          "desc": "每 12 小时随机 3 座建筑失灵 4 小时。",
+          "intervalTicks": 12,
+          "durationTicks": 4,
+          "count": 3
+        }
+      ],
+      "regionSynergy": {
+        "VOLCANO": [
+          {
+            "type": "FIRE",
+            "label": "滚烫履带",
+            "desc": "火山区 Boss 会额外引发较慢但更厚的火险。",
+            "intervalTicks": 18,
+            "fireHp": 5,
+            "maxActive": 1,
+            "spreadAfterTicks": 9,
+            "spreadCooldownTicks": 9,
+            "spreadMaxActive": 3
+          }
+        ]
+      }
+    },
+    "3": {
+      "id": "BOARD_DIRECTORS",
+      "name": "财阀董事会",
+      "desc": "终局审查同时带来火险和收益压制。",
+      "effects": [
+        {
+          "type": "FIRE",
+          "label": "终局拆迁令",
+          "desc": "每 11 小时随机建筑起火，火势更容易蔓延。",
+          "intervalTicks": 11,
+          "fireHp": 4,
+          "maxActive": 3,
+          "spreadAfterTicks": 6,
+          "spreadCooldownTicks": 6,
+          "spreadMaxActive": 6
+        },
+        {
+          "type": "DOOM_LINE",
+          "label": "董事会红线",
+          "desc": "第 4 行建筑最终收益降低。",
+          "orientation": "row",
+          "index": 3,
+          "incomeMultiplier": 0.72
+        }
+      ],
+      "regionSynergy": {
+        "GHOST": [
+          {
+            "type": "BLACKOUT",
+            "label": "幽影表决",
+            "desc": "幽灵区终局 Boss 会追加短促断电。",
+            "intervalTicks": 16,
+            "durationTicks": 3,
+            "count": 2
+          }
+        ]
+      }
+    }
+  },
+  "tile_rewards": {
+    "NORMAL": {
+      "mapGold": 25,
+      "packCount": 1,
+      "label": "25 远征物资 + 1 张蓝图"
+    },
+    "ELITE": {
+      "mapGold": 45,
+      "packCount": 2,
+      "label": "45 远征物资 + 2 张蓝图"
+    },
+    "CHEST": {
+      "mapGold": 35,
+      "packCount": 1,
+      "label": "35 远征物资 + 1 张蓝图"
+    },
+    "BOSS": {
+      "mapGold": 75,
+      "packCount": 2,
+      "label": "75 远征物资 + 2 张蓝图"
+    }
+  },
+  "chapter_reward_multipliers": {
+    "1": {
+      "mapGold": 1,
+      "packCount": 1
+    },
+    "2": {
+      "mapGold": 1.25,
+      "packCount": 1
+    },
+    "3": {
+      "mapGold": 1.55,
+      "packCount": 1.5
+    }
+  },
+  "chapter_economy": {
+    "1": {
+      "incomeMultiplier": 1,
+      "costMultiplier": 1,
+      "settlementMultiplier": 1
+    },
+    "2": {
+      "incomeMultiplier": 1.16,
+      "costMultiplier": 1.08,
+      "settlementMultiplier": 1.05
+    },
+    "3": {
+      "incomeMultiplier": 1.34,
+      "costMultiplier": 1.16,
+      "settlementMultiplier": 1.1
+    }
+  },
+  "blueprint_rarity_weights_by_chapter": {
+    "1": {
+      "COMMON": 68,
+      "RARE": 26,
+      "EPIC": 6,
+      "LEGENDARY": 0
+    },
+    "2": {
+      "COMMON": 54,
+      "RARE": 32,
+      "EPIC": 12,
+      "LEGENDARY": 2
+    },
+    "3": {
+      "COMMON": 42,
+      "RARE": 36,
+      "EPIC": 17,
+      "LEGENDARY": 5
+    }
+  },
+  "blueprint_source_bonuses": {
+    "NORMAL": {
+      "RARE": 2
+    },
+    "ELITE": {
+      "RARE": 5,
+      "EPIC": 4
+    },
+    "CHEST": {
+      "RARE": 4,
+      "EPIC": 3
+    },
+    "BOSS": {
+      "RARE": 7,
+      "EPIC": 6,
+      "LEGENDARY": 3
+    },
+    "EVENT": {
+      "RARE": 3
+    },
+    "REST": {
+      "RARE": 2
+    },
+    "SHOP": {
+      "RARE": 4,
+      "EPIC": 2
+    }
+  },
+  "boss_difficulty_by_chapter": {
+    "1": {
+      "quotaMultiplier": 1.08,
+      "pressureTimePenalty": 2,
+      "blockedPlotCount": 0,
+      "rollerEarlyTicks": 0,
+      "desc": "Boss 卡点目标略高。"
+    },
+    "2": {
+      "quotaMultiplier": 1.15,
+      "pressureTimePenalty": 4,
+      "blockedPlotCount": 1,
+      "rollerEarlyTicks": 3,
+      "desc": "Boss 卡点会压缩营业时间，并封锁 1 个地块。"
+    },
+    "3": {
+      "quotaMultiplier": 1.26,
+      "pressureTimePenalty": 6,
+      "blockedPlotCount": 2,
+      "rollerEarlyTicks": 6,
+      "desc": "终局 Boss 会显著抬高目标，并封锁 2 个地块。"
+    }
+  },
+  "roller_rules": {
+    "safeDistance": 3,
+    "minProgress": -1,
+    "markTimePenaltyPerTurn": 5,
+    "minLevelTicksAfterMarks": 10,
+    "chapterRules": {
+      "1": {
+        "delayTurns": 3,
+        "progressPerTurn": 1
+      },
+      "2": {
+        "delayTurns": 3,
+        "progressPerTurn": 1
+      },
+      "3": {
+        "delayTurns": 2,
+        "progressPerTurn": 1
+      }
+    }
+  },
+  "hero_map_traits": {
+    "MAYOR": {
+      "name": "镇长调度",
+      "desc": "开局获得 30 远征物资，经营结算转化为远征物资时 +8%。",
+      "startingMapGold": 30,
+      "settlementMultiplier": 1.08
+    },
+    "PROMOTER": {
+      "name": "路线造势",
+      "desc": "普通/精英/事件获得的远征物资 +10%。",
+      "rewardMultiplier": 1.1,
+      "eventIncomeMultiplier": 1.1
+    },
+    "ARCHITECT": {
+      "name": "施工预判",
+      "desc": "每章压路机多待命 1 回合，追击安全距离需求 -1。",
+      "rollerDelayBonus": 1,
+      "safeDistanceBonus": -1
+    },
+    "INVESTOR": {
+      "name": "沿途议价",
+      "desc": "地图事件和商店的远征物资花费 -15%。",
+      "costMultiplier": 0.85
+    }
+  },
+  "pressure_effects": {
+    "EARLY_ROLLER_TICKS": {
+      "id": "EARLY_ROLLER_TICKS",
+      "label": "提前压路机",
+      "perPressure": 5
+    },
+    "SHORTER_DAY": {
+      "id": "SHORTER_DAY",
+      "label": "营业时间压缩",
+      "perPressure": 2,
+      "minTicks": 20
+    },
+    "HIGHER_QUOTA": {
+      "id": "HIGHER_QUOTA",
+      "label": "目标提高",
+      "perPressure": 0.06
+    },
+    "BLOCKED_PLOTS": {
+      "id": "BLOCKED_PLOTS",
+      "label": "封锁地块",
+      "pressureStep": 2,
+      "maxBlocked": 3
+    }
+  },
+  "choices": {
+    "tile_types": [
+      "EVENT",
+      "REST",
+      "SHOP"
+    ]
+  },
+  "variants": {
+    "event": {
+      "MARKET_DAY": {
+        "id": "MARKET_DAY",
+        "title": "临时集市",
+        "body": "街边摊主们愿意帮忙筹钱，但也有人递来一份更冒险的合作单。",
+        "tone": "正向事件"
+      },
+      "AUDIT_NOTICE": {
+        "id": "AUDIT_NOTICE",
+        "title": "审计通知",
+        "body": "财阀留下的审计条款挡住了路线。可以花资源处理，也可以硬吃一次压力。",
+        "tone": "负向事件"
+      },
+      "FORKED_CONTRACT": {
+        "id": "FORKED_CONTRACT",
+        "title": "双份合约",
+        "body": "两份合同同时摆在桌上，一份稳，一份贪。小镇需要立刻决定。",
+        "tone": "二选一事件"
+      },
+      "RISKY_SPONSOR": {
+        "id": "RISKY_SPONSOR",
+        "title": "风险赞助",
+        "body": "赞助人愿意给出高级资源，但要队伍替他拖住施工队的注意。",
+        "tone": "代价换奖励"
+      }
+    },
+    "rest": {
+      "CAMPFIRE": {
+        "id": "CAMPFIRE",
+        "title": "临时营地",
+        "body": "队伍在旧街灯下短暂停靠，可以整理节奏或修补路线压力。"
+      },
+      "WORKSHOP": {
+        "id": "WORKSHOP",
+        "title": "图纸工坊",
+        "body": "老工匠借出了一张工作台，适合复制或强化接下来要用的蓝图。"
+      }
+    },
+    "chest": {
+      "COMMON": {
+        "id": "COMMON",
+        "title": "补给宝箱",
+        "reward": {
+          "mapGold": 25,
+          "packCount": 1
+        },
+        "label": "25 物资 + 1 张蓝图"
+      },
+      "RARE": {
+        "id": "RARE",
+        "title": "稀有宝箱",
+        "reward": {
+          "mapGold": 45,
+          "packCount": 2
+        },
+        "label": "45 物资 + 2 张蓝图"
+      },
+      "CURSED": {
+        "id": "CURSED",
+        "title": "诅咒宝箱",
+        "reward": {
+          "mapGold": 65,
+          "packCount": 2,
+          "rollerProgress": 1
+        },
+        "label": "65 物资 + 2 张蓝图；压路机推进"
+      }
+    },
+    "lookout": {
+      "RADIAL": {
+        "id": "RADIAL",
+        "title": "高塔瞭望台",
+        "label": "范围开雾",
+        "result": {
+          "revealLookout": true
+        },
+        "detail": "瞭望台揭开了更大范围的地图。"
+      },
+      "FORWARD": {
+        "id": "FORWARD",
+        "title": "前哨瞭望台",
+        "label": "定向开雾",
+        "result": {
+          "revealForward": true
+        },
+        "detail": "前哨标出了通往 Boss 方向的云层。"
+      },
+      "SURVEY": {
+        "id": "SURVEY",
+        "title": "测绘瞭望台",
+        "label": "标记奖励点",
+        "result": {
+          "revealSpecials": true
+        },
+        "detail": "测绘图标出了附近的商店、Boss 与宝箱。"
+      }
+    },
+    "shop": {
+      "CARAVAN": {
+        "id": "CARAVAN",
+        "title": "流动商队",
+        "body": "商队只停留一小会儿，货架会按路线波动价格。"
+      },
+      "BLACK_MARKET": {
+        "id": "BLACK_MARKET",
+        "title": "后巷货摊",
+        "body": "这里能买到更激进的路线工具，但价格不太稳定。"
+      }
+    },
+    "empty": {
+      "COIN_CACHE": {
+        "id": "COIN_CACHE",
+        "title": "旧路零钱",
+        "detail": "队伍在路边找到了一点可用资金。",
+        "result": {
+          "mapGold": 8
+        }
+      },
+      "CLEAR_SIGN": {
+        "id": "CLEAR_SIGN",
+        "title": "清晰路牌",
+        "detail": "路牌标出了附近小路，周围云雾稍微散开。",
+        "result": {
+          "revealSmall": true
+        }
+      },
+      "DELAY_BARRIER": {
+        "id": "DELAY_BARRIER",
+        "title": "临时路障",
+        "detail": "废弃路障能稍微拖住施工前线。",
+        "result": {
+          "rollerProgress": -1
+        }
+      },
+      "QUIET_ROAD": {
+        "id": "QUIET_ROAD",
+        "title": "安静空地",
+        "detail": "这里只是一段安静的旧路，适合快速穿过。",
+        "result": {}
+      }
+    }
+  }
+}

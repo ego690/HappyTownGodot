@@ -1,0 +1,535 @@
+{
+  "cases": [
+    {
+      "chapter": 1,
+      "seed": 17,
+      "hero_id": "MAYOR",
+      "size": 9,
+      "starting_map_gold": 30,
+      "route0": [
+        "8:0",
+        "8:1",
+        "7:1",
+        "6:1",
+        "5:1",
+        "4:1",
+        "3:1",
+        "3:2",
+        "2:2",
+        "1:2",
+        "0:2",
+        "0:3",
+        "0:4",
+        "0:5",
+        "0:6",
+        "0:7",
+        "0:8"
+      ],
+      "validation": {
+        "bossReachable": true,
+        "keyCellsReachable": true,
+        "monotonicRoutes": 99,
+        "mainPathMonotonic": true,
+        "mainPathCombatCount": 9,
+        "combatCount": 12,
+        "normalCount": 8,
+        "eliteCount": 3,
+        "chestCount": 2,
+        "lookoutCount": 1,
+        "chestDistanceOk": true,
+        "valid": true
+      },
+      "type_counts": {
+        "EMPTY": 46,
+        "ELITE": 3,
+        "NORMAL": 8,
+        "BOSS": 1,
+        "OBSTACLE": 4,
+        "EVENT": 13,
+        "CHEST": 2,
+        "LOOKOUT": 1,
+        "REST": 1,
+        "SHOP": 1,
+        "START": 1
+      },
+      "revealed_count": 10,
+      "start_move_ids": [
+        "7:0",
+        "8:1"
+      ],
+      "cells_sample": [
+        {
+          "id": "0:0",
+          "row": 0,
+          "col": 0,
+          "type": "EMPTY",
+          "region_id": "GHOST",
+          "main_path_index": -1,
+          "walkable": true
+        },
+        {
+          "id": "0:1",
+          "row": 0,
+          "col": 1,
+          "type": "EMPTY",
+          "region_id": "GHOST",
+          "main_path_index": -1,
+          "walkable": true
+        },
+        {
+          "id": "0:2",
+          "row": 0,
+          "col": 2,
+          "type": "ELITE",
+          "region_id": "GHOST",
+          "main_path_index": 10,
+          "walkable": true
+        },
+        {
+          "id": "0:3",
+          "row": 0,
+          "col": 3,
+          "type": "NORMAL",
+          "region_id": "GHOST",
+          "main_path_index": 11,
+          "walkable": true
+        },
+        {
+          "id": "0:4",
+          "row": 0,
+          "col": 4,
+          "type": "NORMAL",
+          "region_id": "GHOST",
+          "main_path_index": 12,
+          "walkable": true
+        },
+        {
+          "id": "0:5",
+          "row": 0,
+          "col": 5,
+          "type": "EMPTY",
+          "region_id": "GHOST",
+          "main_path_index": 13,
+          "walkable": true
+        },
+        {
+          "id": "0:6",
+          "row": 0,
+          "col": 6,
+          "type": "NORMAL",
+          "region_id": "FINANCE",
+          "main_path_index": 14,
+          "walkable": true
+        },
+        {
+          "id": "0:7",
+          "row": 0,
+          "col": 7,
+          "type": "EMPTY",
+          "region_id": "FINANCE",
+          "main_path_index": 15,
+          "walkable": true
+        },
+        {
+          "id": "0:8",
+          "row": 0,
+          "col": 8,
+          "type": "BOSS",
+          "region_id": "FINANCE",
+          "main_path_index": 16,
+          "walkable": true
+        },
+        {
+          "id": "1:0",
+          "row": 1,
+          "col": 0,
+          "type": "OBSTACLE",
+          "region_id": "GHOST",
+          "main_path_index": -1,
+          "walkable": false
+        },
+        {
+          "id": "1:1",
+          "row": 1,
+          "col": 1,
+          "type": "EVENT",
+          "region_id": "GHOST",
+          "main_path_index": -1,
+          "walkable": true
+        },
+        {
+          "id": "1:2",
+          "row": 1,
+          "col": 2,
+          "type": "NORMAL",
+          "region_id": "GHOST",
+          "main_path_index": 9,
+          "walkable": true
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "seed": 17,
+      "hero_id": "MAYOR",
+      "size": 9,
+      "starting_map_gold": 30,
+      "route0": [
+        "8:0",
+        "7:0",
+        "7:1",
+        "7:2",
+        "6:2",
+        "5:2",
+        "5:3",
+        "5:4",
+        "4:4",
+        "3:4",
+        "2:4",
+        "2:5",
+        "1:5",
+        "1:6",
+        "1:7",
+        "0:7",
+        "0:8"
+      ],
+      "validation": {
+        "bossReachable": true,
+        "keyCellsReachable": true,
+        "monotonicRoutes": 99,
+        "mainPathMonotonic": true,
+        "mainPathCombatCount": 10,
+        "combatCount": 13,
+        "normalCount": 8,
+        "eliteCount": 4,
+        "chestCount": 2,
+        "lookoutCount": 1,
+        "chestDistanceOk": true,
+        "valid": true
+      },
+      "type_counts": {
+        "EVENT": 14,
+        "CHEST": 2,
+        "EMPTY": 43,
+        "BOSS": 1,
+        "SHOP": 1,
+        "NORMAL": 8,
+        "LOOKOUT": 1,
+        "ELITE": 4,
+        "OBSTACLE": 5,
+        "START": 1,
+        "REST": 1
+      },
+      "revealed_count": 10,
+      "start_move_ids": [
+        "7:0",
+        "8:1"
+      ],
+      "cells_sample": [
+        {
+          "id": "0:0",
+          "row": 0,
+          "col": 0,
+          "type": "EVENT",
+          "region_id": "OLD_TOWN",
+          "main_path_index": -1,
+          "walkable": true
+        },
+        {
+          "id": "0:1",
+          "row": 0,
+          "col": 1,
+          "type": "CHEST",
+          "region_id": "OLD_TOWN",
+          "main_path_index": -1,
+          "walkable": true
+        },
+        {
+          "id": "0:2",
+          "row": 0,
+          "col": 2,
+          "type": "EMPTY",
+          "region_id": "OLD_TOWN",
+          "main_path_index": -1,
+          "walkable": true
+        },
+        {
+          "id": "0:3",
+          "row": 0,
+          "col": 3,
+          "type": "EMPTY",
+          "region_id": "GHOST",
+          "main_path_index": -1,
+          "walkable": true
+        },
+        {
+          "id": "0:4",
+          "row": 0,
+          "col": 4,
+          "type": "EMPTY",
+          "region_id": "GHOST",
+          "main_path_index": -1,
+          "walkable": true
+        },
+        {
+          "id": "0:5",
+          "row": 0,
+          "col": 5,
+          "type": "EMPTY",
+          "region_id": "FINANCE",
+          "main_path_index": -1,
+          "walkable": true
+        },
+        {
+          "id": "0:6",
+          "row": 0,
+          "col": 6,
+          "type": "EVENT",
+          "region_id": "FINANCE",
+          "main_path_index": -1,
+          "walkable": true
+        },
+        {
+          "id": "0:7",
+          "row": 0,
+          "col": 7,
+          "type": "EMPTY",
+          "region_id": "FINANCE",
+          "main_path_index": 15,
+          "walkable": true
+        },
+        {
+          "id": "0:8",
+          "row": 0,
+          "col": 8,
+          "type": "BOSS",
+          "region_id": "FINANCE",
+          "main_path_index": 16,
+          "walkable": true
+        },
+        {
+          "id": "1:0",
+          "row": 1,
+          "col": 0,
+          "type": "SHOP",
+          "region_id": "GHOST",
+          "main_path_index": -1,
+          "walkable": true
+        },
+        {
+          "id": "1:1",
+          "row": 1,
+          "col": 1,
+          "type": "EVENT",
+          "region_id": "OLD_TOWN",
+          "main_path_index": -1,
+          "walkable": true
+        },
+        {
+          "id": "1:2",
+          "row": 1,
+          "col": 2,
+          "type": "EMPTY",
+          "region_id": "OLD_TOWN",
+          "main_path_index": -1,
+          "walkable": true
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "seed": 17,
+      "hero_id": "MAYOR",
+      "size": 9,
+      "starting_map_gold": 30,
+      "route0": [
+        "8:0",
+        "7:0",
+        "7:1",
+        "6:1",
+        "5:1",
+        "4:1",
+        "4:2",
+        "3:2",
+        "3:3",
+        "2:3",
+        "1:3",
+        "1:4",
+        "0:4",
+        "0:5",
+        "0:6",
+        "0:7",
+        "0:8"
+      ],
+      "validation": {
+        "bossReachable": true,
+        "keyCellsReachable": true,
+        "monotonicRoutes": 99,
+        "mainPathMonotonic": true,
+        "mainPathCombatCount": 10,
+        "combatCount": 14,
+        "normalCount": 8,
+        "eliteCount": 5,
+        "chestCount": 2,
+        "lookoutCount": 1,
+        "chestDistanceOk": true,
+        "valid": true
+      },
+      "type_counts": {
+        "CHEST": 2,
+        "OBSTACLE": 6,
+        "EMPTY": 37,
+        "NORMAL": 8,
+        "BOSS": 1,
+        "EVENT": 18,
+        "ELITE": 5,
+        "LOOKOUT": 1,
+        "SHOP": 1,
+        "START": 1,
+        "REST": 1
+      },
+      "revealed_count": 10,
+      "start_move_ids": [
+        "7:0",
+        "8:1"
+      ],
+      "cells_sample": [
+        {
+          "id": "0:0",
+          "row": 0,
+          "col": 0,
+          "type": "CHEST",
+          "region_id": "FINANCE",
+          "main_path_index": -1,
+          "walkable": true
+        },
+        {
+          "id": "0:1",
+          "row": 0,
+          "col": 1,
+          "type": "OBSTACLE",
+          "region_id": "FINANCE",
+          "main_path_index": -1,
+          "walkable": false
+        },
+        {
+          "id": "0:2",
+          "row": 0,
+          "col": 2,
+          "type": "OBSTACLE",
+          "region_id": "FINANCE",
+          "main_path_index": -1,
+          "walkable": false
+        },
+        {
+          "id": "0:3",
+          "row": 0,
+          "col": 3,
+          "type": "OBSTACLE",
+          "region_id": "FINANCE",
+          "main_path_index": -1,
+          "walkable": false
+        },
+        {
+          "id": "0:4",
+          "row": 0,
+          "col": 4,
+          "type": "EMPTY",
+          "region_id": "FINANCE",
+          "main_path_index": 12,
+          "walkable": true
+        },
+        {
+          "id": "0:5",
+          "row": 0,
+          "col": 5,
+          "type": "NORMAL",
+          "region_id": "VOLCANO",
+          "main_path_index": 13,
+          "walkable": true
+        },
+        {
+          "id": "0:6",
+          "row": 0,
+          "col": 6,
+          "type": "NORMAL",
+          "region_id": "FINANCE",
+          "main_path_index": 14,
+          "walkable": true
+        },
+        {
+          "id": "0:7",
+          "row": 0,
+          "col": 7,
+          "type": "EMPTY",
+          "region_id": "FINANCE",
+          "main_path_index": 15,
+          "walkable": true
+        },
+        {
+          "id": "0:8",
+          "row": 0,
+          "col": 8,
+          "type": "BOSS",
+          "region_id": "FINANCE",
+          "main_path_index": 16,
+          "walkable": true
+        },
+        {
+          "id": "1:0",
+          "row": 1,
+          "col": 0,
+          "type": "EVENT",
+          "region_id": "VOLCANO",
+          "main_path_index": -1,
+          "walkable": true
+        },
+        {
+          "id": "1:1",
+          "row": 1,
+          "col": 1,
+          "type": "OBSTACLE",
+          "region_id": "OLD_TOWN",
+          "main_path_index": -1,
+          "walkable": false
+        },
+        {
+          "id": "1:2",
+          "row": 1,
+          "col": 2,
+          "type": "OBSTACLE",
+          "region_id": "OLD_TOWN",
+          "main_path_index": -1,
+          "walkable": false
+        }
+      ]
+    }
+  ],
+  "movement_case": {
+    "from": {
+      "row": 8,
+      "col": 0
+    },
+    "target": {
+      "id": "7:0",
+      "row": 7,
+      "col": 0
+    },
+    "moved_pos": {
+      "row": 7,
+      "col": 0
+    },
+    "roller_turn_before": 0,
+    "roller_turn_after": 1,
+    "target_distance": 1
+  },
+  "roller_case": {
+    "progress_after_delta": 2,
+    "sample_marked_cell": {
+      "id": "6:0",
+      "progress": 2,
+      "marks": 2,
+      "time_penalty": 10
+    }
+  }
+}

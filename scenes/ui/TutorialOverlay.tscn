@@ -1,0 +1,65 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/TutorialOverlay.gd" id="1_tutorial"]
+
+[node name="TutorialOverlay" type="CanvasLayer"]
+layer = 50
+script = ExtResource("1_tutorial")
+
+[node name="Shade" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.08, 0.16, 0.18, 0.22)
+
+[node name="Panel" type="PanelContainer" parent="."]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -250.0
+offset_top = 24.0
+offset_right = 250.0
+offset_bottom = 184.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Margin" type="MarginContainer" parent="Panel"]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 16
+
+[node name="Stack" type="VBoxContainer" parent="Panel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Title" type="Label" parent="Panel/Margin/Stack"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.27, 0.31, 1)
+theme_override_font_sizes/font_size = 20
+text = "指引"
+
+[node name="Copy" type="Label" parent="Panel/Margin/Stack"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.2, 0.34, 0.34, 1)
+theme_override_font_sizes/font_size = 16
+autowrap_mode = 3
+text = ""
+
+[node name="Actions" type="HBoxContainer" parent="Panel/Margin/Stack"]
+layout_mode = 2
+alignment = 2
+theme_override_constants/separation = 8
+
+[node name="SkipButton" type="Button" parent="Panel/Margin/Stack/Actions"]
+layout_mode = 2
+custom_minimum_size = Vector2(120, 40)
+text = "跳过"
+
+[node name="NextButton" type="Button" parent="Panel/Margin/Stack/Actions"]
+layout_mode = 2
+custom_minimum_size = Vector2(120, 40)
+text = "下一步"

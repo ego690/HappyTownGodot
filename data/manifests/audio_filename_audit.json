@@ -1,0 +1,151 @@
+{
+  "policy": "preserve_runtime_filenames_use_manifest_mapping",
+  "rename_runtime_copies_to_ascii": false,
+  "chinese_or_non_ascii_files": [
+    {
+      "id": "sfx_ui_transition",
+      "source_file": "public/assets/audio/sfx/UI切换.mp3",
+      "target_path": "res://assets/audio/sfx/UI切换.mp3",
+      "source_has_non_ascii": true,
+      "extension_is_uppercase": false,
+      "utf8_safe": true
+    },
+    {
+      "id": "sfx_menu_button",
+      "source_file": "public/assets/audio/sfx/主界面按钮点击.mp3",
+      "target_path": "res://assets/audio/sfx/主界面按钮点击.mp3",
+      "source_has_non_ascii": true,
+      "extension_is_uppercase": false,
+      "utf8_safe": true
+    },
+    {
+      "id": "sfx_resource_submit",
+      "source_file": "public/assets/audio/sfx/回到主城上交资源.wav",
+      "target_path": "res://assets/audio/sfx/回到主城上交资源.wav",
+      "source_has_non_ascii": true,
+      "extension_is_uppercase": false,
+      "utf8_safe": true
+    },
+    {
+      "id": "sfx_blueprint_select",
+      "source_file": "public/assets/audio/sfx/建筑蓝图选择时.wav",
+      "target_path": "res://assets/audio/sfx/建筑蓝图选择时.wav",
+      "source_has_non_ascii": true,
+      "extension_is_uppercase": false,
+      "utf8_safe": true
+    },
+    {
+      "id": "sfx_build_complete",
+      "source_file": "public/assets/audio/sfx/建筑造好后.wav",
+      "target_path": "res://assets/audio/sfx/建筑造好后.wav",
+      "source_has_non_ascii": true,
+      "extension_is_uppercase": false,
+      "utf8_safe": true
+    },
+    {
+      "id": "sfx_pack_open",
+      "source_file": "public/assets/audio/sfx/打开礼包.WAV",
+      "target_path": "res://assets/audio/sfx/打开礼包.WAV",
+      "source_has_non_ascii": true,
+      "extension_is_uppercase": true,
+      "utf8_safe": true
+    },
+    {
+      "id": "sfx_coin_pickup",
+      "source_file": "public/assets/audio/sfx/捡起地上掉落的金币.wav",
+      "target_path": "res://assets/audio/sfx/捡起地上掉落的金币.wav",
+      "source_has_non_ascii": true,
+      "extension_is_uppercase": false,
+      "utf8_safe": true
+    },
+    {
+      "id": "sfx_money_scatter",
+      "source_file": "public/assets/audio/sfx/撒钱.mp3",
+      "target_path": "res://assets/audio/sfx/撒钱.mp3",
+      "source_has_non_ascii": true,
+      "extension_is_uppercase": false,
+      "utf8_safe": true
+    },
+    {
+      "id": "sfx_ui_click",
+      "source_file": "public/assets/audio/sfx/点击UI.wav",
+      "target_path": "res://assets/audio/sfx/点击UI.wav",
+      "source_has_non_ascii": true,
+      "extension_is_uppercase": false,
+      "utf8_safe": true
+    },
+    {
+      "id": "sfx_ui_click_alt",
+      "source_file": "public/assets/audio/sfx/点击UI2.wav",
+      "target_path": "res://assets/audio/sfx/点击UI2.wav",
+      "source_has_non_ascii": true,
+      "extension_is_uppercase": false,
+      "utf8_safe": true
+    },
+    {
+      "id": "sfx_player_attack",
+      "source_file": "public/assets/audio/sfx/玩家普通攻击.wav",
+      "target_path": "res://assets/audio/sfx/玩家普通攻击.wav",
+      "source_has_non_ascii": true,
+      "extension_is_uppercase": false,
+      "utf8_safe": true
+    },
+    {
+      "id": "sfx_checkout_coin",
+      "source_file": "public/assets/audio/sfx/结账金币.wav",
+      "target_path": "res://assets/audio/sfx/结账金币.wav",
+      "source_has_non_ascii": true,
+      "extension_is_uppercase": false,
+      "utf8_safe": true
+    },
+    {
+      "id": "sfx_book_flip",
+      "source_file": "public/assets/audio/sfx/翻书.wav",
+      "target_path": "res://assets/audio/sfx/翻书.wav",
+      "source_has_non_ascii": true,
+      "extension_is_uppercase": false,
+      "utf8_safe": true
+    },
+    {
+      "id": "sfx_shovel",
+      "source_file": "public/assets/audio/sfx/铲子.mp3",
+      "target_path": "res://assets/audio/sfx/铲子.mp3",
+      "source_has_non_ascii": true,
+      "extension_is_uppercase": false,
+      "utf8_safe": true
+    }
+  ],
+  "uppercase_extension_files": [
+    {
+      "id": "sfx_pack_open",
+      "source_file": "public/assets/audio/sfx/打开礼包.WAV",
+      "target_path": "res://assets/audio/sfx/打开礼包.WAV",
+      "source_has_non_ascii": true,
+      "extension_is_uppercase": true,
+      "utf8_safe": true
+    }
+  ],
+  "utf8_unsafe_files": [],
+  "source_to_target": {
+    "public/assets/audio/bgm/bgm_main_menu_loop.wav": "res://assets/audio/bgm/bgm_main_menu_loop.wav",
+    "public/assets/audio/bgm/bgm_planning_loop.wav": "res://assets/audio/bgm/bgm_planning_loop.wav",
+    "public/assets/audio/bgm/bgm_road_roller_loop.wav": "res://assets/audio/bgm/bgm_road_roller_loop.wav",
+    "public/assets/audio/bgm/bgm_service_loop.wav": "res://assets/audio/bgm/bgm_service_loop.wav",
+    "public/assets/audio/bgm/bgm_shop_loop.wav": "res://assets/audio/bgm/bgm_shop_loop.wav",
+    "public/assets/audio/bgm/mx_day_clear_stinger.wav": "res://assets/audio/bgm/mx_day_clear_stinger.wav",
+    "public/assets/audio/sfx/UI切换.mp3": "res://assets/audio/sfx/UI切换.mp3",
+    "public/assets/audio/sfx/主界面按钮点击.mp3": "res://assets/audio/sfx/主界面按钮点击.mp3",
+    "public/assets/audio/sfx/回到主城上交资源.wav": "res://assets/audio/sfx/回到主城上交资源.wav",
+    "public/assets/audio/sfx/建筑蓝图选择时.wav": "res://assets/audio/sfx/建筑蓝图选择时.wav",
+    "public/assets/audio/sfx/建筑造好后.wav": "res://assets/audio/sfx/建筑造好后.wav",
+    "public/assets/audio/sfx/打开礼包.WAV": "res://assets/audio/sfx/打开礼包.WAV",
+    "public/assets/audio/sfx/捡起地上掉落的金币.wav": "res://assets/audio/sfx/捡起地上掉落的金币.wav",
+    "public/assets/audio/sfx/撒钱.mp3": "res://assets/audio/sfx/撒钱.mp3",
+    "public/assets/audio/sfx/点击UI.wav": "res://assets/audio/sfx/点击UI.wav",
+    "public/assets/audio/sfx/点击UI2.wav": "res://assets/audio/sfx/点击UI2.wav",
+    "public/assets/audio/sfx/玩家普通攻击.wav": "res://assets/audio/sfx/玩家普通攻击.wav",
+    "public/assets/audio/sfx/结账金币.wav": "res://assets/audio/sfx/结账金币.wav",
+    "public/assets/audio/sfx/翻书.wav": "res://assets/audio/sfx/翻书.wav",
+    "public/assets/audio/sfx/铲子.mp3": "res://assets/audio/sfx/铲子.mp3"
+  }
+}

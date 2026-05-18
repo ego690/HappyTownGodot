@@ -1,0 +1,13 @@
+{
+  "name": "happy-town-godot",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "audit:imports": "node scripts/auditGodotImports.mjs",
+    "audit:size": "node scripts/auditGodotPackageSize.mjs",
+    "audit:export": "node scripts/auditGodotExport.mjs",
+    "audit:ui": "node scripts/auditGodotUiScenes.mjs",
+    "audit:milestone": "node scripts/auditGodotMilestone.mjs"
+  }
+}

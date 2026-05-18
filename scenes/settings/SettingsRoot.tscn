@@ -1,0 +1,141 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/SettingsRoot.gd" id="1_settings"]
+
+[node name="SettingsRoot" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_settings")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.917647, 0.960784, 0.980392, 1)
+
+[node name="Panel" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -280.0
+offset_top = -238.0
+offset_right = 280.0
+offset_bottom = 238.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Margin" type="MarginContainer" parent="Panel"]
+layout_mode = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 24
+
+[node name="Stack" type="VBoxContainer" parent="Panel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Title" type="Label" parent="Panel/Margin/Stack"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.27, 0.31, 1)
+theme_override_font_sizes/font_size = 32
+horizontal_alignment = 1
+text = "设置"
+
+[node name="MusicLabel" type="Label" parent="Panel/Margin/Stack"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.19, 0.32, 0.33, 1)
+theme_override_font_sizes/font_size = 17
+text = "音乐"
+
+[node name="MusicSlider" type="HSlider" parent="Panel/Margin/Stack"]
+layout_mode = 2
+min_value = 0.0
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="SfxLabel" type="Label" parent="Panel/Margin/Stack"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.19, 0.32, 0.33, 1)
+theme_override_font_sizes/font_size = 17
+text = "音效"
+
+[node name="SfxSlider" type="HSlider" parent="Panel/Margin/Stack"]
+layout_mode = 2
+min_value = 0.0
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="Feedback" type="Label" parent="Panel/Margin/Stack"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.24, 0.42, 0.25, 1)
+theme_override_font_sizes/font_size = 15
+horizontal_alignment = 1
+text = ""
+
+[node name="GameActions" type="HBoxContainer" parent="Panel/Margin/Stack"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 10
+
+[node name="ResumeButton" type="Button" parent="Panel/Margin/Stack/GameActions"]
+layout_mode = 2
+custom_minimum_size = Vector2(150, 42)
+text = "继续"
+
+[node name="RestartButton" type="Button" parent="Panel/Margin/Stack/GameActions"]
+layout_mode = 2
+custom_minimum_size = Vector2(150, 42)
+text = "重开当天"
+
+[node name="SurrenderButton" type="Button" parent="Panel/Margin/Stack/GameActions"]
+layout_mode = 2
+custom_minimum_size = Vector2(150, 42)
+text = "认输"
+
+[node name="DebugActions" type="HBoxContainer" parent="Panel/Margin/Stack"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 10
+
+[node name="ResetTutorialButton" type="Button" parent="Panel/Margin/Stack/DebugActions"]
+layout_mode = 2
+custom_minimum_size = Vector2(150, 38)
+text = "重置教程"
+
+[node name="SkipTutorialDebugButton" type="Button" parent="Panel/Margin/Stack/DebugActions"]
+layout_mode = 2
+custom_minimum_size = Vector2(170, 38)
+text = "跳过教程：关"
+
+[node name="ResetMetaButton" type="Button" parent="Panel/Margin/Stack/DebugActions"]
+layout_mode = 2
+custom_minimum_size = Vector2(150, 38)
+text = "重置解锁"
+
+[node name="NavActions" type="HBoxContainer" parent="Panel/Margin/Stack"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 10
+
+[node name="MenuButton" type="Button" parent="Panel/Margin/Stack/NavActions"]
+layout_mode = 2
+custom_minimum_size = Vector2(170, 42)
+text = "主菜单"
+
+[node name="BackButton" type="Button" parent="Panel/Margin/Stack/NavActions"]
+layout_mode = 2
+custom_minimum_size = Vector2(170, 42)
+text = "返回"

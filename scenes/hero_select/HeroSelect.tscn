@@ -1,0 +1,148 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/HeroSelect.gd" id="1_hero"]
+[ext_resource type="Texture2D" path="res://assets/ui/background-hero-select.png" id="2_bg"]
+
+[node name="HeroSelect" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hero")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="BackgroundTint" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.247059, 0.509804, 0.678431, 0.18)
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 34
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 34
+theme_override_constants/margin_bottom = 18
+
+[node name="Stack" type="VBoxContainer" parent="Margin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Header" type="HBoxContainer" parent="Margin/Stack"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="Margin/Stack/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 0.88, 0.35, 1)
+theme_override_font_sizes/font_size = 30
+text = ""
+
+[node name="BackButton" type="Button" parent="Margin/Stack/Header"]
+layout_mode = 2
+custom_minimum_size = Vector2(128, 40)
+text = ""
+
+[node name="Body" type="HBoxContainer" parent="Margin/Stack"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="HeroPanel" type="PanelContainer" parent="Margin/Stack/Body"]
+layout_mode = 2
+custom_minimum_size = Vector2(336, 0)
+
+[node name="HeroMargin" type="MarginContainer" parent="Margin/Stack/Body/HeroPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="HeroGrid" type="GridContainer" parent="Margin/Stack/Body/HeroPanel/HeroMargin"]
+layout_mode = 2
+columns = 1
+
+[node name="DetailPanel" type="PanelContainer" parent="Margin/Stack/Body"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 0)
+
+[node name="DetailMargin" type="MarginContainer" parent="Margin/Stack/Body/DetailPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 14
+
+[node name="DetailStack" type="VBoxContainer" parent="Margin/Stack/Body/DetailPanel/DetailMargin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="HeroArt" type="TextureRect" parent="Margin/Stack/Body/DetailPanel/DetailMargin/DetailStack"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 230)
+expand_mode = 1
+stretch_mode = 5
+
+[node name="HeroName" type="Label" parent="Margin/Stack/Body/DetailPanel/DetailMargin/DetailStack"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.18, 0.27, 0.29, 1)
+theme_override_font_sizes/font_size = 30
+autowrap_mode = 3
+text = "Hero"
+
+[node name="Quote" type="Label" parent="Margin/Stack/Body/DetailPanel/DetailMargin/DetailStack"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.36, 0.28, 0.18, 1)
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+text = ""
+
+[node name="Passive" type="Label" parent="Margin/Stack/Body/DetailPanel/DetailMargin/DetailStack"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.18, 0.33, 0.25, 1)
+theme_override_font_sizes/font_size = 15
+autowrap_mode = 3
+text = ""
+
+[node name="Active" type="Label" parent="Margin/Stack/Body/DetailPanel/DetailMargin/DetailStack"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.22, 0.31, 0.52, 1)
+theme_override_font_sizes/font_size = 15
+autowrap_mode = 3
+text = ""
+
+[node name="Inventory" type="Label" parent="Margin/Stack/Body/DetailPanel/DetailMargin/DetailStack"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.22, 0.32, 0.31, 1)
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+text = ""
+
+[node name="StartButton" type="Button" parent="Margin/Stack/Body/DetailPanel/DetailMargin/DetailStack"]
+layout_mode = 2
+custom_minimum_size = Vector2(260, 46)
+text = ""

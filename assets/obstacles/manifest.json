@@ -1,0 +1,13 @@
+﻿{
+    "generatedAt":  "2026-05-09T07:11:17.1799625Z",
+    "style":  "happy-town image2 flat grass-base obstacle tiles",
+    "source":  "output/image2-obstacles/obstacles-grass-image2-v1/raw",
+    "backup":  "output/image2-obstacles/official-obstacles-backup-before-image2-install",
+    "slugs":  [
+                  "rubble",
+                  "trash",
+                  "overgrowth",
+                  "barricade"
+              ],
+    "size":  512
+}

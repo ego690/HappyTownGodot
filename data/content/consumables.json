@@ -1,0 +1,34 @@
+[
+  {
+    "id": "WALLET",
+    "name": "胀鼓鼓的钱包",
+    "icon": "💰",
+    "type": "INSTANT",
+    "desc": "立即获得 30G 资金。",
+    "cost": 15
+  },
+  {
+    "id": "STAMP",
+    "name": "黄金印章",
+    "icon": "💮",
+    "type": "TARGET",
+    "desc": "选定一个建筑，使其在本天内的基础收益激增 +15。",
+    "cost": 25
+  },
+  {
+    "id": "CLOCK",
+    "name": "时间沙漏",
+    "icon": "⏳",
+    "type": "INSTANT",
+    "desc": "时光倒流，将本局的剩余时间延长 6 小时。",
+    "cost": 30
+  },
+  {
+    "id": "FLYER",
+    "name": "传单轰炸",
+    "icon": "📰",
+    "type": "INSTANT",
+    "desc": "无视刷新时间，立即召唤 3 名游客进入随机建筑消费。",
+    "cost": 20
+  }
+]

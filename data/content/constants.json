@@ -1,0 +1,24 @@
+{
+  "grid_rows": 5,
+  "grid_cols": 7,
+  "total_cells": 35,
+  "total_ticks": 60,
+  "campaign_level_count": 7,
+  "cell_gap": 8,
+  "cell_size": 106,
+  "canvas_width": 790,
+  "canvas_height": 562,
+  "quota_by_day": [
+    600,
+    900,
+    1300,
+    1650,
+    2400,
+    1750,
+    3200
+  ],
+  "endless_level_overrides": {
+    "name": "无尽经营",
+    "desc": "关卡特性循环出现，指标继续增长。"
+  }
+}

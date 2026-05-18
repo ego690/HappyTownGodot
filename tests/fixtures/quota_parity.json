@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "day": 1,
+      "expected": 600
+    },
+    {
+      "day": 2,
+      "expected": 900
+    },
+    {
+      "day": 3,
+      "expected": 1300
+    },
+    {
+      "day": 4,
+      "expected": 1650
+    },
+    {
+      "day": 5,
+      "expected": 2400
+    },
+    {
+      "day": 6,
+      "expected": 1750
+    },
+    {
+      "day": 7,
+      "expected": 3200
+    }
+  ]
+}

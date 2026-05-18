@@ -1,0 +1,22 @@
+{
+  "MAYOR": {
+    "DRAFT_STALL": 8,
+    "BBQ": 4,
+    "PARK": 3
+  },
+  "PROMOTER": {
+    "DRAFT_STALL": 6,
+    "BBQ": 6,
+    "POPUP": 2
+  },
+  "ARCHITECT": {
+    "DRAFT_STALL": 7,
+    "PARK": 5,
+    "BBQ": 2
+  },
+  "INVESTOR": {
+    "DRAFT_STALL": 6,
+    "BBQ": 4,
+    "POPUP": 3
+  }
+}

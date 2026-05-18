@@ -1,0 +1,1596 @@
+{
+  "tiles": [
+    {
+      "id": "grass",
+      "path": "res://assets/tiles/grass.png",
+      "source_file": "public/assets/tiles/grass.png"
+    },
+    {
+      "id": "grass-tile-v1",
+      "path": "res://assets/tiles/source/grass-tile-v1.png",
+      "source_file": "public/assets/tiles/source/grass-tile-v1.png"
+    },
+    {
+      "id": "unbuildable",
+      "path": "res://assets/tiles/unbuildable.png",
+      "source_file": "public/assets/tiles/unbuildable.png"
+    }
+  ],
+  "ui": [
+    {
+      "id": "achievement-badge",
+      "path": "res://assets/ui/achievement-badge.png",
+      "source_file": "public/assets/ui/achievement-badge.png"
+    },
+    {
+      "id": "architect-skill",
+      "path": "res://assets/ui/architect-skill.png",
+      "source_file": "public/assets/ui/architect-skill.png"
+    },
+    {
+      "id": "art-audit-badge",
+      "path": "res://assets/ui/art-audit-badge.png",
+      "source_file": "public/assets/ui/art-audit-badge.png"
+    },
+    {
+      "id": "background-hero-select",
+      "path": "res://assets/ui/background-hero-select.png",
+      "source_file": "public/assets/ui/background-hero-select.png"
+    },
+    {
+      "id": "background-loading",
+      "path": "res://assets/ui/background-loading.png",
+      "source_file": "public/assets/ui/background-loading.png"
+    },
+    {
+      "id": "background-main-menu-image2-v1-raw",
+      "path": "res://assets/ui/background-main-menu-image2-v1-raw.png",
+      "source_file": "public/assets/ui/background-main-menu-image2-v1-raw.png"
+    },
+    {
+      "id": "background-main-menu-image2-v1",
+      "path": "res://assets/ui/background-main-menu-image2-v1.png",
+      "source_file": "public/assets/ui/background-main-menu-image2-v1.png"
+    },
+    {
+      "id": "background-main-menu-key-art-v3",
+      "path": "res://assets/ui/background-main-menu-key-art-v3.png",
+      "source_file": "public/assets/ui/background-main-menu-key-art-v3.png"
+    },
+    {
+      "id": "background-main-menu",
+      "path": "res://assets/ui/background-main-menu.png",
+      "source_file": "public/assets/ui/background-main-menu.png"
+    },
+    {
+      "id": "background-victory-key-art",
+      "path": "res://assets/ui/background-victory-key-art.png",
+      "source_file": "public/assets/ui/background-victory-key-art.png"
+    },
+    {
+      "id": "blueprint-pack-basic-shop",
+      "path": "res://assets/ui/blueprint-pack-basic-shop.png",
+      "source_file": "public/assets/ui/blueprint-pack-basic-shop.png"
+    },
+    {
+      "id": "blueprint-pack-blind-supplement",
+      "path": "res://assets/ui/blueprint-pack-blind-supplement.png",
+      "source_file": "public/assets/ui/blueprint-pack-blind-supplement.png"
+    },
+    {
+      "id": "blueprint-pack-chain-entertainment",
+      "path": "res://assets/ui/blueprint-pack-chain-entertainment.png",
+      "source_file": "public/assets/ui/blueprint-pack-chain-entertainment.png"
+    },
+    {
+      "id": "blueprint-pack-civic-support",
+      "path": "res://assets/ui/blueprint-pack-civic-support.png",
+      "source_file": "public/assets/ui/blueprint-pack-civic-support.png"
+    },
+    {
+      "id": "blueprint-pack-culture-business",
+      "path": "res://assets/ui/blueprint-pack-culture-business.png",
+      "source_file": "public/assets/ui/blueprint-pack-culture-business.png"
+    },
+    {
+      "id": "blueprint-pack-culture",
+      "path": "res://assets/ui/blueprint-pack-culture.png",
+      "source_file": "public/assets/ui/blueprint-pack-culture.png"
+    },
+    {
+      "id": "blueprint-pack-decor",
+      "path": "res://assets/ui/blueprint-pack-decor.png",
+      "source_file": "public/assets/ui/blueprint-pack-decor.png"
+    },
+    {
+      "id": "blueprint-pack-direction-layout",
+      "path": "res://assets/ui/blueprint-pack-direction-layout.png",
+      "source_file": "public/assets/ui/blueprint-pack-direction-layout.png"
+    },
+    {
+      "id": "blueprint-pack-economy",
+      "path": "res://assets/ui/blueprint-pack-economy.png",
+      "source_file": "public/assets/ui/blueprint-pack-economy.png"
+    },
+    {
+      "id": "blueprint-pack-energy-time",
+      "path": "res://assets/ui/blueprint-pack-energy-time.png",
+      "source_file": "public/assets/ui/blueprint-pack-energy-time.png"
+    },
+    {
+      "id": "blueprint-pack-finance-debt",
+      "path": "res://assets/ui/blueprint-pack-finance-debt.png",
+      "source_file": "public/assets/ui/blueprint-pack-finance-debt.png"
+    },
+    {
+      "id": "blueprint-pack-food-system",
+      "path": "res://assets/ui/blueprint-pack-food-system.png",
+      "source_file": "public/assets/ui/blueprint-pack-food-system.png"
+    },
+    {
+      "id": "blueprint-pack-food",
+      "path": "res://assets/ui/blueprint-pack-food.png",
+      "source_file": "public/assets/ui/blueprint-pack-food.png"
+    },
+    {
+      "id": "blueprint-pack-growth-business",
+      "path": "res://assets/ui/blueprint-pack-growth-business.png",
+      "source_file": "public/assets/ui/blueprint-pack-growth-business.png"
+    },
+    {
+      "id": "blueprint-pack-hand-management",
+      "path": "res://assets/ui/blueprint-pack-hand-management.png",
+      "source_file": "public/assets/ui/blueprint-pack-hand-management.png"
+    },
+    {
+      "id": "blueprint-pack-highrise",
+      "path": "res://assets/ui/blueprint-pack-highrise.png",
+      "source_file": "public/assets/ui/blueprint-pack-highrise.png"
+    },
+    {
+      "id": "blueprint-pack-industry-demolition",
+      "path": "res://assets/ui/blueprint-pack-industry-demolition.png",
+      "source_file": "public/assets/ui/blueprint-pack-industry-demolition.png"
+    },
+    {
+      "id": "blueprint-pack-landmark",
+      "path": "res://assets/ui/blueprint-pack-landmark.png",
+      "source_file": "public/assets/ui/blueprint-pack-landmark.png"
+    },
+    {
+      "id": "blueprint-pack-leisure",
+      "path": "res://assets/ui/blueprint-pack-leisure.png",
+      "source_file": "public/assets/ui/blueprint-pack-leisure.png"
+    },
+    {
+      "id": "blueprint-pack-luxury",
+      "path": "res://assets/ui/blueprint-pack-luxury.png",
+      "source_file": "public/assets/ui/blueprint-pack-luxury.png"
+    },
+    {
+      "id": "blueprint-pack-middle",
+      "path": "res://assets/ui/blueprint-pack-middle.png",
+      "source_file": "public/assets/ui/blueprint-pack-middle.png"
+    },
+    {
+      "id": "blueprint-pack-negative-money",
+      "path": "res://assets/ui/blueprint-pack-negative-money.png",
+      "source_file": "public/assets/ui/blueprint-pack-negative-money.png"
+    },
+    {
+      "id": "blueprint-pack-nightlife",
+      "path": "res://assets/ui/blueprint-pack-nightlife.png",
+      "source_file": "public/assets/ui/blueprint-pack-nightlife.png"
+    },
+    {
+      "id": "blueprint-pack-retail-system",
+      "path": "res://assets/ui/blueprint-pack-retail-system.png",
+      "source_file": "public/assets/ui/blueprint-pack-retail-system.png"
+    },
+    {
+      "id": "blueprint-pack-retail",
+      "path": "res://assets/ui/blueprint-pack-retail.png",
+      "source_file": "public/assets/ui/blueprint-pack-retail.png"
+    },
+    {
+      "id": "blueprint-pack-scenic-growth",
+      "path": "res://assets/ui/blueprint-pack-scenic-growth.png",
+      "source_file": "public/assets/ui/blueprint-pack-scenic-growth.png"
+    },
+    {
+      "id": "blueprint-pack-type-system",
+      "path": "res://assets/ui/blueprint-pack-type-system.png",
+      "source_file": "public/assets/ui/blueprint-pack-type-system.png"
+    },
+    {
+      "id": "blueprint-pack-wonder",
+      "path": "res://assets/ui/blueprint-pack-wonder.png",
+      "source_file": "public/assets/ui/blueprint-pack-wonder.png"
+    },
+    {
+      "id": "blueprint-pack",
+      "path": "res://assets/ui/blueprint-pack.png",
+      "source_file": "public/assets/ui/blueprint-pack.png"
+    },
+    {
+      "id": "chapter-badge",
+      "path": "res://assets/ui/chapter-badge.png",
+      "source_file": "public/assets/ui/chapter-badge.png"
+    },
+    {
+      "id": "collection-building-card",
+      "path": "res://assets/ui/collection-building-card.png",
+      "source_file": "public/assets/ui/collection-building-card.png"
+    },
+    {
+      "id": "collection-completed",
+      "path": "res://assets/ui/collection-completed.png",
+      "source_file": "public/assets/ui/collection-completed.png"
+    },
+    {
+      "id": "collection-empty",
+      "path": "res://assets/ui/collection-empty.png",
+      "source_file": "public/assets/ui/collection-empty.png"
+    },
+    {
+      "id": "collection-relic-card",
+      "path": "res://assets/ui/collection-relic-card.png",
+      "source_file": "public/assets/ui/collection-relic-card.png"
+    },
+    {
+      "id": "collection-selected",
+      "path": "res://assets/ui/collection-selected.png",
+      "source_file": "public/assets/ui/collection-selected.png"
+    },
+    {
+      "id": "daily-task-badge",
+      "path": "res://assets/ui/daily-task-badge.png",
+      "source_file": "public/assets/ui/daily-task-badge.png"
+    },
+    {
+      "id": "inventory-backpack",
+      "path": "res://assets/ui/inventory-backpack.png",
+      "source_file": "public/assets/ui/inventory-backpack.png"
+    },
+    {
+      "id": "investor-skill",
+      "path": "res://assets/ui/investor-skill.png",
+      "source_file": "public/assets/ui/investor-skill.png"
+    },
+    {
+      "id": "item-slot-active",
+      "path": "res://assets/ui/item-slot-active.png",
+      "source_file": "public/assets/ui/item-slot-active.png"
+    },
+    {
+      "id": "item-slot-empty",
+      "path": "res://assets/ui/item-slot-empty.png",
+      "source_file": "public/assets/ui/item-slot-empty.png"
+    },
+    {
+      "id": "item-slot-selected",
+      "path": "res://assets/ui/item-slot-selected.png",
+      "source_file": "public/assets/ui/item-slot-selected.png"
+    },
+    {
+      "id": "loading-background-image2-v1",
+      "path": "res://assets/ui/loading-background-image2-v1.png",
+      "source_file": "public/assets/ui/loading-background-image2-v1.png"
+    },
+    {
+      "id": "loading-panel-image2-v1",
+      "path": "res://assets/ui/loading-panel-image2-v1.png",
+      "source_file": "public/assets/ui/loading-panel-image2-v1.png"
+    },
+    {
+      "id": "loading-progress-fill-image2-v1",
+      "path": "res://assets/ui/loading-progress-fill-image2-v1.png",
+      "source_file": "public/assets/ui/loading-progress-fill-image2-v1.png"
+    },
+    {
+      "id": "loading-progress-track-image2-v1",
+      "path": "res://assets/ui/loading-progress-track-image2-v1.png",
+      "source_file": "public/assets/ui/loading-progress-track-image2-v1.png"
+    },
+    {
+      "id": "locked-building-silhouette",
+      "path": "res://assets/ui/locked-building-silhouette.png",
+      "source_file": "public/assets/ui/locked-building-silhouette.png"
+    },
+    {
+      "id": "locked-relic-silhouette",
+      "path": "res://assets/ui/locked-relic-silhouette.png",
+      "source_file": "public/assets/ui/locked-relic-silhouette.png"
+    },
+    {
+      "id": "main-menu-ui-raster-v1",
+      "path": "res://assets/ui/main-menu-ui-raster-v1.png",
+      "source_file": "public/assets/ui/main-menu-ui-raster-v1.png"
+    },
+    {
+      "id": "mayor-skill",
+      "path": "res://assets/ui/mayor-skill.png",
+      "source_file": "public/assets/ui/mayor-skill.png"
+    },
+    {
+      "id": "main-menu-button-exit-image2-v7",
+      "path": "res://assets/ui/menu-parts/main-menu-button-exit-image2-v7.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-exit-image2-v7.png"
+    },
+    {
+      "id": "main-menu-button-exit-v1",
+      "path": "res://assets/ui/menu-parts/main-menu-button-exit-v1.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-exit-v1.png"
+    },
+    {
+      "id": "main-menu-button-exit-v2",
+      "path": "res://assets/ui/menu-parts/main-menu-button-exit-v2.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-exit-v2.png"
+    },
+    {
+      "id": "main-menu-button-exit-v3",
+      "path": "res://assets/ui/menu-parts/main-menu-button-exit-v3.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-exit-v3.png"
+    },
+    {
+      "id": "main-menu-button-exit-v4",
+      "path": "res://assets/ui/menu-parts/main-menu-button-exit-v4.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-exit-v4.png"
+    },
+    {
+      "id": "main-menu-button-exit-v5",
+      "path": "res://assets/ui/menu-parts/main-menu-button-exit-v5.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-exit-v5.png"
+    },
+    {
+      "id": "main-menu-button-exit-v6",
+      "path": "res://assets/ui/menu-parts/main-menu-button-exit-v6.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-exit-v6.png"
+    },
+    {
+      "id": "main-menu-button-settings-image2-v7",
+      "path": "res://assets/ui/menu-parts/main-menu-button-settings-image2-v7.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-settings-image2-v7.png"
+    },
+    {
+      "id": "main-menu-button-settings-v1",
+      "path": "res://assets/ui/menu-parts/main-menu-button-settings-v1.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-settings-v1.png"
+    },
+    {
+      "id": "main-menu-button-settings-v2",
+      "path": "res://assets/ui/menu-parts/main-menu-button-settings-v2.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-settings-v2.png"
+    },
+    {
+      "id": "main-menu-button-settings-v3",
+      "path": "res://assets/ui/menu-parts/main-menu-button-settings-v3.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-settings-v3.png"
+    },
+    {
+      "id": "main-menu-button-settings-v4",
+      "path": "res://assets/ui/menu-parts/main-menu-button-settings-v4.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-settings-v4.png"
+    },
+    {
+      "id": "main-menu-button-settings-v5",
+      "path": "res://assets/ui/menu-parts/main-menu-button-settings-v5.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-settings-v5.png"
+    },
+    {
+      "id": "main-menu-button-settings-v6",
+      "path": "res://assets/ui/menu-parts/main-menu-button-settings-v6.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-settings-v6.png"
+    },
+    {
+      "id": "main-menu-button-start-image2-v7",
+      "path": "res://assets/ui/menu-parts/main-menu-button-start-image2-v7.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-start-image2-v7.png"
+    },
+    {
+      "id": "main-menu-button-start-v1",
+      "path": "res://assets/ui/menu-parts/main-menu-button-start-v1.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-start-v1.png"
+    },
+    {
+      "id": "main-menu-button-start-v2",
+      "path": "res://assets/ui/menu-parts/main-menu-button-start-v2.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-start-v2.png"
+    },
+    {
+      "id": "main-menu-button-start-v3",
+      "path": "res://assets/ui/menu-parts/main-menu-button-start-v3.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-start-v3.png"
+    },
+    {
+      "id": "main-menu-button-start-v4",
+      "path": "res://assets/ui/menu-parts/main-menu-button-start-v4.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-start-v4.png"
+    },
+    {
+      "id": "main-menu-button-start-v5",
+      "path": "res://assets/ui/menu-parts/main-menu-button-start-v5.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-start-v5.png"
+    },
+    {
+      "id": "main-menu-button-start-v6",
+      "path": "res://assets/ui/menu-parts/main-menu-button-start-v6.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-start-v6.png"
+    },
+    {
+      "id": "main-menu-button-unlock-image2-v7",
+      "path": "res://assets/ui/menu-parts/main-menu-button-unlock-image2-v7.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-unlock-image2-v7.png"
+    },
+    {
+      "id": "main-menu-button-unlock-v1",
+      "path": "res://assets/ui/menu-parts/main-menu-button-unlock-v1.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-unlock-v1.png"
+    },
+    {
+      "id": "main-menu-button-unlock-v2",
+      "path": "res://assets/ui/menu-parts/main-menu-button-unlock-v2.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-unlock-v2.png"
+    },
+    {
+      "id": "main-menu-button-unlock-v3",
+      "path": "res://assets/ui/menu-parts/main-menu-button-unlock-v3.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-unlock-v3.png"
+    },
+    {
+      "id": "main-menu-button-unlock-v4",
+      "path": "res://assets/ui/menu-parts/main-menu-button-unlock-v4.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-unlock-v4.png"
+    },
+    {
+      "id": "main-menu-button-unlock-v5",
+      "path": "res://assets/ui/menu-parts/main-menu-button-unlock-v5.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-unlock-v5.png"
+    },
+    {
+      "id": "main-menu-button-unlock-v6",
+      "path": "res://assets/ui/menu-parts/main-menu-button-unlock-v6.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-button-unlock-v6.png"
+    },
+    {
+      "id": "main-menu-title-board-image2-v7",
+      "path": "res://assets/ui/menu-parts/main-menu-title-board-image2-v7.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-title-board-image2-v7.png"
+    },
+    {
+      "id": "main-menu-title-board-v2",
+      "path": "res://assets/ui/menu-parts/main-menu-title-board-v2.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-title-board-v2.png"
+    },
+    {
+      "id": "main-menu-title-board-v3",
+      "path": "res://assets/ui/menu-parts/main-menu-title-board-v3.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-title-board-v3.png"
+    },
+    {
+      "id": "main-menu-title-board-v4",
+      "path": "res://assets/ui/menu-parts/main-menu-title-board-v4.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-title-board-v4.png"
+    },
+    {
+      "id": "main-menu-title-board-v5",
+      "path": "res://assets/ui/menu-parts/main-menu-title-board-v5.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-title-board-v5.png"
+    },
+    {
+      "id": "main-menu-title-board-v6",
+      "path": "res://assets/ui/menu-parts/main-menu-title-board-v6.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-title-board-v6.png"
+    },
+    {
+      "id": "main-menu-title-sign-v1",
+      "path": "res://assets/ui/menu-parts/main-menu-title-sign-v1.png",
+      "source_file": "public/assets/ui/menu-parts/main-menu-title-sign-v1.png"
+    },
+    {
+      "id": "meta-unlock-check",
+      "path": "res://assets/ui/meta-unlock-check.png",
+      "source_file": "public/assets/ui/meta-unlock-check.png"
+    },
+    {
+      "id": "meta-unlock-star",
+      "path": "res://assets/ui/meta-unlock-star.png",
+      "source_file": "public/assets/ui/meta-unlock-star.png"
+    },
+    {
+      "id": "promoter-skill",
+      "path": "res://assets/ui/promoter-skill.png",
+      "source_file": "public/assets/ui/promoter-skill.png"
+    },
+    {
+      "id": "relic-pack",
+      "path": "res://assets/ui/relic-pack.png",
+      "source_file": "public/assets/ui/relic-pack.png"
+    },
+    {
+      "id": "reward-chest",
+      "path": "res://assets/ui/reward-chest.png",
+      "source_file": "public/assets/ui/reward-chest.png"
+    },
+    {
+      "id": "reward-coins",
+      "path": "res://assets/ui/reward-coins.png",
+      "source_file": "public/assets/ui/reward-coins.png"
+    },
+    {
+      "id": "screen-transition-sign-image2-v1",
+      "path": "res://assets/ui/screen-transition-sign-image2-v1.png",
+      "source_file": "public/assets/ui/screen-transition-sign-image2-v1.png"
+    },
+    {
+      "id": "star-badge",
+      "path": "res://assets/ui/star-badge.png",
+      "source_file": "public/assets/ui/star-badge.png"
+    },
+    {
+      "id": "task-active",
+      "path": "res://assets/ui/task-active.png",
+      "source_file": "public/assets/ui/task-active.png"
+    },
+    {
+      "id": "task-completed",
+      "path": "res://assets/ui/task-completed.png",
+      "source_file": "public/assets/ui/task-completed.png"
+    },
+    {
+      "id": "tool-hammer",
+      "path": "res://assets/ui/tool-hammer.png",
+      "source_file": "public/assets/ui/tool-hammer.png"
+    },
+    {
+      "id": "tool-shovel",
+      "path": "res://assets/ui/tool-shovel.png",
+      "source_file": "public/assets/ui/tool-shovel.png"
+    }
+  ],
+  "effects": [
+    {
+      "id": "blackout-icon",
+      "path": "res://assets/effects/blackout-icon.png",
+      "source_file": "public/assets/effects/blackout-icon.png"
+    },
+    {
+      "id": "build-placement-pop",
+      "path": "res://assets/effects/build-placement-pop.png",
+      "source_file": "public/assets/effects/build-placement-pop.png"
+    },
+    {
+      "id": "coin-copper",
+      "path": "res://assets/effects/coin-copper.png",
+      "source_file": "public/assets/effects/coin-copper.png"
+    },
+    {
+      "id": "coin-gold",
+      "path": "res://assets/effects/coin-gold.png",
+      "source_file": "public/assets/effects/coin-gold.png"
+    },
+    {
+      "id": "coin-pickup",
+      "path": "res://assets/effects/coin-pickup.png",
+      "source_file": "public/assets/effects/coin-pickup.png"
+    },
+    {
+      "id": "coin-silver",
+      "path": "res://assets/effects/coin-silver.png",
+      "source_file": "public/assets/effects/coin-silver.png"
+    },
+    {
+      "id": "combo-feedback",
+      "path": "res://assets/effects/combo-feedback.png",
+      "source_file": "public/assets/effects/combo-feedback.png"
+    },
+    {
+      "id": "demolish-hit",
+      "path": "res://assets/effects/demolish-hit.png",
+      "source_file": "public/assets/effects/demolish-hit.png"
+    },
+    {
+      "id": "demolition-dust",
+      "path": "res://assets/effects/demolition-dust.png",
+      "source_file": "public/assets/effects/demolition-dust.png"
+    },
+    {
+      "id": "doom-warning-strip",
+      "path": "res://assets/effects/doom-warning-strip.png",
+      "source_file": "public/assets/effects/doom-warning-strip.png"
+    },
+    {
+      "id": "electric-spark",
+      "path": "res://assets/effects/electric-spark.png",
+      "source_file": "public/assets/effects/electric-spark.png"
+    },
+    {
+      "id": "expansion-cleanup",
+      "path": "res://assets/effects/expansion-cleanup.png",
+      "source_file": "public/assets/effects/expansion-cleanup.png"
+    },
+    {
+      "id": "extinguish-feedback",
+      "path": "res://assets/effects/extinguish-feedback.png",
+      "source_file": "public/assets/effects/extinguish-feedback.png"
+    },
+    {
+      "id": "fire-flame",
+      "path": "res://assets/effects/fire-flame.png",
+      "source_file": "public/assets/effects/fire-flame.png"
+    },
+    {
+      "id": "fireworks",
+      "path": "res://assets/effects/fireworks.png",
+      "source_file": "public/assets/effects/fireworks.png"
+    },
+    {
+      "id": "forced-demolition-warning-strip",
+      "path": "res://assets/effects/forced-demolition-warning-strip.png",
+      "source_file": "public/assets/effects/forced-demolition-warning-strip.png"
+    },
+    {
+      "id": "game-over-emblem-image2-v1",
+      "path": "res://assets/effects/game-over-emblem-image2-v1.png",
+      "source_file": "public/assets/effects/game-over-emblem-image2-v1.png"
+    },
+    {
+      "id": "game-over-emblem-image2-v2",
+      "path": "res://assets/effects/game-over-emblem-image2-v2.png",
+      "source_file": "public/assets/effects/game-over-emblem-image2-v2.png"
+    },
+    {
+      "id": "game-over-emblem",
+      "path": "res://assets/effects/game-over-emblem.png",
+      "source_file": "public/assets/effects/game-over-emblem.png"
+    },
+    {
+      "id": "game-over-panel",
+      "path": "res://assets/effects/game-over-panel.png",
+      "source_file": "public/assets/effects/game-over-panel.png"
+    },
+    {
+      "id": "income-feedback",
+      "path": "res://assets/effects/income-feedback.png",
+      "source_file": "public/assets/effects/income-feedback.png"
+    },
+    {
+      "id": "pack-opening-sparkles",
+      "path": "res://assets/effects/pack-opening-sparkles.png",
+      "source_file": "public/assets/effects/pack-opening-sparkles.png"
+    },
+    {
+      "id": "road-roller-drum",
+      "path": "res://assets/effects/road-roller-drum.png",
+      "source_file": "public/assets/effects/road-roller-drum.png"
+    },
+    {
+      "id": "road-roller-dust-wake-image2-v1",
+      "path": "res://assets/effects/road-roller-dust-wake-image2-v1.png",
+      "source_file": "public/assets/effects/road-roller-dust-wake-image2-v1.png"
+    },
+    {
+      "id": "road-roller-tread",
+      "path": "res://assets/effects/road-roller-tread.png",
+      "source_file": "public/assets/effects/road-roller-tread.png"
+    },
+    {
+      "id": "road-roller",
+      "path": "res://assets/effects/road-roller.png",
+      "source_file": "public/assets/effects/road-roller.png"
+    },
+    {
+      "id": "rubble-debris",
+      "path": "res://assets/effects/rubble-debris.png",
+      "source_file": "public/assets/effects/rubble-debris.png"
+    },
+    {
+      "id": "smoke-puff",
+      "path": "res://assets/effects/smoke-puff.png",
+      "source_file": "public/assets/effects/smoke-puff.png"
+    },
+    {
+      "id": "gameplay-effects-v1",
+      "path": "res://assets/effects/source/gameplay-effects-v1.png",
+      "source_file": "public/assets/effects/source/gameplay-effects-v1.png"
+    },
+    {
+      "id": "pack-opening-sparkles-chroma-v1",
+      "path": "res://assets/effects/source/pack-opening-sparkles-chroma-v1.png",
+      "source_file": "public/assets/effects/source/pack-opening-sparkles-chroma-v1.png"
+    },
+    {
+      "id": "road-roller-sequence-v1",
+      "path": "res://assets/effects/source/road-roller-sequence-v1.png",
+      "source_file": "public/assets/effects/source/road-roller-sequence-v1.png"
+    },
+    {
+      "id": "victory-confetti",
+      "path": "res://assets/effects/victory-confetti.png",
+      "source_file": "public/assets/effects/victory-confetti.png"
+    }
+  ],
+  "heroes": [
+    {
+      "id": "architect-flat-simple-fullbody",
+      "path": "res://assets/heroes/architect-flat-simple-fullbody.png",
+      "source_file": "public/assets/heroes/architect-flat-simple-fullbody.png"
+    },
+    {
+      "id": "architect-flat-simple",
+      "path": "res://assets/heroes/architect-flat-simple.png",
+      "source_file": "public/assets/heroes/architect-flat-simple.png"
+    },
+    {
+      "id": "architect-fullbody",
+      "path": "res://assets/heroes/architect-fullbody.png",
+      "source_file": "public/assets/heroes/architect-fullbody.png"
+    },
+    {
+      "id": "architect-lowpoly-fullbody",
+      "path": "res://assets/heroes/architect-lowpoly-fullbody.png",
+      "source_file": "public/assets/heroes/architect-lowpoly-fullbody.png"
+    },
+    {
+      "id": "architect-lowpoly",
+      "path": "res://assets/heroes/architect-lowpoly.png",
+      "source_file": "public/assets/heroes/architect-lowpoly.png"
+    },
+    {
+      "id": "architect",
+      "path": "res://assets/heroes/architect.png",
+      "source_file": "public/assets/heroes/architect.png"
+    },
+    {
+      "id": "investor-fullbody",
+      "path": "res://assets/heroes/investor-fullbody.png",
+      "source_file": "public/assets/heroes/investor-fullbody.png"
+    },
+    {
+      "id": "investor-lowpoly-fullbody",
+      "path": "res://assets/heroes/investor-lowpoly-fullbody.png",
+      "source_file": "public/assets/heroes/investor-lowpoly-fullbody.png"
+    },
+    {
+      "id": "investor-lowpoly",
+      "path": "res://assets/heroes/investor-lowpoly.png",
+      "source_file": "public/assets/heroes/investor-lowpoly.png"
+    },
+    {
+      "id": "investor",
+      "path": "res://assets/heroes/investor.png",
+      "source_file": "public/assets/heroes/investor.png"
+    },
+    {
+      "id": "mayor-fullbody",
+      "path": "res://assets/heroes/mayor-fullbody.png",
+      "source_file": "public/assets/heroes/mayor-fullbody.png"
+    },
+    {
+      "id": "mayor-lowpoly-fullbody",
+      "path": "res://assets/heroes/mayor-lowpoly-fullbody.png",
+      "source_file": "public/assets/heroes/mayor-lowpoly-fullbody.png"
+    },
+    {
+      "id": "mayor-lowpoly",
+      "path": "res://assets/heroes/mayor-lowpoly.png",
+      "source_file": "public/assets/heroes/mayor-lowpoly.png"
+    },
+    {
+      "id": "mayor",
+      "path": "res://assets/heroes/mayor.png",
+      "source_file": "public/assets/heroes/mayor.png"
+    },
+    {
+      "id": "promoter-fullbody",
+      "path": "res://assets/heroes/promoter-fullbody.png",
+      "source_file": "public/assets/heroes/promoter-fullbody.png"
+    },
+    {
+      "id": "promoter-lowpoly-fullbody",
+      "path": "res://assets/heroes/promoter-lowpoly-fullbody.png",
+      "source_file": "public/assets/heroes/promoter-lowpoly-fullbody.png"
+    },
+    {
+      "id": "promoter-lowpoly",
+      "path": "res://assets/heroes/promoter-lowpoly.png",
+      "source_file": "public/assets/heroes/promoter-lowpoly.png"
+    },
+    {
+      "id": "promoter",
+      "path": "res://assets/heroes/promoter.png",
+      "source_file": "public/assets/heroes/promoter.png"
+    },
+    {
+      "id": "hero-portraits-v1",
+      "path": "res://assets/heroes/source/hero-portraits-v1.png",
+      "source_file": "public/assets/heroes/source/hero-portraits-v1.png"
+    }
+  ],
+  "relics": [
+    {
+      "id": "aura-lens",
+      "path": "res://assets/relics/aura-lens.png",
+      "source_file": "public/assets/relics/aura-lens.png"
+    },
+    {
+      "id": "bad-neighbor-tax",
+      "path": "res://assets/relics/bad-neighbor-tax.png",
+      "source_file": "public/assets/relics/bad-neighbor-tax.png"
+    },
+    {
+      "id": "big-site",
+      "path": "res://assets/relics/big-site.png",
+      "source_file": "public/assets/relics/big-site.png"
+    },
+    {
+      "id": "black-magnetic-card",
+      "path": "res://assets/relics/black-magnetic-card.png",
+      "source_file": "public/assets/relics/black-magnetic-card.png"
+    },
+    {
+      "id": "blank-iou-note",
+      "path": "res://assets/relics/blank-iou-note.png",
+      "source_file": "public/assets/relics/blank-iou-note.png"
+    },
+    {
+      "id": "boost-amplifier",
+      "path": "res://assets/relics/boost-amplifier.png",
+      "source_file": "public/assets/relics/boost-amplifier.png"
+    },
+    {
+      "id": "brass-pocket-compass",
+      "path": "res://assets/relics/brass-pocket-compass.png",
+      "source_file": "public/assets/relics/brass-pocket-compass.png"
+    },
+    {
+      "id": "chain-coupon",
+      "path": "res://assets/relics/chain-coupon.png",
+      "source_file": "public/assets/relics/chain-coupon.png"
+    },
+    {
+      "id": "clipped-coupon",
+      "path": "res://assets/relics/clipped-coupon.png",
+      "source_file": "public/assets/relics/clipped-coupon.png"
+    },
+    {
+      "id": "compass",
+      "path": "res://assets/relics/compass.png",
+      "source_file": "public/assets/relics/compass.png"
+    },
+    {
+      "id": "crowd-guide",
+      "path": "res://assets/relics/crowd-guide.png",
+      "source_file": "public/assets/relics/crowd-guide.png"
+    },
+    {
+      "id": "crumpled-red-envelope",
+      "path": "res://assets/relics/crumpled-red-envelope.png",
+      "source_file": "public/assets/relics/crumpled-red-envelope.png"
+    },
+    {
+      "id": "extra-grid",
+      "path": "res://assets/relics/extra-grid.png",
+      "source_file": "public/assets/relics/extra-grid.png"
+    },
+    {
+      "id": "flip-desk-calendar",
+      "path": "res://assets/relics/flip-desk-calendar.png",
+      "source_file": "public/assets/relics/flip-desk-calendar.png"
+    },
+    {
+      "id": "flyer",
+      "path": "res://assets/relics/flyer.png",
+      "source_file": "public/assets/relics/flyer.png"
+    },
+    {
+      "id": "folded-town-map",
+      "path": "res://assets/relics/folded-town-map.png",
+      "source_file": "public/assets/relics/folded-town-map.png"
+    },
+    {
+      "id": "global-inc",
+      "path": "res://assets/relics/global-inc.png",
+      "source_file": "public/assets/relics/global-inc.png"
+    },
+    {
+      "id": "gold-card-holder",
+      "path": "res://assets/relics/gold-card-holder.png",
+      "source_file": "public/assets/relics/gold-card-holder.png"
+    },
+    {
+      "id": "golden-small-scissors",
+      "path": "res://assets/relics/golden-small-scissors.png",
+      "source_file": "public/assets/relics/golden-small-scissors.png"
+    },
+    {
+      "id": "golden-stamp",
+      "path": "res://assets/relics/golden-stamp.png",
+      "source_file": "public/assets/relics/golden-stamp.png"
+    },
+    {
+      "id": "haste-core",
+      "path": "res://assets/relics/haste-core.png",
+      "source_file": "public/assets/relics/haste-core.png"
+    },
+    {
+      "id": "hourglass",
+      "path": "res://assets/relics/hourglass.png",
+      "source_file": "public/assets/relics/hourglass.png"
+    },
+    {
+      "id": "instant-rebate",
+      "path": "res://assets/relics/instant-rebate.png",
+      "source_file": "public/assets/relics/instant-rebate.png"
+    },
+    {
+      "id": "little-hammer-charm",
+      "path": "res://assets/relics/little-hammer-charm.png",
+      "source_file": "public/assets/relics/little-hammer-charm.png"
+    },
+    {
+      "id": "long-day",
+      "path": "res://assets/relics/long-day.png",
+      "source_file": "public/assets/relics/long-day.png"
+    },
+    {
+      "id": "mini-neon-lamp",
+      "path": "res://assets/relics/mini-neon-lamp.png",
+      "source_file": "public/assets/relics/mini-neon-lamp.png"
+    },
+    {
+      "id": "number-07-token",
+      "path": "res://assets/relics/number-07-token.png",
+      "source_file": "public/assets/relics/number-07-token.png"
+    },
+    {
+      "id": "old-address-book",
+      "path": "res://assets/relics/old-address-book.png",
+      "source_file": "public/assets/relics/old-address-book.png"
+    },
+    {
+      "id": "old-measuring-tape",
+      "path": "res://assets/relics/old-measuring-tape.png",
+      "source_file": "public/assets/relics/old-measuring-tape.png"
+    },
+    {
+      "id": "old-pocket-watch",
+      "path": "res://assets/relics/old-pocket-watch.png",
+      "source_file": "public/assets/relics/old-pocket-watch.png"
+    },
+    {
+      "id": "pin-name-badge",
+      "path": "res://assets/relics/pin-name-badge.png",
+      "source_file": "public/assets/relics/pin-name-badge.png"
+    },
+    {
+      "id": "plastic-menu",
+      "path": "res://assets/relics/plastic-menu.png",
+      "source_file": "public/assets/relics/plastic-menu.png"
+    },
+    {
+      "id": "pocket-cash-register",
+      "path": "res://assets/relics/pocket-cash-register.png",
+      "source_file": "public/assets/relics/pocket-cash-register.png"
+    },
+    {
+      "id": "random-buff",
+      "path": "res://assets/relics/random-buff.png",
+      "source_file": "public/assets/relics/random-buff.png"
+    },
+    {
+      "id": "receipt-clip",
+      "path": "res://assets/relics/receipt-clip.png",
+      "source_file": "public/assets/relics/receipt-clip.png"
+    },
+    {
+      "id": "red-sale-tag",
+      "path": "res://assets/relics/red-sale-tag.png",
+      "source_file": "public/assets/relics/red-sale-tag.png"
+    },
+    {
+      "id": "role-architect-reuse",
+      "path": "res://assets/relics/role-architect-reuse.png",
+      "source_file": "public/assets/relics/role-architect-reuse.png"
+    },
+    {
+      "id": "role-investor-refresh",
+      "path": "res://assets/relics/role-investor-refresh.png",
+      "source_file": "public/assets/relics/role-investor-refresh.png"
+    },
+    {
+      "id": "role-mayor-grant",
+      "path": "res://assets/relics/role-mayor-grant.png",
+      "source_file": "public/assets/relics/role-mayor-grant.png"
+    },
+    {
+      "id": "role-promoter-chain",
+      "path": "res://assets/relics/role-promoter-chain.png",
+      "source_file": "public/assets/relics/role-promoter-chain.png"
+    },
+    {
+      "id": "rolled-fairy-lights",
+      "path": "res://assets/relics/rolled-fairy-lights.png",
+      "source_file": "public/assets/relics/rolled-fairy-lights.png"
+    },
+    {
+      "id": "small-megaphone",
+      "path": "res://assets/relics/small-megaphone.png",
+      "source_file": "public/assets/relics/small-megaphone.png"
+    },
+    {
+      "id": "relic-consumable-icons-batch-1-v1",
+      "path": "res://assets/relics/source/relic-consumable-icons-batch-1-v1.png",
+      "source_file": "public/assets/relics/source/relic-consumable-icons-batch-1-v1.png"
+    },
+    {
+      "id": "relic-consumable-icons-batch-2-v1",
+      "path": "res://assets/relics/source/relic-consumable-icons-batch-2-v1.png",
+      "source_file": "public/assets/relics/source/relic-consumable-icons-batch-2-v1.png"
+    },
+    {
+      "id": "souvenir-badge-box",
+      "path": "res://assets/relics/souvenir-badge-box.png",
+      "source_file": "public/assets/relics/souvenir-badge-box.png"
+    },
+    {
+      "id": "stack-of-postcards",
+      "path": "res://assets/relics/stack-of-postcards.png",
+      "source_file": "public/assets/relics/stack-of-postcards.png"
+    },
+    {
+      "id": "tag-econ",
+      "path": "res://assets/relics/tag-econ.png",
+      "source_file": "public/assets/relics/tag-econ.png"
+    },
+    {
+      "id": "tag-lux",
+      "path": "res://assets/relics/tag-lux.png",
+      "source_file": "public/assets/relics/tag-lux.png"
+    },
+    {
+      "id": "tag-mid",
+      "path": "res://assets/relics/tag-mid.png",
+      "source_file": "public/assets/relics/tag-mid.png"
+    },
+    {
+      "id": "thick-envelope",
+      "path": "res://assets/relics/thick-envelope.png",
+      "source_file": "public/assets/relics/thick-envelope.png"
+    },
+    {
+      "id": "tin-coin-box",
+      "path": "res://assets/relics/tin-coin-box.png",
+      "source_file": "public/assets/relics/tin-coin-box.png"
+    },
+    {
+      "id": "tiny-copper-lock",
+      "path": "res://assets/relics/tiny-copper-lock.png",
+      "source_file": "public/assets/relics/tiny-copper-lock.png"
+    },
+    {
+      "id": "toothpick-sample-cup",
+      "path": "res://assets/relics/toothpick-sample-cup.png",
+      "source_file": "public/assets/relics/toothpick-sample-cup.png"
+    },
+    {
+      "id": "velvet-reserved-sign",
+      "path": "res://assets/relics/velvet-reserved-sign.png",
+      "source_file": "public/assets/relics/velvet-reserved-sign.png"
+    },
+    {
+      "id": "wallet",
+      "path": "res://assets/relics/wallet.png",
+      "source_file": "public/assets/relics/wallet.png"
+    },
+    {
+      "id": "warning-tape-piece",
+      "path": "res://assets/relics/warning-tape-piece.png",
+      "source_file": "public/assets/relics/warning-tape-piece.png"
+    },
+    {
+      "id": "wind-up-alarm-clock",
+      "path": "res://assets/relics/wind-up-alarm-clock.png",
+      "source_file": "public/assets/relics/wind-up-alarm-clock.png"
+    },
+    {
+      "id": "worn-member-card",
+      "path": "res://assets/relics/worn-member-card.png",
+      "source_file": "public/assets/relics/worn-member-card.png"
+    }
+  ],
+  "visitors": [
+    {
+      "id": "visitor-sprites-v1",
+      "path": "res://assets/visitors/source/visitor-sprites-v1.png",
+      "source_file": "public/assets/visitors/source/visitor-sprites-v1.png"
+    },
+    {
+      "id": "visitor-01",
+      "path": "res://assets/visitors/visitor-01.png",
+      "source_file": "public/assets/visitors/visitor-01.png"
+    },
+    {
+      "id": "visitor-02",
+      "path": "res://assets/visitors/visitor-02.png",
+      "source_file": "public/assets/visitors/visitor-02.png"
+    },
+    {
+      "id": "visitor-03",
+      "path": "res://assets/visitors/visitor-03.png",
+      "source_file": "public/assets/visitors/visitor-03.png"
+    },
+    {
+      "id": "visitor-04",
+      "path": "res://assets/visitors/visitor-04.png",
+      "source_file": "public/assets/visitors/visitor-04.png"
+    },
+    {
+      "id": "visitor-05",
+      "path": "res://assets/visitors/visitor-05.png",
+      "source_file": "public/assets/visitors/visitor-05.png"
+    },
+    {
+      "id": "visitor-06",
+      "path": "res://assets/visitors/visitor-06.png",
+      "source_file": "public/assets/visitors/visitor-06.png"
+    },
+    {
+      "id": "visitor-07",
+      "path": "res://assets/visitors/visitor-07.png",
+      "source_file": "public/assets/visitors/visitor-07.png"
+    },
+    {
+      "id": "visitor-08",
+      "path": "res://assets/visitors/visitor-08.png",
+      "source_file": "public/assets/visitors/visitor-08.png"
+    },
+    {
+      "id": "visitor-consuming-01",
+      "path": "res://assets/visitors/visitor-consuming-01.png",
+      "source_file": "public/assets/visitors/visitor-consuming-01.png"
+    },
+    {
+      "id": "visitor-consuming-02",
+      "path": "res://assets/visitors/visitor-consuming-02.png",
+      "source_file": "public/assets/visitors/visitor-consuming-02.png"
+    },
+    {
+      "id": "visitor-consuming-03",
+      "path": "res://assets/visitors/visitor-consuming-03.png",
+      "source_file": "public/assets/visitors/visitor-consuming-03.png"
+    },
+    {
+      "id": "visitor-consuming-04",
+      "path": "res://assets/visitors/visitor-consuming-04.png",
+      "source_file": "public/assets/visitors/visitor-consuming-04.png"
+    },
+    {
+      "id": "visitor-consuming-05",
+      "path": "res://assets/visitors/visitor-consuming-05.png",
+      "source_file": "public/assets/visitors/visitor-consuming-05.png"
+    },
+    {
+      "id": "visitor-consuming-06",
+      "path": "res://assets/visitors/visitor-consuming-06.png",
+      "source_file": "public/assets/visitors/visitor-consuming-06.png"
+    },
+    {
+      "id": "visitor-consuming-07",
+      "path": "res://assets/visitors/visitor-consuming-07.png",
+      "source_file": "public/assets/visitors/visitor-consuming-07.png"
+    },
+    {
+      "id": "visitor-consuming-08",
+      "path": "res://assets/visitors/visitor-consuming-08.png",
+      "source_file": "public/assets/visitors/visitor-consuming-08.png"
+    },
+    {
+      "id": "visitor-dissatisfied",
+      "path": "res://assets/visitors/visitor-dissatisfied.png",
+      "source_file": "public/assets/visitors/visitor-dissatisfied.png"
+    },
+    {
+      "id": "visitor-leaving-01",
+      "path": "res://assets/visitors/visitor-leaving-01.png",
+      "source_file": "public/assets/visitors/visitor-leaving-01.png"
+    },
+    {
+      "id": "visitor-leaving-02",
+      "path": "res://assets/visitors/visitor-leaving-02.png",
+      "source_file": "public/assets/visitors/visitor-leaving-02.png"
+    },
+    {
+      "id": "visitor-leaving-03",
+      "path": "res://assets/visitors/visitor-leaving-03.png",
+      "source_file": "public/assets/visitors/visitor-leaving-03.png"
+    },
+    {
+      "id": "visitor-leaving-04",
+      "path": "res://assets/visitors/visitor-leaving-04.png",
+      "source_file": "public/assets/visitors/visitor-leaving-04.png"
+    },
+    {
+      "id": "visitor-leaving-05",
+      "path": "res://assets/visitors/visitor-leaving-05.png",
+      "source_file": "public/assets/visitors/visitor-leaving-05.png"
+    },
+    {
+      "id": "visitor-leaving-06",
+      "path": "res://assets/visitors/visitor-leaving-06.png",
+      "source_file": "public/assets/visitors/visitor-leaving-06.png"
+    },
+    {
+      "id": "visitor-leaving-07",
+      "path": "res://assets/visitors/visitor-leaving-07.png",
+      "source_file": "public/assets/visitors/visitor-leaving-07.png"
+    },
+    {
+      "id": "visitor-leaving-08",
+      "path": "res://assets/visitors/visitor-leaving-08.png",
+      "source_file": "public/assets/visitors/visitor-leaving-08.png"
+    },
+    {
+      "id": "visitor-satisfied",
+      "path": "res://assets/visitors/visitor-satisfied.png",
+      "source_file": "public/assets/visitors/visitor-satisfied.png"
+    }
+  ],
+  "world_map": [
+    {
+      "id": "center_poi_combat_checkpoint_perspective_v1",
+      "path": "res://assets/world_map/center-poi/center_poi_combat_checkpoint_perspective_v1.png",
+      "source_file": "public/assets/world-map/center-poi/center_poi_combat_checkpoint_perspective_v1.png"
+    },
+    {
+      "id": "center_poi_event_flat_contract_perspective_v3",
+      "path": "res://assets/world_map/center-poi/center_poi_event_flat_contract_perspective_v3.png",
+      "source_file": "public/assets/world-map/center-poi/center_poi_event_flat_contract_perspective_v3.png"
+    },
+    {
+      "id": "center_poi_obstacle_flat_blockade_perspective_v1",
+      "path": "res://assets/world_map/center-poi/center_poi_obstacle_flat_blockade_perspective_v1.png",
+      "source_file": "public/assets/world-map/center-poi/center_poi_obstacle_flat_blockade_perspective_v1.png"
+    },
+    {
+      "id": "center_poi_rest_camp_perspective_v1",
+      "path": "res://assets/world_map/center-poi/center_poi_rest_camp_perspective_v1.png",
+      "source_file": "public/assets/world-map/center-poi/center_poi_rest_camp_perspective_v1.png"
+    },
+    {
+      "id": "center_poi_shop_cart_perspective_v1",
+      "path": "res://assets/world_map/center-poi/center_poi_shop_cart_perspective_v1.png",
+      "source_file": "public/assets/world-map/center-poi/center_poi_shop_cart_perspective_v1.png"
+    },
+    {
+      "id": "poi_boss_survey_crew",
+      "path": "res://assets/world_map/poi/poi_boss_survey_crew.png",
+      "source_file": "public/assets/world-map/poi/poi_boss_survey_crew.png"
+    },
+    {
+      "id": "poi_chest_common",
+      "path": "res://assets/world_map/poi/poi_chest_common.png",
+      "source_file": "public/assets/world-map/poi/poi_chest_common.png"
+    },
+    {
+      "id": "poi_elite",
+      "path": "res://assets/world_map/poi/poi_elite.png",
+      "source_file": "public/assets/world-map/poi/poi_elite.png"
+    },
+    {
+      "id": "poi_event",
+      "path": "res://assets/world_map/poi/poi_event.png",
+      "source_file": "public/assets/world-map/poi/poi_event.png"
+    },
+    {
+      "id": "poi_lookout",
+      "path": "res://assets/world_map/poi/poi_lookout.png",
+      "source_file": "public/assets/world-map/poi/poi_lookout.png"
+    },
+    {
+      "id": "poi_normal",
+      "path": "res://assets/world_map/poi/poi_normal.png",
+      "source_file": "public/assets/world-map/poi/poi_normal.png"
+    },
+    {
+      "id": "poi_obstacle",
+      "path": "res://assets/world_map/poi/poi_obstacle.png",
+      "source_file": "public/assets/world-map/poi/poi_obstacle.png"
+    },
+    {
+      "id": "poi_rest",
+      "path": "res://assets/world_map/poi/poi_rest.png",
+      "source_file": "public/assets/world-map/poi/poi_rest.png"
+    },
+    {
+      "id": "poi_shop",
+      "path": "res://assets/world_map/poi/poi_shop.png",
+      "source_file": "public/assets/world-map/poi/poi_shop.png"
+    },
+    {
+      "id": "poi_start",
+      "path": "res://assets/world_map/poi/poi_start.png",
+      "source_file": "public/assets/world-map/poi/poi_start.png"
+    },
+    {
+      "id": "completed_stamp",
+      "path": "res://assets/world_map/states/completed_stamp.png",
+      "source_file": "public/assets/world-map/states/completed_stamp.png"
+    },
+    {
+      "id": "fog_cloud_01",
+      "path": "res://assets/world_map/states/fog_cloud_01.png",
+      "source_file": "public/assets/world-map/states/fog_cloud_01.png"
+    },
+    {
+      "id": "fog_cloud_02",
+      "path": "res://assets/world_map/states/fog_cloud_02.png",
+      "source_file": "public/assets/world-map/states/fog_cloud_02.png"
+    },
+    {
+      "id": "fog_cloud_03",
+      "path": "res://assets/world_map/states/fog_cloud_03.png",
+      "source_file": "public/assets/world-map/states/fog_cloud_03.png"
+    },
+    {
+      "id": "move_target",
+      "path": "res://assets/world_map/states/move_target.png",
+      "source_file": "public/assets/world-map/states/move_target.png"
+    },
+    {
+      "id": "pressure_tape",
+      "path": "res://assets/world_map/states/pressure_tape.png",
+      "source_file": "public/assets/world-map/states/pressure_tape.png"
+    },
+    {
+      "id": "pressure_tracks",
+      "path": "res://assets/world_map/states/pressure_tracks.png",
+      "source_file": "public/assets/world-map/states/pressure_tracks.png"
+    },
+    {
+      "id": "reward_claimed_stamp",
+      "path": "res://assets/world_map/states/reward_claimed_stamp.png",
+      "source_file": "public/assets/world-map/states/reward_claimed_stamp.png"
+    },
+    {
+      "id": "roller_front",
+      "path": "res://assets/world_map/states/roller_front.png",
+      "source_file": "public/assets/world-map/states/roller_front.png"
+    },
+    {
+      "id": "roller_warning",
+      "path": "res://assets/world_map/states/roller_warning.png",
+      "source_file": "public/assets/world-map/states/roller_warning.png"
+    },
+    {
+      "id": "region_bg_forest_tier1_01",
+      "path": "res://assets/world_map/terrain/region_bg_forest_tier1_01.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_forest_tier1_01.png"
+    },
+    {
+      "id": "region_bg_forest_tier2_01",
+      "path": "res://assets/world_map/terrain/region_bg_forest_tier2_01.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_forest_tier2_01.png"
+    },
+    {
+      "id": "region_bg_forest_tier2_02",
+      "path": "res://assets/world_map/terrain/region_bg_forest_tier2_02.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_forest_tier2_02.png"
+    },
+    {
+      "id": "region_bg_forest_tier2_03",
+      "path": "res://assets/world_map/terrain/region_bg_forest_tier2_03.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_forest_tier2_03.png"
+    },
+    {
+      "id": "region_bg_forest_tier3_01",
+      "path": "res://assets/world_map/terrain/region_bg_forest_tier3_01.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_forest_tier3_01.png"
+    },
+    {
+      "id": "region_bg_forest_tier3_02",
+      "path": "res://assets/world_map/terrain/region_bg_forest_tier3_02.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_forest_tier3_02.png"
+    },
+    {
+      "id": "region_bg_forest_tier3_03",
+      "path": "res://assets/world_map/terrain/region_bg_forest_tier3_03.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_forest_tier3_03.png"
+    },
+    {
+      "id": "region_bg_forest_tier3_04",
+      "path": "res://assets/world_map/terrain/region_bg_forest_tier3_04.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_forest_tier3_04.png"
+    },
+    {
+      "id": "region_bg_forest_tier3_05",
+      "path": "res://assets/world_map/terrain/region_bg_forest_tier3_05.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_forest_tier3_05.png"
+    },
+    {
+      "id": "region_bg_grass_neutral_01",
+      "path": "res://assets/world_map/terrain/region_bg_grass_neutral_01.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_grass_neutral_01.png"
+    },
+    {
+      "id": "region_bg_grass_neutral_02",
+      "path": "res://assets/world_map/terrain/region_bg_grass_neutral_02.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_grass_neutral_02.png"
+    },
+    {
+      "id": "region_bg_grass_neutral_03",
+      "path": "res://assets/world_map/terrain/region_bg_grass_neutral_03.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_grass_neutral_03.png"
+    },
+    {
+      "id": "region_bg_graveyard_tier1_01",
+      "path": "res://assets/world_map/terrain/region_bg_graveyard_tier1_01.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_graveyard_tier1_01.png"
+    },
+    {
+      "id": "region_bg_graveyard_tier2_01",
+      "path": "res://assets/world_map/terrain/region_bg_graveyard_tier2_01.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_graveyard_tier2_01.png"
+    },
+    {
+      "id": "region_bg_graveyard_tier2_02",
+      "path": "res://assets/world_map/terrain/region_bg_graveyard_tier2_02.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_graveyard_tier2_02.png"
+    },
+    {
+      "id": "region_bg_graveyard_tier2_03",
+      "path": "res://assets/world_map/terrain/region_bg_graveyard_tier2_03.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_graveyard_tier2_03.png"
+    },
+    {
+      "id": "region_bg_graveyard_tier3_01",
+      "path": "res://assets/world_map/terrain/region_bg_graveyard_tier3_01.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_graveyard_tier3_01.png"
+    },
+    {
+      "id": "region_bg_graveyard_tier3_02",
+      "path": "res://assets/world_map/terrain/region_bg_graveyard_tier3_02.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_graveyard_tier3_02.png"
+    },
+    {
+      "id": "region_bg_graveyard_tier3_03",
+      "path": "res://assets/world_map/terrain/region_bg_graveyard_tier3_03.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_graveyard_tier3_03.png"
+    },
+    {
+      "id": "region_bg_graveyard_tier3_04",
+      "path": "res://assets/world_map/terrain/region_bg_graveyard_tier3_04.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_graveyard_tier3_04.png"
+    },
+    {
+      "id": "region_bg_graveyard_tier3_05",
+      "path": "res://assets/world_map/terrain/region_bg_graveyard_tier3_05.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_graveyard_tier3_05.png"
+    },
+    {
+      "id": "region_bg_volcano_tier1_01",
+      "path": "res://assets/world_map/terrain/region_bg_volcano_tier1_01.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_volcano_tier1_01.png"
+    },
+    {
+      "id": "region_bg_volcano_tier2_01",
+      "path": "res://assets/world_map/terrain/region_bg_volcano_tier2_01.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_volcano_tier2_01.png"
+    },
+    {
+      "id": "region_bg_volcano_tier2_02",
+      "path": "res://assets/world_map/terrain/region_bg_volcano_tier2_02.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_volcano_tier2_02.png"
+    },
+    {
+      "id": "region_bg_volcano_tier2_03",
+      "path": "res://assets/world_map/terrain/region_bg_volcano_tier2_03.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_volcano_tier2_03.png"
+    },
+    {
+      "id": "region_bg_volcano_tier3_01",
+      "path": "res://assets/world_map/terrain/region_bg_volcano_tier3_01.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_volcano_tier3_01.png"
+    },
+    {
+      "id": "region_bg_volcano_tier3_02",
+      "path": "res://assets/world_map/terrain/region_bg_volcano_tier3_02.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_volcano_tier3_02.png"
+    },
+    {
+      "id": "region_bg_volcano_tier3_03",
+      "path": "res://assets/world_map/terrain/region_bg_volcano_tier3_03.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_volcano_tier3_03.png"
+    },
+    {
+      "id": "region_bg_volcano_tier3_04",
+      "path": "res://assets/world_map/terrain/region_bg_volcano_tier3_04.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_volcano_tier3_04.png"
+    },
+    {
+      "id": "region_bg_volcano_tier3_05",
+      "path": "res://assets/world_map/terrain/region_bg_volcano_tier3_05.png",
+      "source_file": "public/assets/world-map/terrain/region_bg_volcano_tier3_05.png"
+    },
+    {
+      "id": "region_prop_finance_01",
+      "path": "res://assets/world_map/tiles/region_prop_finance_01.png",
+      "source_file": "public/assets/world-map/tiles/region_prop_finance_01.png"
+    },
+    {
+      "id": "region_prop_finance_02",
+      "path": "res://assets/world_map/tiles/region_prop_finance_02.png",
+      "source_file": "public/assets/world-map/tiles/region_prop_finance_02.png"
+    },
+    {
+      "id": "region_prop_ghost_01",
+      "path": "res://assets/world_map/tiles/region_prop_ghost_01.png",
+      "source_file": "public/assets/world-map/tiles/region_prop_ghost_01.png"
+    },
+    {
+      "id": "region_prop_ghost_02",
+      "path": "res://assets/world_map/tiles/region_prop_ghost_02.png",
+      "source_file": "public/assets/world-map/tiles/region_prop_ghost_02.png"
+    },
+    {
+      "id": "region_prop_oldtown_01",
+      "path": "res://assets/world_map/tiles/region_prop_oldtown_01.png",
+      "source_file": "public/assets/world-map/tiles/region_prop_oldtown_01.png"
+    },
+    {
+      "id": "region_prop_oldtown_02",
+      "path": "res://assets/world_map/tiles/region_prop_oldtown_02.png",
+      "source_file": "public/assets/world-map/tiles/region_prop_oldtown_02.png"
+    },
+    {
+      "id": "region_prop_volcano_01",
+      "path": "res://assets/world_map/tiles/region_prop_volcano_01.png",
+      "source_file": "public/assets/world-map/tiles/region_prop_volcano_01.png"
+    },
+    {
+      "id": "region_prop_volcano_02",
+      "path": "res://assets/world_map/tiles/region_prop_volcano_02.png",
+      "source_file": "public/assets/world-map/tiles/region_prop_volcano_02.png"
+    },
+    {
+      "id": "region_tile_finance_base",
+      "path": "res://assets/world_map/tiles/region_tile_finance_base.png",
+      "source_file": "public/assets/world-map/tiles/region_tile_finance_base.png"
+    },
+    {
+      "id": "region_tile_finance_edge",
+      "path": "res://assets/world_map/tiles/region_tile_finance_edge.png",
+      "source_file": "public/assets/world-map/tiles/region_tile_finance_edge.png"
+    },
+    {
+      "id": "region_tile_ghost_base",
+      "path": "res://assets/world_map/tiles/region_tile_ghost_base.png",
+      "source_file": "public/assets/world-map/tiles/region_tile_ghost_base.png"
+    },
+    {
+      "id": "region_tile_ghost_edge",
+      "path": "res://assets/world_map/tiles/region_tile_ghost_edge.png",
+      "source_file": "public/assets/world-map/tiles/region_tile_ghost_edge.png"
+    },
+    {
+      "id": "region_tile_oldtown_base",
+      "path": "res://assets/world_map/tiles/region_tile_oldtown_base.png",
+      "source_file": "public/assets/world-map/tiles/region_tile_oldtown_base.png"
+    },
+    {
+      "id": "region_tile_oldtown_edge",
+      "path": "res://assets/world_map/tiles/region_tile_oldtown_edge.png",
+      "source_file": "public/assets/world-map/tiles/region_tile_oldtown_edge.png"
+    },
+    {
+      "id": "region_tile_volcano_base",
+      "path": "res://assets/world_map/tiles/region_tile_volcano_base.png",
+      "source_file": "public/assets/world-map/tiles/region_tile_volcano_base.png"
+    },
+    {
+      "id": "region_tile_volcano_edge",
+      "path": "res://assets/world_map/tiles/region_tile_volcano_edge.png",
+      "source_file": "public/assets/world-map/tiles/region_tile_volcano_edge.png"
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+[
+  {
+    "id": "ROLE_MAYOR_GRANT",
+    "name": "镇长拨款令",
+    "icon": "📜",
+    "desc": "角色遗物。每天开始时初始金币 +20G。",
+    "cost": 0,
+    "isRoleRelic": true
+  },
+  {
+    "id": "ROLE_PROMOTER_CHAIN",
+    "name": "金牌话术手册",
+    "icon": "📣",
+    "desc": "角色遗物。所有建筑产生连击的概率提升 10%。",
+    "cost": 0,
+    "isRoleRelic": true
+  },
+  {
+    "id": "ROLE_ARCHITECT_REUSE",
+    "name": "回收施工图",
+    "icon": "📐",
+    "desc": "角色遗物。拆除建筑不再消耗金币，并全额返还建造成本。",
+    "cost": 0,
+    "isRoleRelic": true
+  },
+  {
+    "id": "ROLE_INVESTOR_REFRESH",
+    "name": "长期投资协议",
+    "icon": "💎",
+    "desc": "角色遗物。商店刷新费用永远固定为 5✨。",
+    "cost": 0,
+    "isRoleRelic": true
+  },
+  {
+    "id": "TAG_ECON",
+    "name": "平民赞助",
+    "icon": "🎫",
+    "desc": "所有【经济型】建筑基础收益 +25%",
+    "cost": 50
+  },
+  {
+    "id": "TAG_MID",
+    "name": "中产扶持",
+    "icon": "💼",
+    "desc": "所有【中产型】建筑基础收益 +25%",
+    "cost": 70
+  },
+  {
+    "id": "TAG_LUX",
+    "name": "奢华风尚",
+    "icon": "💎",
+    "desc": "所有【奢侈型】建筑基础收益 +25%",
+    "cost": 100
+  },
+  {
+    "id": "GLOBAL_INC",
+    "name": "黄金时代",
+    "icon": "👑",
+    "desc": "小镇所有建筑最终收益额外 +20%",
+    "cost": 150
+  },
+  {
+    "id": "EXTRA_GRID",
+    "name": "拓荒许可",
+    "icon": "🗺️",
+    "desc": "每局开始时额外免费解锁 1 个相邻地块",
+    "cost": 120
+  },
+  {
+    "id": "RANDOM_BUFF",
+    "name": "幸运神龛",
+    "icon": "🍀",
+    "desc": "每局开始时随机 1 个地块获得本局收益翻倍效果",
+    "cost": 100
+  },
+  {
+    "id": "BOOST_AMPLIFIER",
+    "name": "增幅放大器",
+    "icon": "📈",
+    "desc": "当建筑最终收益高于自身基础收益时，额外获得增幅部分 30% 的收益。",
+    "cost": 120
+  },
+  {
+    "id": "AURA_LENS",
+    "name": "光环透镜",
+    "icon": "🔍",
+    "desc": "正向相邻收益光环额外 +3，负面光环不受影响。",
+    "cost": 90
+  },
+  {
+    "id": "CROWD_GUIDE",
+    "name": "导游小旗",
+    "icon": "🚩",
+    "desc": "每位客人结账后有 15% 概率继续前往另一栋建筑。",
+    "cost": 110
+  },
+  {
+    "id": "LONG_DAY",
+    "name": "加班许可",
+    "icon": "🌙",
+    "desc": "每天营业时间 +8 小时。",
+    "cost": 130
+  },
+  {
+    "id": "BIG_SITE",
+    "name": "核心地块批文",
+    "icon": "🏗️",
+    "desc": "建造费 120G 及以上的核心建筑最终收益 +15%。",
+    "cost": 140
+  },
+  {
+    "id": "COMPASS",
+    "name": "商业罗盘",
+    "icon": "🧭",
+    "desc": "带方向指示的建筑最终收益 +20%。",
+    "cost": 100
+  },
+  {
+    "id": "HASTE_CORE",
+    "name": "快节奏核心",
+    "icon": "⚙️",
+    "desc": "所有经营提速光环的加速效果额外提高 35%。",
+    "cost": 130
+  },
+  {
+    "id": "INSTANT_REBATE",
+    "name": "即效返利券",
+    "icon": "💸",
+    "desc": "建筑建造时触发的立刻获得金币效果额外 +30%。",
+    "cost": 100
+  },
+  {
+    "id": "CHAIN_COUPON",
+    "name": "连逛优惠券",
+    "icon": "🎟️",
+    "desc": "客人每次连逛后的收益倍率从 1.5 倍提高到 1.65 倍。",
+    "cost": 115
+  },
+  {
+    "id": "BAD_NEIGHBOR_TAX",
+    "name": "坏邻居补贴",
+    "icon": "🧾",
+    "desc": "不能拆除的建筑最终收益 +25%，并且建造时立刻获得 +20G。",
+    "cost": 125
+  },
+  {
+    "id": "CRUMPLED_RED_ENVELOPE",
+    "name": "皱巴巴红包",
+    "icon": "🧧",
+    "desc": "每局开始获得 20G。",
+    "cost": 45
+  },
+  {
+    "id": "TIN_COIN_BOX",
+    "name": "铁皮零钱盒",
+    "icon": "🪙",
+    "desc": "每局结束额外获得 12 繁荣度。",
+    "cost": 45
+  },
+  {
+    "id": "CLIPPED_COUPON",
+    "name": "剪角优惠券",
+    "icon": "🎫",
+    "desc": "每局前 3 次建造费用 -5G。",
+    "cost": 50
+  },
+  {
+    "id": "OLD_ADDRESS_BOOK",
+    "name": "旧通讯录",
+    "icon": "📒",
+    "desc": "所有建筑收入 +2G。",
+    "cost": 55
+  },
+  {
+    "id": "RED_SALE_TAG",
+    "name": "红色打折签",
+    "icon": "🏷️",
+    "desc": "蓝图包价格 -8%。",
+    "cost": 55
+  },
+  {
+    "id": "ROLLED_FAIRY_LIGHTS",
+    "name": "一卷小彩灯",
+    "icon": "💡",
+    "desc": "接待时间低于 3 秒的建筑收入 +2G。",
+    "cost": 50
+  },
+  {
+    "id": "PLASTIC_MENU",
+    "name": "厚塑料菜单",
+    "icon": "📋",
+    "desc": "接待时间高于 5 秒的建筑收入 +6G。",
+    "cost": 55
+  },
+  {
+    "id": "TOOTHPICK_SAMPLE_CUP",
+    "name": "试吃牙签杯",
+    "icon": "🥢",
+    "desc": "食品建筑每局第一次接待额外 +10G。",
+    "cost": 55
+  },
+  {
+    "id": "NUMBER_07_TOKEN",
+    "name": "07号号码牌",
+    "icon": "🔖",
+    "desc": "每局第 1 个接待顾客的建筑额外 +15G。",
+    "cost": 60
+  },
+  {
+    "id": "MINI_NEON_LAMP",
+    "name": "迷你霓虹灯",
+    "icon": "🌟",
+    "desc": "娱乐建筑连逛概率 +10%。",
+    "cost": 60
+  },
+  {
+    "id": "BRASS_POCKET_COMPASS",
+    "name": "黄铜小指南针",
+    "icon": "🧭",
+    "desc": "指向类建筑收入 +2G。",
+    "cost": 60
+  },
+  {
+    "id": "WARNING_TAPE_PIECE",
+    "name": "半截警示带",
+    "icon": "🚧",
+    "desc": "每拆除 1 个建筑，获得 15G。",
+    "cost": 55
+  },
+  {
+    "id": "THICK_ENVELOPE",
+    "name": "厚信封",
+    "icon": "✉️",
+    "desc": "每局开始资金 +35G。",
+    "cost": 80
+  },
+  {
+    "id": "POCKET_CASH_REGISTER",
+    "name": "袖珍收银机",
+    "icon": "💵",
+    "desc": "每局前 5 次接待额外 +5G。",
+    "cost": 80
+  },
+  {
+    "id": "PIN_NAME_BADGE",
+    "name": "别针工牌",
+    "icon": "📛",
+    "desc": "场上建筑数量达到 6 后，所有建筑收入 +4G。",
+    "cost": 85
+  },
+  {
+    "id": "GOLD_CARD_HOLDER",
+    "name": "烫金名片夹",
+    "icon": "💼",
+    "desc": "建造费用高于 80G 的建筑收入 +8G。",
+    "cost": 90
+  },
+  {
+    "id": "VELVET_RESERVED_SIGN",
+    "name": "丝绒座位牌",
+    "icon": "🪑",
+    "desc": "单次收入高于 50G 的建筑收入 +10G。",
+    "cost": 95
+  },
+  {
+    "id": "FLIP_DESK_CALENDAR",
+    "name": "翻页小台历",
+    "icon": "📅",
+    "desc": "每局时间 +6 秒。",
+    "cost": 90
+  },
+  {
+    "id": "WORN_MEMBER_CARD",
+    "name": "磨旧会员卡",
+    "icon": "💳",
+    "desc": "同名建筑数量至少 2 时，这些建筑收入 +6G。",
+    "cost": 90
+  },
+  {
+    "id": "SMALL_MEGAPHONE",
+    "name": "小喇叭",
+    "icon": "📣",
+    "desc": "游客结束连逛时，最后接待建筑额外 +20G。",
+    "cost": 95
+  },
+  {
+    "id": "TINY_COPPER_LOCK",
+    "name": "小铜锁",
+    "icon": "🔒",
+    "desc": "手牌中收入高于 50G 的蓝图，每张使文化建筑收入 +4G。",
+    "cost": 95
+  },
+  {
+    "id": "FOLDED_TOWN_MAP",
+    "name": "折叠地图",
+    "icon": "🗺️",
+    "desc": "每有 1 个空地，景观建筑收入 +2G，最多 +20G。",
+    "cost": 90
+  },
+  {
+    "id": "OLD_MEASURING_TAPE",
+    "name": "旧卷尺",
+    "icon": "📏",
+    "desc": "拆除建筑时额外返还 20G。",
+    "cost": 90
+  },
+  {
+    "id": "GOLDEN_SMALL_SCISSORS",
+    "name": "金色小剪刀",
+    "icon": "✂️",
+    "desc": "每局第一个建造的建筑收入 +20G。",
+    "cost": 100
+  },
+  {
+    "id": "RECEIPT_CLIP",
+    "name": "小票夹",
+    "icon": "🧾",
+    "desc": "每消费 100G 建造费用，返还 20G。",
+    "cost": 125
+  },
+  {
+    "id": "WIND_UP_ALARM_CLOCK",
+    "name": "发条闹钟",
+    "icon": "⏰",
+    "desc": "每局前 10 秒，所有建筑接待时间 -20%。",
+    "cost": 130
+  },
+  {
+    "id": "BLANK_IOU_NOTE",
+    "name": "空白欠条",
+    "icon": "📝",
+    "desc": "第一次进入负债时，获得 60G。",
+    "cost": 125
+  },
+  {
+    "id": "BLACK_MAGNETIC_CARD",
+    "name": "黑色磁条卡",
+    "icon": "💳",
+    "desc": "负债时，金融建筑收入 +20G。",
+    "cost": 135
+  },
+  {
+    "id": "OLD_POCKET_WATCH",
+    "name": "老怀表",
+    "icon": "⌚",
+    "desc": "接待时间高于 20 秒的建筑，接待后额外 +40G。",
+    "cost": 140
+  },
+  {
+    "id": "LITTLE_HAMMER_CHARM",
+    "name": "小铁锤挂坠",
+    "icon": "🔨",
+    "desc": "每局第一次拆除免费，并使原地新建建筑收入 +15G。",
+    "cost": 135
+  },
+  {
+    "id": "STACK_OF_POSTCARDS",
+    "name": "一沓明信片",
+    "icon": "🏞️",
+    "desc": "每建造 1 个奇观，所有非奇观建筑收入 +8G。",
+    "cost": 190
+  },
+  {
+    "id": "SOUVENIR_BADGE_BOX",
+    "name": "纪念徽章盒",
+    "icon": "🏅",
+    "desc": "场上有 3 个不同奇观时，所有建筑接待时间 -25%。",
+    "cost": 220
+  }
+]

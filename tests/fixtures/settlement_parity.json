@@ -1,0 +1,60 @@
+{
+  "cases": [
+    {
+      "id": "day_1_surplus",
+      "input": {
+        "day": 1,
+        "final_gold": 820,
+        "target": 600
+      },
+      "expected": {
+        "day": 1,
+        "finalGold": 820,
+        "target": 600,
+        "surplus": 220,
+        "parts": [
+          {
+            "id": "BASE",
+            "label": "达标奖励",
+            "value": 25
+          },
+          {
+            "id": "SURPLUS",
+            "label": "超额营收奖励",
+            "value": 37,
+            "note": "超额 220G"
+          }
+        ],
+        "total": 62
+      }
+    },
+    {
+      "id": "day_4_large_surplus",
+      "input": {
+        "day": 4,
+        "final_gold": 2300,
+        "target": 1650
+      },
+      "expected": {
+        "day": 4,
+        "finalGold": 2300,
+        "target": 1650,
+        "surplus": 650,
+        "parts": [
+          {
+            "id": "BASE",
+            "label": "达标奖励",
+            "value": 25
+          },
+          {
+            "id": "SURPLUS",
+            "label": "超额营收奖励",
+            "value": 63,
+            "note": "超额 650G"
+          }
+        ],
+        "total": 88
+      }
+    }
+  ]
+}

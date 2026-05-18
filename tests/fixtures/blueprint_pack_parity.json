@@ -1,0 +1,24 @@
+{
+  "recycle_values": [
+    {
+      "building_id": "DRAFT_STALL",
+      "expected": 8
+    },
+    {
+      "building_id": "BBQ",
+      "expected": 8
+    },
+    {
+      "building_id": "CASINO",
+      "expected": 72
+    }
+  ],
+  "pack_cost_case": {
+    "building_ids": [
+      "DRAFT_STALL",
+      "BBQ",
+      "CAFE"
+    ],
+    "expected_pack_count_at_least": 1
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "bgm_bgm_main_menu_loop": {
+    "path": "res://assets/audio/bgm/bgm_main_menu_loop.wav",
+    "kind": "bgm",
+    "loop": true,
+    "volume": 0.42,
+    "source_file": "public/assets/audio/bgm/bgm_main_menu_loop.wav",
+    "target_path": "res://assets/audio/bgm/bgm_main_menu_loop.wav",
+    "source_has_non_ascii": false,
+    "extension_is_uppercase": false,
+    "utf8_safe": true
+  },
+  "bgm_bgm_planning_loop": {
+    "path": "res://assets/audio/bgm/bgm_planning_loop.wav",
+    "kind": "bgm",
+    "loop": true,
+    "volume": 0.36,
+    "source_file": "public/assets/audio/bgm/bgm_planning_loop.wav",
+    "target_path": "res://assets/audio/bgm/bgm_planning_loop.wav",
+    "source_has_non_ascii": false,
+    "extension_is_uppercase": false,
+    "utf8_safe": true
+  },
+  "bgm_bgm_road_roller_loop": {
+    "path": "res://assets/audio/bgm/bgm_road_roller_loop.wav",
+    "kind": "bgm",
+    "loop": true,
+    "volume": 0.42,
+    "source_file": "public/assets/audio/bgm/bgm_road_roller_loop.wav",
+    "target_path": "res://assets/audio/bgm/bgm_road_roller_loop.wav",
+    "source_has_non_ascii": false,
+    "extension_is_uppercase": false,
+    "utf8_safe": true
+  },
+  "bgm_bgm_service_loop": {
+    "path": "res://assets/audio/bgm/bgm_service_loop.wav",
+    "kind": "bgm",
+    "loop": true,
+    "volume": 0.34,
+    "source_file": "public/assets/audio/bgm/bgm_service_loop.wav",
+    "target_path": "res://assets/audio/bgm/bgm_service_loop.wav",
+    "source_has_non_ascii": false,
+    "extension_is_uppercase": false,
+    "utf8_safe": true
+  },
+  "bgm_bgm_shop_loop": {
+    "path": "res://assets/audio/bgm/bgm_shop_loop.wav",
+    "kind": "bgm",
+    "loop": true,
+    "volume": 0.38,
+    "source_file": "public/assets/audio/bgm/bgm_shop_loop.wav",
+    "target_path": "res://assets/audio/bgm/bgm_shop_loop.wav",
+    "source_has_non_ascii": false,
+    "extension_is_uppercase": false,
+    "utf8_safe": true
+  },
+  "bgm_mx_day_clear_stinger": {
+    "path": "res://assets/audio/bgm/mx_day_clear_stinger.wav",
+    "kind": "bgm",
+    "loop": true,
+    "volume": 0.54,
+    "source_file": "public/assets/audio/bgm/mx_day_clear_stinger.wav",
+    "target_path": "res://assets/audio/bgm/mx_day_clear_stinger.wav",
+    "source_has_non_ascii": false,
+    "extension_is_uppercase": false,
+    "utf8_safe": true
+  },
+  "sfx_ui_transition": {
+    "path": "res://assets/audio/sfx/UI切换.mp3",
+    "kind": "sfx",
+    "loop": false,
+    "volume": 0.62,
+    "source_file": "public/assets/audio/sfx/UI切换.mp3",
+    "target_path": "res://assets/audio/sfx/UI切换.mp3",
+    "source_has_non_ascii": true,
+    "extension_is_uppercase": false,
+    "utf8_safe": true
+  },
+  "sfx_menu_button": {
+    "path": "res://assets/audio/sfx/主界面按钮点击.mp3",
+    "kind": "sfx",
+    "loop": false,
+    "volume": 0.76,
+    "source_file": "public/assets/audio/sfx/主界面按钮点击.mp3",
+    "target_path": "res://assets/audio/sfx/主界面按钮点击.mp3",
+    "source_has_non_ascii": true,
+    "extension_is_uppercase": false,
+    "utf8_safe": true
+  },
+  "sfx_resource_submit": {
+    "path": "res://assets/audio/sfx/回到主城上交资源.wav",
+    "kind": "sfx",
+    "loop": false,
+    "volume": 0.58,
+    "source_file": "public/assets/audio/sfx/回到主城上交资源.wav",
+    "target_path": "res://assets/audio/sfx/回到主城上交资源.wav",
+    "source_has_non_ascii": true,
+    "extension_is_uppercase": false,
+    "utf8_safe": true
+  },
+  "sfx_blueprint_select": {
+    "path": "res://assets/audio/sfx/建筑蓝图选择时.wav",
+    "kind": "sfx",
+    "loop": false,
+    "volume": 0.82,
+    "source_file": "public/assets/audio/sfx/建筑蓝图选择时.wav",
+    "target_path": "res://assets/audio/sfx/建筑蓝图选择时.wav",
+    "source_has_non_ascii": true,
+    "extension_is_uppercase": false,
+    "utf8_safe": true
+  },
+  "sfx_build_complete": {
+    "path": "res://assets/audio/sfx/建筑造好后.wav",
+    "kind": "sfx",
+    "loop": false,
+    "volume": 0.62,
+    "source_file": "public/assets/audio/sfx/建筑造好后.wav",
+    "target_path": "res://assets/audio/sfx/建筑造好后.wav",
+    "source_has_non_ascii": true,
+    "extension_is_uppercase": false,
+    "utf8_safe": true
+  },
+  "sfx_pack_open": {
+    "path": "res://assets/audio/sfx/打开礼包.WAV",
+    "kind": "sfx",
+    "loop": false,
+    "volume": 0.6,
+    "source_file": "public/assets/audio/sfx/打开礼包.WAV",
+    "target_path": "res://assets/audio/sfx/打开礼包.WAV",
+    "source_has_non_ascii": true,
+    "extension_is_uppercase": true,
+    "utf8_safe": true
+  },
+  "sfx_coin_pickup": {
+    "path": "res://assets/audio/sfx/捡起地上掉落的金币.wav",
+    "kind": "sfx",
+    "loop": false,
+    "volume": 0.86,
+    "source_file": "public/assets/audio/sfx/捡起地上掉落的金币.wav",
+    "target_path": "res://assets/audio/sfx/捡起地上掉落的金币.wav",
+    "source_has_non_ascii": true,
+    "extension_is_uppercase": false,
+    "utf8_safe": true
+  },
+  "sfx_money_scatter": {
+    "path": "res://assets/audio/sfx/撒钱.mp3",
+    "kind": "sfx",
+    "loop": false,
+    "volume": 0.6,
+    "source_file": "public/assets/audio/sfx/撒钱.mp3",
+    "target_path": "res://assets/audio/sfx/撒钱.mp3",
+    "source_has_non_ascii": true,
+    "extension_is_uppercase": false,
+    "utf8_safe": true
+  },
+  "sfx_ui_click": {
+    "path": "res://assets/audio/sfx/点击UI.wav",
+    "kind": "sfx",
+    "loop": false,
+    "volume": 0.72,
+    "source_file": "public/assets/audio/sfx/点击UI.wav",
+    "target_path": "res://assets/audio/sfx/点击UI.wav",
+    "source_has_non_ascii": true,
+    "extension_is_uppercase": false,
+    "utf8_safe": true
+  },
+  "sfx_ui_click_alt": {
+    "path": "res://assets/audio/sfx/点击UI2.wav",
+    "kind": "sfx",
+    "loop": false,
+    "volume": 0.62,
+    "source_file": "public/assets/audio/sfx/点击UI2.wav",
+    "target_path": "res://assets/audio/sfx/点击UI2.wav",
+    "source_has_non_ascii": true,
+    "extension_is_uppercase": false,
+    "utf8_safe": true
+  },
+  "sfx_player_attack": {
+    "path": "res://assets/audio/sfx/玩家普通攻击.wav",
+    "kind": "sfx",
+    "loop": false,
+    "volume": 1,
+    "source_file": "public/assets/audio/sfx/玩家普通攻击.wav",
+    "target_path": "res://assets/audio/sfx/玩家普通攻击.wav",
+    "source_has_non_ascii": true,
+    "extension_is_uppercase": false,
+    "utf8_safe": true
+  },
+  "sfx_checkout_coin": {
+    "path": "res://assets/audio/sfx/结账金币.wav",
+    "kind": "sfx",
+    "loop": false,
+    "volume": 0.58,
+    "source_file": "public/assets/audio/sfx/结账金币.wav",
+    "target_path": "res://assets/audio/sfx/结账金币.wav",
+    "source_has_non_ascii": true,
+    "extension_is_uppercase": false,
+    "utf8_safe": true
+  },
+  "sfx_book_flip": {
+    "path": "res://assets/audio/sfx/翻书.wav",
+    "kind": "sfx",
+    "loop": false,
+    "volume": 0.82,
+    "source_file": "public/assets/audio/sfx/翻书.wav",
+    "target_path": "res://assets/audio/sfx/翻书.wav",
+    "source_has_non_ascii": true,
+    "extension_is_uppercase": false,
+    "utf8_safe": true
+  },
+  "sfx_shovel": {
+    "path": "res://assets/audio/sfx/铲子.mp3",
+    "kind": "sfx",
+    "loop": false,
+    "volume": 0.66,
+    "source_file": "public/assets/audio/sfx/铲子.mp3",
+    "target_path": "res://assets/audio/sfx/铲子.mp3",
+    "source_has_non_ascii": true,
+    "extension_is_uppercase": false,
+    "utf8_safe": true
+  }
+}
